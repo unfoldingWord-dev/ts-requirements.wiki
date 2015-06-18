@@ -34,12 +34,40 @@ Imports a translation from a supported file format into a translation project.
 * `project importUSX(string sourcepath)`
 
 ## ts.Configurator
+Handles user and system configuration settings
+
+* `string getString(string key)`
+* `int getInt(string key)`
+* `bool getBool(string key)`
+* `set(string key, string value)`
+* `set(string key, int value)`
+* `set(string key, bool value)`
 
 ## ts.Translator
+Manages the life cycle of translation projects
+
+* `project getProject(string id)`
+* `project[] getProjects()`
+* `language getLanguage(string id)`
+* `language[] getLanguages()`
 
 ## ts.Downloader
+Handles browsing and downloading resources from the server
+
+* `project[] downloadProjectList()`
+* `language[] downloadLanguageList(project proj)`
+* `language downloadLanguage(project proj, language lang)`
+* `project downloadProject(project proj)`
+* `project[] downloadProjects()`
 
 ## ts.Indexer
+Generates and retrieves indexes from project sources. Also maintains the raw source files.
+
+* `index(project proj)`
+* `index(project proj, language lang)`
+* `index(project proj, language lang, resource res)`
+* `index(project proj, language lang, resource res, chapter chapt)`
+* `index(project proj, language lang, resource res, chapter chapt, frame fr)`
 
 ## ts.User
 
