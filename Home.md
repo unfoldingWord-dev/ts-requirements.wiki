@@ -1,6 +1,6 @@
 Welcome to the ts-requirements wiki!
 
-Here is an overview of classes and their interfaces used in tS.
+Here is an overview of classes and their interfaces used in tS. If you would like to see how these classes interact with each other visit the [[Class Diagrams]] page.
 
 ## ts.Renderer
 Accepts structured text and outputs formatted user readable text.
