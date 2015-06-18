@@ -2,6 +2,8 @@ Welcome to the ts-requirements wiki!
 
 Here is an overview of components and their interfaces used in tS. If you would like to see how these components interact with each other visit the [[Components Diagrams]] page.
 
+> Note: This is pseudo code. The actual implementation may differ slightly depending on the languages and tools available on each platform.
+
 ## ts.Renderer
 Accepts structured text and outputs formatted user readable text.
 
@@ -82,4 +84,3 @@ Generates and retrieves indexes from project sources. Also maintains the raw sou
 ## ts.Executor
 
 ## ts.Migrator
-
