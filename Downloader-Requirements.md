@@ -34,3 +34,6 @@ Example:
     Generate an md5 sum of the key terms catalog url (excluding any url parameters).
     Look for a matching cached md5 sum.
     Follow the *caching* requirements for the related date_modified value and the new date_modified value.
+
+## Garbage Collection
+The downloader should remove cached resources that are no longer in use. Changes to the api or other events may introduce stale resources within the application. The downloader should be prepared to clean up orphaned resources.
