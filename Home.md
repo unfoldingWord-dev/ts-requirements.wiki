@@ -72,7 +72,8 @@ Manages the life cycle of translation projects
 * `project[] getProjects()`
 * `language getLanguage(string id)`
 * `language[] getLanguages()`
-* `save(project proj)`
+* `stageTranslation(frame fr, string text)` stages the changes to be saved
+* `saveTranslation()` performs the actual save
 
 ## ts.Downloader
 Handles browsing and downloading resources from the server
