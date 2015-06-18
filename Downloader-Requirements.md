@@ -17,6 +17,6 @@ Example:
     Otherwise use the cached language catalog.
 
 ## Optimization
-The downloader must not download duplicate content. All content in the api is uniquely identified by it's url (excluding it's date_modified parameter).
+The downloader must not download duplicate content. All content in the api is uniquely identified by it's url (excluding any query parameters).
 In order to prevent duplicate downloads the downloader should generate and store an md5 sum of the resource url. The suggested practice is to name the downloaded resource file with the md5 sum. e.g. `[md5 sum].json`
 Before the downloader downloads a resource from the api it should first check for a matching cached md5 sum and satisfy the *caching* requirements for it's related date_modified value.
