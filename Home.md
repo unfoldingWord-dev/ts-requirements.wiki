@@ -88,7 +88,7 @@ Handles browsing and downloading resources from the server
 * `project[] downloadProjects()`
 
 ## ts.Indexer
-Generates and retrieves indexes from project sources. Also maintains the raw source files.
+Generates and retrieves indexes from project sources.
 
 [[Indexer Requirements]]
 
