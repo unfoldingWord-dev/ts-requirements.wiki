@@ -72,15 +72,22 @@ Generates and retrieves indexes from project sources. Also maintains the raw sou
 * `index(project proj, language lang, resource res, chapter chapt, frame fr)`
 
 ## ts.User
+Manages the user profile
 
 ## ts.Uploader
+Uploads translation projects to the server and performs necessary validation.
 
 ## ts.Reporter
+Handles user notifications within the system in addition to error reporting.
 
 ## ts.Navigator
+Maintains the navigation state within the program
 
 ## ts.Networker
+Performs networking operations between program instances on the local network.
 
 ## ts.Executor
+Executes synchronous operations that maintain state and provide progress updates.
 
 ## ts.Migrator
+Performs migration operations between program releases.
