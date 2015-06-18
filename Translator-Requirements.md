@@ -8,7 +8,7 @@ The Translator serves as the high level interaction between translation projects
 This will require some coordination with the [Downloader](https://github.com/unfoldingWord-dev/ts-requirements/wiki#tsdownloader) and [Indexer](https://github.com/unfoldingWord-dev/ts-requirements/wiki#tsindexer).
 
 ## Access Languages
-The Translator serves as the high level interaction between languages. e.g. language definitions are loaded from the disk and made available through the Translator.
+The Translator serves as the high level interaction between languages. e.g. language definitions are loaded from the disk and made available through the Translator. The list of languages are available at the [translationStudio API](https://door43.org/en/dev/api/translationstudio) in the Target Languages Catalog. In order to ensure we have the most complete list of languages the project source languages (found in the languages catalogs) are union-ed with the Target Languages Catalog. Otherwise if a project source language were not otherwise defined in the Target Languages Catalog we would encounter errors when loading projects.
 
 A language is comprised of the following information
 
