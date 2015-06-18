@@ -12,7 +12,7 @@ Example:
 
     Steps:
     Download the projects catalog.
-    Check the date_modified value of the English obs language catalog url
+    Check the date_modified value of the English obs language catalog url.
     If the new date_modified is greater than our cached value then download the file.
     Otherwise use the cached language catalog.
 
@@ -20,3 +20,17 @@ Example:
 The downloader must not download duplicate content. All content in the api is uniquely identified by it's url (excluding any query parameters).
 In order to prevent duplicate downloads the downloader should generate and store an md5 sum of the resource url. The suggested practice is to name the downloaded resource file with the md5 sum. e.g. `[md5 sum].json`.
 Before the downloader downloads a resource from the api it should first check for a matching cached md5 sum and satisfy the *caching* requirements for it's related date_modified value.
+
+Example:
+
+    Background:
+    We need to download the latest English Genesis key terms.
+    We have already downloaded a version of the key terms and stored the md5 sum.
+    
+    Steps:
+    Download the projects catalog.
+    Download the languages catalog (according to *caching* and *optimization* requirements).
+    Download the resources catalog (according to *caching* and *optimization* requirements).
+    Generate an md5 sum of the key terms catalog url (excluding any url parameters).
+    Look for a matching cached md5 sum.
+    Follow the *caching* requirements for the related date_modified value and the new date_modified value.
