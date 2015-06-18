@@ -1,6 +1,6 @@
 Welcome to the ts-requirements wiki!
 
-Here is an overview of components and their interfaces used in tS. If you would like to see how these components interact with each other visit the [[Components Diagrams]] page.
+Here is an overview of modules and their interfaces used in tS. If you would like to see how these modules interact with each other visit the [[Modules Diagrams]] page.
 
 > Note: This is pseudo code. The actual implementation may differ slightly depending on the languages and tools available on each platform.
 
