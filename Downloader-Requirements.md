@@ -1,7 +1,7 @@
 The Downloader accesses the [translationStudio API](https://door43.org/en/dev/api/translationstudio) in a data efficient manner. Caching and incremental downloads allow users to browse available resources with minimal bandwidth consumption.
 
 ## Caching
-The downloader must cache downloaded resources that include a `date_modified` attribute in their url.
+The downloader must cache downloaded resources that include a `date_modified` parameter in their url.
 The only exception is the top of the api (the projects catalog) which of course you must always download in order to see if anything has changed.
 
 Example:
@@ -16,3 +16,7 @@ Example:
     If the new date_modified is greater than our cached value then download the file.
     Otherwise use the cached language catalog.
 
+## Optimization
+The downloader must not download duplicate content. All content in the api is uniquely identified by it's url (excluding it's date_modified parameter).
+In order to prevent duplicate downloads the downloader should generate and store an md5 sum of the resource url. The suggested practice is to name the downloaded resource file with the md5 sum. e.g. `[md5 sum].json`
+Before the downloader downloads a resource from the api it should first check for a matching cached md5 sum and satisfy the *caching* requirements for it's related date_modified value.
