@@ -10,3 +10,5 @@ The Translator serves as the high level interaction between languages. e.g. lang
 
 ## Save Translation Projects
 The Translator must be able to persist changes to a translation project to the disk. This includes saving the changes to the files in addition to committing the changes to the translation project repository.
+
+On the ui side, translation changes will be automatically saved every 5 seconds. Because of this delay it is necessary stage the changes so that data is not lost when navigating around the ui. Then the staged changes will be saved at specific times or events within the program.
