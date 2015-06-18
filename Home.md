@@ -6,9 +6,6 @@ There are some cases where modules will need to be used in close conjunction, bu
 
 > Note: This is pseudo code. The actual implementation may differ slightly depending on the languages and tools available on each platform.
 
-## *
-Modules prefixed with `*` in this list are pending development or are incomplete.
-
 ## ts.Renderer
 Accepts structured text and outputs formatted user readable text.
 
@@ -19,7 +16,7 @@ Accepts structured text and outputs formatted user readable text.
 * `string renderUSFM(string input)`
 * `string renderDokuWiki(string input)`
 
-## * ts.Signer
+## ts.Signer
 Verifies and generates security signatures
 
 [[Signer Requirements]]
@@ -30,7 +27,7 @@ Verifies and generates security signatures
 * `privkey loadPrivateKey(string path)`
 * `string sign(privkey key, string data)` returns the signature
 
-## * ts.Exporter
+## ts.Exporter
 Exports a translation project into a specified format
 
 [[Exporter Requirements]]
@@ -41,7 +38,7 @@ Exports a translation project into a specified format
 * `string exportUSFM(project proj, string destpath)`
 * `string exportUSX(project proj, string destpath)`
 
-## * ts.Importer
+## ts.Importer
 Imports a translation from a supported file format into a translation project.
 
 [[Importer Requirements]]
@@ -52,7 +49,7 @@ Imports a translation from a supported file format into a translation project.
 * `project importUSFM(string sourcepath)`
 * `project importUSX(string sourcepath)`
 
-## * ts.Configurator
+## ts.Configurator
 Handles user and system configuration settings
 
 [[Configurator Requirements]]
@@ -65,7 +62,7 @@ Handles user and system configuration settings
 * `set(string key, int value)`
 * `set(string key, bool value)`
 
-## * ts.Translator
+## ts.Translator
 Manages the life cycle of translation projects
 
 [[Translator Requirements]]
@@ -76,7 +73,7 @@ Manages the life cycle of translation projects
 * `language getLanguage(string id)`
 * `language[] getLanguages()`
 
-## * ts.Downloader
+## ts.Downloader
 Handles browsing and downloading resources from the server
 
 [[Downloader Requirements]]
@@ -88,7 +85,7 @@ Handles browsing and downloading resources from the server
 * `project downloadProject(project proj)`
 * `project[] downloadProjects()`
 
-## * ts.Indexer
+## ts.Indexer
 Generates and retrieves indexes from project sources. Also maintains the raw source files.
 
 [[Indexer Requirements]]
@@ -100,37 +97,37 @@ Generates and retrieves indexes from project sources. Also maintains the raw sou
 * `index(project proj, language lang, resource res, chapter chapt)`
 * `index(project proj, language lang, resource res, chapter chapt, frame fr)`
 
-## * ts.User
+## ts.User
 Manages the user profile
 
 [[User Requirements]]
 
-## * ts.Uploader
+## ts.Uploader
 Uploads translation projects to the server and performs necessary validation.
 
 [[Uploader Requirements]]
 
-## * ts.Reporter
+## ts.Reporter
 Handles user notifications within the system in addition to error reporting.
 
 [[Reporter Requirements]]
 
-## * ts.Navigator
+## ts.Navigator
 Maintains the navigation state within the program
 
 [[Navigator Requirements]]
 
-## * ts.Networker
+## ts.Networker
 Performs networking operations between program instances on the local network.
 
 [[Networker Requirements]]
 
-## * ts.Executor
+## ts.Executor
 Executes synchronous operations that maintain state and provide progress updates.
 
 [[Executor Requirements]]
 
-## * ts.Migrator
+## ts.Migrator
 Performs migration operations between program releases.
 
 [[Migrator Requirements]]
