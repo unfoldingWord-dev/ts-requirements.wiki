@@ -10,5 +10,3 @@ The Translator serves as the high level interaction between languages. e.g. lang
 
 ## Save Translation Projects
 The Translator must be able to persist changes to a translation project to the disk. This includes saving the changes to the files in addition to committing the changes to the translation project repository.
-
-> Note: The responsibility of persisting changes may be moved to a different module in the future.
