@@ -16,3 +16,6 @@ Developing modules in the correct order will allow the implementation of feature
 
 ##Feature Priority
 Features often have requirements, or the system as a whole makes more sense if certain features are developed before others. You can view the current suggested order of feature development at the [[Feature Priority]].
+
+##Feature Module Relationship
+Features require certain modules in order to function properly. You can view which modules each feature requires at the [[Feature Module Relationship]].
