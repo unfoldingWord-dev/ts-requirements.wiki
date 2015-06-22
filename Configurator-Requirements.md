@@ -1,6 +1,6 @@
 The Configurator provides a unified system for managing application settings.
 
-> [Interface](https://github.com/unfoldingWord-dev/ts-requirements/wiki#tsconfigurator)
+> [Interface](https://github.com/unfoldingWord-dev/ts-requirements/wiki/Module-Interfaces#tsconfigurator)
 
 ##Defaults
 The Configurator must be able to read default settings from a configuration file.
