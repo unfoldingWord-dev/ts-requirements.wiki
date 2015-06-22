@@ -1,6 +1,6 @@
 The Translator manages all the projects and languages in the application.
 
-> [Interface](https://github.com/unfoldingWord-dev/ts-requirements/wiki#tstranslator)
+> [Interface](https://github.com/unfoldingWord-dev/ts-requirements/wiki/Module-Interfaces#tstranslator)
 
 ## Access Projects
 The Translator serves as the high level interaction between translation projects and their files on the disk. e.g. translation projects are loaded from the disk and made available through the Translator. 
