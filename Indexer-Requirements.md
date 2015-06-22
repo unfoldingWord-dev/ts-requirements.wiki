@@ -1,6 +1,6 @@
 The Indexer provides a performance boost by breaking downloaded resources into manageable pieces. This will be used in conjunction with the [Downloader](https://github.com/unfoldingWord-dev/ts-requirements/wiki/Module-Interfaces#tsdownloader).
 
-> [Interface](https://github.com/unfoldingWord-dev/ts-requirements/wiki#tsindexer)
+> [Interface](https://github.com/unfoldingWord-dev/ts-requirements/wiki/Module-Interfaces#tsindexer)
 
 ## Generate Indexes
 The Indexer must be able to index a project with all of it's related resources.
