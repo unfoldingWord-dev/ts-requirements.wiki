@@ -122,12 +122,12 @@ Performs networking operations between program instances on the local network.
 
 [[Networker Requirements]]
 
-## ts.Executor
+## ts.Executor (uncertain)
 Executes synchronous operations that maintain state and provide progress updates.
 
 [[Executor Requirements]]
 
-## ts.Migrator
+## ts.Migrator (uncertain)
 Performs migration operations between program releases.
 
 [[Migrator Requirements]]
