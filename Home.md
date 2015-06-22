@@ -1,4 +1,9 @@
-Welcome to the ts-requirements wiki!
+##Terminology
+Please understand the difference between features and modules.
+* **Features** define the desired outcomes (requirements) to user interaction.
+* **Modules** are logical building blocks that satisfy feature requirements.
+
+Modules may have their own requirements that do not directly relate to any feature.
 
 ##Modules Specifications
 translationStudio is broken up into a set of distinct and decoupled modules. This organization of logic allows developers to easily work on different components that connect seamlessly together and make test driven development must simpler to implement.
