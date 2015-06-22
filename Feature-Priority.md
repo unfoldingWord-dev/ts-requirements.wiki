@@ -1,4 +1,4 @@
-This is a list of features in order of their suggested development priority. This is not a strict rule, but a guideline to help developers understand feature requirements.
+This is a list of features in order of their suggested development priority. This is not a strict rule, but a guideline to help developers understand feature requirements. Each of these features can be found in [/features](https://github.com/unfoldingWord-dev/ts-requirements/tree/master/features).
 
 * termse_of_use
 * settings
