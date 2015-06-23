@@ -56,6 +56,10 @@ Maintains the navigation state within the program
 
 [[Navigator Requirements]]
 
+*Public Methods*
+
+> The navigator is a new module and an interface has not been defined for it yet. The interface will evolve as the first version of the module is developed.
+
 ## ts.Translator
 Manages the life cycle of translation projects
 
