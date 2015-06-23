@@ -1,4 +1,4 @@
-Here is an overview of modules and their interfaces used in tS. If you would like to see how these modules interact with each other visit the [[Modules Diagrams]] page. Each of these modules should be self contained packages.
+Here is an overview of modules and their interfaces used in tS. This list is ordered by priority of development. If you would like to see how these modules interact with each other visit the [[Modules Diagrams]] page. Each of these modules should be self contained packages.
 
 There are some cases where modules will need to be used in close conjunction, but we'll need to work on keeping everything decoupled.
 
