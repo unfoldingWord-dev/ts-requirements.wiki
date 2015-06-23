@@ -10,10 +10,5 @@ translationStudio is broken up into a set of distinct and decoupled modules. Thi
 
 See [[Module Interfaces]] for detailed information about these modules.
 
-##Module Priority
-Developing modules in the correct order will allow the implementation of features to be to be accomplished more efficiently. You can view the current suggested order of module development at the [[Module Priority]]
-
-
 ##Feature Priority
 Features often have requirements, or the system as a whole makes more sense if certain features are developed before others. You can view the current suggested order of feature development at the [[Feature Priority]].
-You can also see what modules are required by each feature at the afore mentioned link.
