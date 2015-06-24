@@ -19,10 +19,17 @@ Contributing is very easy.
 5. Push your local branch to your fork.
 6. Create a pull request. See [Creating a pull request](https://help.github.com/articles/creating-a-pull-request/) for instructions.
 
+##Cloning Instructions
+If you are new to git or github all the cloning, branching, and forking can be confusing. Here is a quick step by step tutorial to help you set up your repositories.
+
+1. **Create a github account**. Once you have an account you'll probably want to generate an ssh key so you don't have to enter your username and password each time you push your code to github. Read the [Generating SSH Keys](https://help.github.com/articles/generating-ssh-keys/) article for further instructions.
+2. **Fork this repository**. See [Fork a repo] for instructions. You do not have permission to change this repository directly so you need to copy (fork) it.
+3. **Clone your fork**. This will place a copy of your forked repository onto your computer where you will work on the code.
+3. **Add upstream as a remote**. This will allow you to pull updates from the upstream repository into your repository. See [Configuring a remote for a fork](https://help.github.com/articles/configuring-a-remote-for-a-fork/) for instructions.
+
 [git branching model]:http://nvie.com/posts/a-successful-git-branching-model
 [Fork a repo]:https://help.github.com/articles/fork-a-repo/
 [Git]:https://git-scm.com/documentation
 [GitHub]:https://help.github.com/
-
 [ts-desktop]:https://github.com/unfoldingWord-dev/ts-desktop
 [ts-android]:https://github.com/unfoldingWord-dev/ts-android
