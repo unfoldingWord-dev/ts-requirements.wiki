@@ -1,6 +1,6 @@
 These rules apply to contributions made to the [ts-android] and [ts-desktop] repositories.
 
-##Agreement
+##License
 By contributing to these projects you agree to the release your code according to the license specified in the LICENSE file in the relative repository.
 
 ##Expectations
