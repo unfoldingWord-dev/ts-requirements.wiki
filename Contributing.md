@@ -1,4 +1,4 @@
-By contributing to these projects you agree to the release your code according to the license specified in the LICENSE file.
+By contributing to these projects you agree to the release your code according to the license specified in the LICENSE file in the relative repository.
 
 ##Expectations
 These projects use [Git] and [GitHub] to manage all code and issues. You must be familiar with both [Git] and [GitHub] in order to be an effective contributor. Please take the time to search for and read all relevant documentation on these tools before asking for help. 
