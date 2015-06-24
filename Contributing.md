@@ -23,7 +23,7 @@ Contributing is very easy.
 If you are new to git or github all the cloning, branching, and forking can be confusing. Here is a quick step by step tutorial to help you set up your repositories.
 
 1. **Create a github account**. Once you have an account you'll probably want to generate an ssh key so you don't have to enter your username and password each time you push your code to github. Read the [Generating SSH Keys](https://help.github.com/articles/generating-ssh-keys/) article for further instructions.
-2. **Fork this repository**. See [Fork a repo] for instructions. You do not have permission to change this repository directly so you need to copy (fork) it.
+2. **Fork the upstream repository**. See [Fork a repo] for instructions. You do not have permission to change the upstream repository directly so you need to copy (fork) it.
 3. **Clone your fork**. This will place a copy of your forked repository onto your computer where you will work on the code.
 3. **Add upstream as a remote**. This will allow you to pull updates from the upstream repository into your repository. See [Configuring a remote for a fork](https://help.github.com/articles/configuring-a-remote-for-a-fork/) for instructions.
 
