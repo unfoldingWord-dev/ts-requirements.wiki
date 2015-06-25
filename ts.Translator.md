@@ -7,7 +7,9 @@ The Translator manages all the projects and languages in the application.
 * `ts.Translator.TargetLanguage getTargetLanguage(string targetLanguageId)` returns a target language by id
 * `ts.Translator.TargetLanguage getTargetLanguage(ts.Translator.Project p)` returns the current target language for the project
 * `ts.Translator.TargetLanguage[] getTargetLanguages()` returns the list of all target languages
+* `ts.Translator.TargetLanguage[] getTargetLanguages(ts.Translator.Project p)` returns a list of active target languages for the project
 * `ts.Translator.TargetLanguage getLastTargetlanguage()` returns the current target language for the last opened project
+* `ts.Translator.SourceLanguage[] getSourceLanguages(ts.Translator.Project p)` returns all the source languages in the project
 
 ##Sub Modules
 The translator organizes functionality into a few sub modules.
