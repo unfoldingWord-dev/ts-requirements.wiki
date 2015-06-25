@@ -1,6 +1,10 @@
 The Signer verifies and creates digital signatures for translations. For an overview of the entire signing process (not just what happens on the app) read the [Signing Overview](https://door43.org/en/dev/signing).
 
-> [Interface](https://github.com/unfoldingWord-dev/ts-requirements/wiki/Module-Interfaces#tssigner)
+##Interface
+* `enum verifySignature(pubkey key, string sig, string data)`
+* `pubkey loadPublicKey(string path)`
+* `privkey loadPrivateKey(string path)`
+* `string sign(privkey key, string data)` returns the signature
 
 ## Load Keys
 The Signer must be able to load public and private keys that can then be used in the signing and verification process. Most often public keys will come in the form of a Signing Identity (SI). Please read the Signing Identity Format section in [Signing Overview](https://door43.org/en/dev/signing) for details on how the SI is structured.
