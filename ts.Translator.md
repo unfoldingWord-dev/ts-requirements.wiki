@@ -21,7 +21,7 @@ The translator organizes functionality into a few sub modules.
 ## Access Projects
 The Translator serves as the high level interaction between translation projects and their files on the disk. e.g. translation projects are loaded from the disk and made available through the Translator. 
 
-This will require some coordination with the [Downloader](https://github.com/unfoldingWord-dev/ts-requirements/wiki/Module-Interfaces#tsdownloader) (indirectly) and [Indexer](https://github.com/unfoldingWord-dev/ts-requirements/wiki/Module-Interfaces#tsindexer).
+This will require some coordination with the [[ts.Downloader]] (indirectly) and [[ts.Indexer]].
 
 ###Example Code
 Here's some pseudo code illustrating how access to the projects should be handled. This structure strives to provide simple methods for accessing required objects while keeping things as loosely coupled as possible.
