@@ -3,4 +3,7 @@ A project at a high level is some digital content that has been prepared to be t
 The translated content is further organized into chapters ([[ts.Translator.Chapter]]) and frames ([[ts.Translator.Frame]]). This organization allows translators to work on a small piece of the project at a time.
 
 ##Interface
-> unknown at the moment
+* `ts.Translator.Chapter getChapter(string chapterId)`
+* `ts.Translator.Chapter[] getChapters()`
+* `ts.Translator.Frame getFrame(string chapterId, string frameId)`
+* `ts.Translator.SourceLanguage getSourceLanguage()`
