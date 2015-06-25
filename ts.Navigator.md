@@ -1,6 +1,9 @@
 The Navigator maintains the navigational history and is the primary method of navigation within the application.
 Navigational events will be triggered which may be handled by UI components in a loosely coupled manner. The result is a framework agnostic of UI implementation.
 
+##Interface
+> unknown at the moment
+
 ##Track History
 The navigator should maintain the history of navigation commands in the same way that a browser maintains browsing history for the back button.
 
