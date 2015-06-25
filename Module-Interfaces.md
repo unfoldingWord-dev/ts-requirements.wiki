@@ -42,7 +42,7 @@ Handles browsing and downloading resources from the server. The application will
 * `project[] downloadProjects()`
 
 ## ts.Renderer
-Accepts structured text and outputs formatted user readable text.
+Accepts structured text and outputs formatted user readable text. The text found in resources downloaded from the server or pre-packaged with the application may be structured in a number of different formats. The renderer will the text for viewing in the ui.
 
 [[Renderer Requirements]]
 
