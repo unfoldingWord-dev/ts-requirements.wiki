@@ -7,3 +7,4 @@ The translated content is further organized into chapters ([[ts.Translator.Chapt
 * `ts.Translator.Chapter[] getChapters()`
 * `ts.Translator.Frame getFrame(string chapterId, string frameId)`
 * `ts.Translator.SourceLanguage getSourceLanguage()`
+* `ts.Translator.SourceLanguage[] getSourceLanguages()` convenience method to return all source languages for the project
