@@ -1,10 +1,11 @@
 The reporter provide a one stop solution for reporting information, warnings, and errors in the application.
 
 ##Interface
-* `string exportProject(project proj, string destpath)`
-* `string exportDokuWiki(project proj, string destpath)`
-* `string exportUSFM(project proj, string destpath)`
-* `string exportUSX(project proj, string destpath)`
+* `logNotice(string message)`
+* `logWarning(string message)`
+* `logError(string message)`
+* `reportBug(string message=null)`
+* `reportCrash(string message=null)`
 
 ##Notification Levels
 The reporter will need to support notifications at the following levels of severity
