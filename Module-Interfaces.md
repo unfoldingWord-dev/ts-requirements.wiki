@@ -66,12 +66,13 @@ Manages the life cycle of translation projects
 [[Translator Requirements]]
 
 *Public Methods*
-* `project getProject(string id)`
-* `project[] getProjects()`
-* `language getLanguage(string id)`
-* `language[] getLanguages()`
-* `stageTranslation(frame fr, string text)` stages the changes to be saved
-* `saveTranslation()` performs the actual save
+* `project getLastProject()` returns the project that was last opened
+* `project getProject(string projectId, string sourceLanguageId, string resourceId)` return a project by id
+* `project[] getProjects()` returns the list of all projects
+* `targetLanguage getTargetLanguage(string targetLanguageId)` returns a target language by id
+* `targetLanguage getTargetLanguage(project p)` returns the current target language for the project
+* `targetLanguage[] getTargetLanguages()` returns the list of all target languages
+* `targetLanguage getLastTargetlanguage()` returns the current target language for the last opened project
 
 ## ts.User
 Manages the user profile
