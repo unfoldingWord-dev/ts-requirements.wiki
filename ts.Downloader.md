@@ -81,4 +81,4 @@ You can see that the actual data from the api is all stored in the `data` direct
 The downloader should remove cached resources that are no longer in use. Changes to the api or other events may introduce stale resources within the application. The downloader should be prepared to clean up orphaned resources.
 
 ## Indexing
-The downloader will interact with the [Indexer](https://github.com/unfoldingWord-dev/ts-requirements/wiki#tsindexer) in some fashion that's not clear at this moment. When new resources are downloader the indexer will need to be notified so that stale indexes can be rebuilt.
+The downloader will interact with the [[ts.Indexer]] in some fashion that's not clear at this moment. When new resources are downloader the indexer will need to be notified so that stale indexes can be rebuilt.
