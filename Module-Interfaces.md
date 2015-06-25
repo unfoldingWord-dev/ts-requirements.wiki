@@ -18,8 +18,6 @@ Handles user and system configuration settings. e.g. if you want to retrieve or 
 ## [[ts.Indexer]]
 Generates and retrieves indexes from project sources. This is particular important in mobile environments where resources are limited. Generating an index of the project sources will allow the application to retrieve only the necessary information thus conserving resources.
 
-[[Indexer Requirements]]
-
 *Public Methods*
 * `index(project proj)`
 * `index(project proj, language lang)`
@@ -29,8 +27,6 @@ Generates and retrieves indexes from project sources. This is particular importa
 
 ## [[ts.Downloader]]
 Handles browsing and downloading resources from the server. The application will come pre-packaged with resources, however updates will become available from time to time. The downloader will provide the interface between the server api and the resources available on the app.
-
-[[Downloader Requirements]]
 
 *Public Methods*
 * `project[] downloadProjectList()`
@@ -42,8 +38,6 @@ Handles browsing and downloading resources from the server. The application will
 ## [[ts.Renderer]]
 Accepts structured text and outputs formatted user readable text. The text found in resources downloaded from the server or pre-packaged with the application may be structured in a number of different formats. The renderer will the text for viewing in the ui.
 
-[[Renderer Requirements]]
-
 *Public Methods*
 * `string renderUSX(string input)`
 * `string renderUSFM(string input)`
@@ -52,16 +46,12 @@ Accepts structured text and outputs formatted user readable text. The text found
 ## [[ts.Navigator]]
 Maintains the navigation state within the program. The application ui will remain loosely coupled so that it can be easily updated/fixed/changed. The navigator will serve as the boilerplate on which the ui functions. In general the ui should *only* communicate directly with the navigator.
 
-[[Navigator Requirements]]
-
 *Public Methods*
 
 > The navigator is a new module and an interface has not been defined for it yet. The interface will evolve as the first version of the module is developed.
 
 ## [[ts.Translator]]
 Manages the life cycle of translation projects
-
-[[Translator Requirements]]
 
 *Public Methods*
 * `project getLastProject()` returns the project that was last opened
@@ -81,8 +71,6 @@ Uploads translation projects to the server and performs necessary validation.
 ## [[ts.Reporter]]
 Handles user notifications within the system in addition to error reporting.
 
-[[Reporter Requirements]]
-
 *Public Methods*
 * `logNotice(string message)`
 * `logWarning(string message)`
@@ -92,8 +80,6 @@ Handles user notifications within the system in addition to error reporting.
 
 ## [[ts.Exporter]]
 Exports a translation project into a specified format
-
-[[Exporter Requirements]]
 
 *Public Methods*
 * `string exportProject(project proj, string destpath)`
@@ -115,8 +101,6 @@ Performs networking operations between program instances on the local network.
 
 ## [[ts.Signer]]
 Verifies and generates security signatures
-
-[[Signer Requirements]]
 
 *Public Methods*
 * `enum verifySignature(pubkey key, string sig, string data)`
