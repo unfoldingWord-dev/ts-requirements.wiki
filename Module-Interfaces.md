@@ -4,7 +4,7 @@ There are some cases where modules will need to be used in close conjunction, bu
 
 > Note: This is pseudo code. The actual implementation may differ slightly depending on the languages and tools available on each platform.
 
-## ts.Configurator
+## [[ts.Configurator]]
 Handles user and system configuration settings. e.g. if you want to retrieve or store a setting in the application you must talk to the configurator.
 
 [[Configurator Requirements]]
@@ -17,7 +17,7 @@ Handles user and system configuration settings. e.g. if you want to retrieve or 
 * `set(string key, int value)`
 * `set(string key, bool value)`
 
-## ts.Indexer
+## [[ts.Indexer]]
 Generates and retrieves indexes from project sources. This is particular important in mobile environments where resources are limited. Generating an index of the project sources will allow the application to retrieve only the necessary information thus conserving resources.
 
 [[Indexer Requirements]]
@@ -29,7 +29,7 @@ Generates and retrieves indexes from project sources. This is particular importa
 * `index(project proj, language lang, resource res, chapter chapt)`
 * `index(project proj, language lang, resource res, chapter chapt, frame fr)`
 
-## ts.Downloader
+## [[ts.Downloader]]
 Handles browsing and downloading resources from the server. The application will come pre-packaged with resources, however updates will become available from time to time. The downloader will provide the interface between the server api and the resources available on the app.
 
 [[Downloader Requirements]]
@@ -41,7 +41,7 @@ Handles browsing and downloading resources from the server. The application will
 * `project downloadProject(project proj)`
 * `project[] downloadProjects()`
 
-## ts.Renderer
+## [[ts.Renderer]]
 Accepts structured text and outputs formatted user readable text. The text found in resources downloaded from the server or pre-packaged with the application may be structured in a number of different formats. The renderer will the text for viewing in the ui.
 
 [[Renderer Requirements]]
@@ -51,7 +51,7 @@ Accepts structured text and outputs formatted user readable text. The text found
 * `string renderUSFM(string input)`
 * `string renderDokuWiki(string input)`
 
-## ts.Navigator
+## [[ts.Navigator]]
 Maintains the navigation state within the program. The application ui will remain loosely coupled so that it can be easily updated/fixed/changed. The navigator will serve as the boilerplate on which the ui functions. In general the ui should *only* communicate directly with the navigator.
 
 [[Navigator Requirements]]
@@ -60,7 +60,7 @@ Maintains the navigation state within the program. The application ui will remai
 
 > The navigator is a new module and an interface has not been defined for it yet. The interface will evolve as the first version of the module is developed.
 
-## ts.Translator
+## [[ts.Translator]]
 Manages the life cycle of translation projects
 
 [[Translator Requirements]]
@@ -74,17 +74,13 @@ Manages the life cycle of translation projects
 * `targetLanguage[] getTargetLanguages()` returns the list of all target languages
 * `targetLanguage getLastTargetlanguage()` returns the current target language for the last opened project
 
-## ts.User
+## [[ts.User]]
 Manages the user profile
 
-[[User Requirements]]
-
-## ts.Uploader
+## [[ts.Uploader]]
 Uploads translation projects to the server and performs necessary validation.
 
-[[Uploader Requirements]]
-
-## ts.Reporter
+## [[ts.Reporter]]
 Handles user notifications within the system in addition to error reporting.
 
 [[Reporter Requirements]]
@@ -96,7 +92,7 @@ Handles user notifications within the system in addition to error reporting.
 * `reportBug(string message=null)`
 * `reportCrash(string message=null)`
 
-## ts.Exporter
+## [[ts.Exporter]]
 Exports a translation project into a specified format
 
 [[Exporter Requirements]]
@@ -107,10 +103,8 @@ Exports a translation project into a specified format
 * `string exportUSFM(project proj, string destpath)`
 * `string exportUSX(project proj, string destpath)`
 
-## ts.Importer
+## [[ts.Importer]]
 Imports a translation from a supported file format into a translation project.
-
-[[Importer Requirements]]
 
 *Public Methods*
 * `project importProject(string sourcepath)`
@@ -118,12 +112,10 @@ Imports a translation from a supported file format into a translation project.
 * `project importUSFM(string sourcepath)`
 * `project importUSX(string sourcepath)`
 
-## ts.Networker
+## [[ts.Networker]]
 Performs networking operations between program instances on the local network.
 
-[[Networker Requirements]]
-
-## ts.Signer
+## [[ts.Signer]]
 Verifies and generates security signatures
 
 [[Signer Requirements]]
@@ -134,12 +126,8 @@ Verifies and generates security signatures
 * `privkey loadPrivateKey(string path)`
 * `string sign(privkey key, string data)` returns the signature
 
-## ts.Executor (uncertain)
+## [[ts.Executor]] (uncertain)
 Executes synchronous operations that maintain state and provide progress updates.
 
-[[Executor Requirements]]
-
-## ts.Migrator (uncertain)
+## [[ts.Migrator]] (uncertain)
 Performs migration operations between program releases.
-
-[[Migrator Requirements]]
