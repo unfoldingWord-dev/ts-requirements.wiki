@@ -7,6 +7,47 @@ The Translator serves as the high level interaction between translation projects
 
 This will require some coordination with the [Downloader](https://github.com/unfoldingWord-dev/ts-requirements/wiki/Module-Interfaces#tsdownloader) (indirectly) and [Indexer](https://github.com/unfoldingWord-dev/ts-requirements/wiki/Module-Interfaces#tsindexer).
 
+Here's some pseudo code illustrating how access to the projects should be handled. This structure strives to provide simple methods for accessing required objects while keeping things as loosely coupled as possible.
+
+    // load last project and target language
+    p = translator.getLastProject()
+    tl = translator.getLastTargetLanguage()
+
+    // load project and target language
+    p = translator.getProject(pid, lid, rid)
+    tl = translator.getTargetLanguage(p)
+
+    // load chapter and frames
+    c = p.getChapter(cid)
+    f = c.getFrame(fid)
+    f = p.getFrame(cid, fid)
+
+    // load source and translation
+    s = f.getSource()
+    text = tl.getTranslation(f)
+
+    // work on text
+    tl.saveTranslation(f, text)
+
+Notice there are two ways to get a project and target language. You can either ask for what was last opened or specifically look them up by id. If for any reason what was "last opened" cannot be found the result should be null.
+
+Below is some pseudo code illustrating what information needs to be stored for the projects. At any point in time the application will only remember the last used source language, resource, and target language for each project. If the user changes any of those configurations the settings for that project will be updated.
+
+
+    # language settings for projects
+    // key[project] -> value[source, resource, target]
+    key[obs] -> value[en, ulb, fr]
+    key[gen] -> value[aa, udb, de]
+    key[ch1] -> value[aa, ulb, de]
+    ...
+
+    # last open project settings
+    key[last_project_id] -> value[ch1]
+    key[last_chapter] -> value[1]
+    key[last_frame] -> value[1]
+
+If a situation arises where any of this information is missing or corrupt the module should be prepared to handle that. For example if any of the last open project settings are missing or invalid the module should respond as if a project has never been selected.
+
 ## Access Languages
 The Translator serves as the high level interaction between languages. e.g. language definitions are loaded from the disk and made available through the Translator. The list of languages are available at the [translationStudio API](https://door43.org/en/dev/api/translationstudio) in the Target Languages Catalog. In order to ensure we have the most complete list of languages the project source languages (found in the languages catalogs) are union-ed with the Target Languages Catalog. Otherwise if a project source language were not otherwise defined in the Target Languages Catalog we would encounter errors when loading projects.
 
