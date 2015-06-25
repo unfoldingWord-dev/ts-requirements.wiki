@@ -1,6 +1,11 @@
 The Downloader accesses the [translationStudio API](https://door43.org/en/dev/api/translationstudio) in a data efficient manner. Caching and incremental downloads allow users to browse available resources with minimal bandwidth consumption.
 
-> [Interface](https://github.com/unfoldingWord-dev/ts-requirements/wiki/Module-Interfaces#tsdownloader)
+##Interface
+* `project[] downloadProjectList()`
+* `language[] downloadLanguageList(project proj)`
+* `language downloadLanguage(project proj, language lang)`
+* `project downloadProject(project proj)`
+* `project[] downloadProjects()`
 
 ## Caching
 The downloader must cache downloaded resources that include a `date_modified` parameter in their url.
