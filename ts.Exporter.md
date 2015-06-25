@@ -1,6 +1,10 @@
 The Exporter compiles a translation project into shareable multiple formats. The output is either a single file or a zipped archive for ease of sharing.
 
-> [Interface](https://github.com/unfoldingWord-dev/ts-requirements/wiki/Module-Interfaces#tsexporter)
+##Interface
+* `string exportProject(project proj, string destpath)`
+* `string exportDokuWiki(project proj, string destpath)`
+* `string exportUSFM(project proj, string destpath)`
+* `string exportUSX(project proj, string destpath)`
 
 ## Project Archive
 > TODO: finish
