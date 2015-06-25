@@ -67,4 +67,20 @@ On the ui side, translation changes will be automatically saved every 5 seconds.
 ## Project File Structure
 A translation project is stored on the disk as a git repository. These repositories have a specific folder structure that satisfies needs on the server as well as local translation management.
 
-> TODO: give folder structure layout
+    uw-obs-de/
+             |-.git/
+             |-01/
+             |   |-01.txt
+             |   |-02.txt
+             |   ...
+             |   |-reference.txt
+             |   |-title.txt
+             |
+             |-02/
+             ...
+             |-manifest.json
+             |-READY
+
+Within the project directory is of course the `.git` directory, a `manifest.json` file that keeps track of the source language version, and a `READY` file that indicates the translation finished. Both the `manifest.json` and `READY` files are strictly for use by the server (once pushed). The rest of the directories are the chapters.
+
+Within each chapter directory are files for each frame as well as the chapter reference and title.
