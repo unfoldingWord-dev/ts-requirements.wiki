@@ -30,7 +30,7 @@ Generates and retrieves indexes from project sources. This is particular importa
 * `index(project proj, language lang, resource res, chapter chapt, frame fr)`
 
 ## ts.Downloader
-Handles browsing and downloading resources from the server
+Handles browsing and downloading resources from the server. The application will come pre-packaged with resources, however updates will become available from time to time. The downloader will provide the interface between the server api and the resources available on the app.
 
 [[Downloader Requirements]]
 
