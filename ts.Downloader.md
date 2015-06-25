@@ -1,4 +1,4 @@
-The Downloader accesses the [translationStudio API](https://door43.org/en/dev/api/translationstudio) in a data efficient manner. Caching and incremental downloads allow users to browse available resources with minimal bandwidth consumption.
+The Downloader accesses the [translationStudio API](https://door43.org/en/dev/api/translationstudio) in a data efficient manner. Caching and incremental downloads allow users to browse available content with minimal bandwidth consumption.
 
 ##Interface
 * `project[] downloadProjectList()`
@@ -8,7 +8,7 @@ The Downloader accesses the [translationStudio API](https://door43.org/en/dev/ap
 * `project[] downloadProjects()`
 
 ## Caching
-The downloader must cache downloaded resources that include a `date_modified` parameter in their url.
+The downloader must cache downloaded content that include a `date_modified` parameter in their url.
 The only exception is the top of the api (the projects catalog) which of course you must always download in order to see if anything has changed.
 
 Example:
@@ -25,8 +25,8 @@ Example:
 
 ## Optimization
 The downloader must not download duplicate content. All content in the api is uniquely identified by it's url (excluding any query parameters).
-In order to prevent duplicate downloads the downloader should generate and store an md5 sum of the resource url. The suggested practice is to name the downloaded resource file with the md5 sum. e.g. `[md5 sum].json`.
-Before the downloader downloads a resource from the api it should first check for a matching cached md5 sum and satisfy the *caching* requirements for it's related date_modified value.
+In order to prevent duplicate downloads the downloader should generate and store an md5 sum of the content's url. The suggested practice is to name the downloaded content file with the md5 sum. e.g. `[md5 sum].json`.
+Before the downloader downloads some content from the api it should first check for a matching cached md5 sum and satisfy the *caching* requirements for it's related date_modified value.
 
 Example:
 
@@ -43,7 +43,7 @@ Example:
     Follow the *caching* requirements for the related date_modified value and the new date_modified value.
 
 ###Example Downloads Directory
-Here is a contrived example of how the downloaded resources will look like on the filesystem.
+Here is a contrived example of what the downloaded content will look like on the filesystem.
 
     /
     |-data/
@@ -75,10 +75,10 @@ Here is a contrived example of how the downloaded resources will look like on th
                         |-source.link (contains "0b4048ac273900b98e731ac070d5b953")
                         |-terms.link (contains "0bb69e596195560ab94bbb1bba60a4c6")
 
-You can see that the actual data from the api is all stored in the `data` directory while the relative structure of the available resources are organized in a meaningful way.
+You can see that the actual data from the api is all stored in the `data` directory while the relative structure of the available content is organized in a meaningful way.
 
 ## Garbage Collection
-The downloader should remove cached resources that are no longer in use. Changes to the api or other events may introduce stale resources within the application. The downloader should be prepared to clean up orphaned resources.
+The downloader should remove cached content that is no longer in use. Changes to the api or other events may introduce stale content within the application. The downloader should be prepared to clean up stale content.
 
 ## Indexing
-The downloader will interact with the [[ts.Indexer]] in some fashion that's not clear at this moment. When new resources are downloader the indexer will need to be notified so that stale indexes can be rebuilt.
+The downloader will interact with the [[ts.Indexer]] in some fashion that's not clear at this moment. When new content is downloaded the indexer will need to be notified so that stale indexes can be rebuilt.
