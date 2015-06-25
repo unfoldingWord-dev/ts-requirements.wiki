@@ -88,6 +88,13 @@ Handles user notifications within the system in addition to error reporting.
 
 [[Reporter Requirements]]
 
+*Public Methods*
+* `logNotice(string message)`
+* `logWarning(string message)`
+* `logError(string message)`
+* `reportBug(string message=null)`
+* `reportCrash(string message=null)`
+
 ## ts.Exporter
 Exports a translation project into a specified format
 
