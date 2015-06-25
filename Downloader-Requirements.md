@@ -37,6 +37,41 @@ Example:
     Look for a matching cached md5 sum.
     Follow the *caching* requirements for the related date_modified value and the new date_modified value.
 
+###Example Downloads Directory
+Here is a contrived example of how the downloaded resources will look like on the filesystem.
+
+    /
+    |-data/
+    |     |-00e695f3344c703eddc07b9b2c7a176e
+    |     |-0a7c27d190de21880cfbda683fea6837
+    |     |-0a7c27d190de21880cfbda683fea6837
+    |     |-0a6755d4992b2d0e7b81464bb2bef29f
+    |     |-0af71949049c563295978b846a2e6d1e
+    |     |-0b4048ac273900b98e731ac070d5b953
+    |     |-0bb69e596195560ab94bbb1bba60a4c6
+    |     ...
+    |     |-0a9d293d12b3fe501c7d256f90c77dd1
+    |
+    |-sourceTranslations/
+          |-projects_catalog.link (contains "00e695f3344c703eddc07b9b2c7a176e")
+          |-obs/
+          ...
+          |-gen/
+               |-languages_catalog.link (contains "0a7c27d190de21880cfbda683fea6837")
+               |-ar/
+               ...
+               |-en/
+                   |-resources_catalog.link (contains "0a7c27d190de21880cfbda683fea6837")
+                   |-udb/
+                   ...
+                   |-ulb/
+                        |-checking_questions.link (contains "0a6755d4992b2d0e7b81464bb2bef29f")
+                        |-notes.link (contains "0af71949049c563295978b846a2e6d1e")
+                        |-source.link (contains "0b4048ac273900b98e731ac070d5b953")
+                        |-terms.link (contains "0bb69e596195560ab94bbb1bba60a4c6")
+
+You can see that the actual data from the api is all stored in the `data` directory while the relative structure of the available resources are organized in a meaningful way.
+
 ## Garbage Collection
 The downloader should remove cached resources that are no longer in use. Changes to the api or other events may introduce stale resources within the application. The downloader should be prepared to clean up orphaned resources.
 
