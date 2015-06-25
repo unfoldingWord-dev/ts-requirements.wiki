@@ -1,13 +1,13 @@
 The Translator manages all the projects and languages in the application.
 
 ##Interface
-* `project getLastProject()` returns the project that was last opened
-* `project getProject(string projectId, string sourceLanguageId, string resourceId)` return a project by id
-* `project[] getProjects()` returns the list of all projects
-* `targetLanguage getTargetLanguage(string targetLanguageId)` returns a target language by id
-* `targetLanguage getTargetLanguage(project p)` returns the current target language for the project
-* `targetLanguage[] getTargetLanguages()` returns the list of all target languages
-* `targetLanguage getLastTargetlanguage()` returns the current target language for the last opened project
+* `ts.Translator.Project getLastProject()` returns the project that was last opened
+* `ts.Translator.Project getProject(string projectId, string sourceLanguageId, string resourceId)` return a project by id
+* `ts.Translator.Project[] getProjects()` returns the list of all projects
+* `ts.Translator.TargetLanguage getTargetLanguage(string targetLanguageId)` returns a target language by id
+* `ts.Translator.TargetLanguage getTargetLanguage(ts.Translator.Project p)` returns the current target language for the project
+* `ts.Translator.TargetLanguage[] getTargetLanguages()` returns the list of all target languages
+* `ts.Translator.TargetLanguage getLastTargetlanguage()` returns the current target language for the last opened project
 
 ##Sub Modules
 The translator organizes functionality into a few sub modules.
