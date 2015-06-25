@@ -18,7 +18,7 @@ Handles user and system configuration settings. e.g. if you want to retrieve or 
 * `set(string key, bool value)`
 
 ## ts.Indexer
-Generates and retrieves indexes from project sources.
+Generates and retrieves indexes from project sources. This is particular important in mobile environments where resources are limited. Generating an index of the project sources will allow the application to retrieve only the necessary information thus conserving resources.
 
 [[Indexer Requirements]]
 
