@@ -19,7 +19,7 @@ The reporter must log notifications it receives. This log will be used for debug
 * application version
 * small stack trace (if possible). Just a few of the most recent callers.
 
-Some of the information above is noted as `if possible` because that information must not be manually supplied when creating the notification. Therefore the possibility of collecting that information dynamically will depend on the platform.
+Some of the information above is noted as `if possible` because that information must not be manually supplied when creating the notification (for ease of implementation and to reduce errors). Therefore the possibility of collecting that information dynamically will depend on the platform.
 
 ##Reporting to Github
 The reporter must be able to submit issues to github using a [personal access token](https://help.github.com/articles/creating-an-access-token-for-command-line-use/) to communicate with the [GitHub API](https://developer.github.com/v3/). The reporter should be able to submit two types of issues to GitHub:
