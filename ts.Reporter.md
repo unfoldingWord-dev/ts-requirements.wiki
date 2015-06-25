@@ -1,6 +1,10 @@
 The reporter provide a one stop solution for reporting information, warnings, and errors in the application.
 
-> [Interface](https://github.com/unfoldingWord-dev/ts-requirements/wiki/Module-Interfaces#tsreporter)
+##Interface
+* `string exportProject(project proj, string destpath)`
+* `string exportDokuWiki(project proj, string destpath)`
+* `string exportUSFM(project proj, string destpath)`
+* `string exportUSX(project proj, string destpath)`
 
 ##Notification Levels
 The reporter will need to support notifications at the following levels of severity
