@@ -7,7 +7,7 @@ The Translator serves as the high level interaction between translation projects
 
 This will require some coordination with the [Downloader](https://github.com/unfoldingWord-dev/ts-requirements/wiki/Module-Interfaces#tsdownloader) (indirectly) and [Indexer](https://github.com/unfoldingWord-dev/ts-requirements/wiki/Module-Interfaces#tsindexer).
 
-###Pseudo Code
+###Example Code
 Here's some pseudo code illustrating how access to the projects should be handled. This structure strives to provide simple methods for accessing required objects while keeping things as loosely coupled as possible.
 
     // load last project and target language
@@ -32,7 +32,7 @@ Here's some pseudo code illustrating how access to the projects should be handle
 
 Notice there are two ways to get a project and target language. You can either ask for what was last opened or specifically look them up by id. If for any reason what was "last opened" cannot be found the result should be null.
 
-###Pseudo Settings
+###Example Settings
 Below is some pseudo code illustrating what information needs to be stored for the projects. At any point in time the application will only remember the last used source language, resource, and target language for each project. If the user changes any of those configurations the settings for that project will be updated.
 
 
