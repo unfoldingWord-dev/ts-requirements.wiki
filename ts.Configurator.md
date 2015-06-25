@@ -1,6 +1,12 @@
 The Configurator provides a unified system for managing application settings.
 
-> [Interface](https://github.com/unfoldingWord-dev/ts-requirements/wiki/Module-Interfaces#tsconfigurator)
+##Interface
+* `string getString(string key)`
+* `int getInt(string key)`
+* `bool getBool(string key)`
+* `set(string key, string value)`
+* `set(string key, int value)`
+* `set(string key, bool value)`
 
 ##Defaults
 The Configurator must be able to read default settings from a configuration file.
