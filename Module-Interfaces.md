@@ -5,7 +5,7 @@ There are some cases where modules will need to be used in close conjunction, bu
 > Note: This is pseudo code. The actual implementation may differ slightly depending on the languages and tools available on each platform.
 
 ## ts.Configurator
-Handles user and system configuration settings
+Handles user and system configuration settings. e.g. if you want to retrieve or store a setting in the application you must talk to the configurator.
 
 [[Configurator Requirements]]
 
