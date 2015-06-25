@@ -1,4 +1,4 @@
-The Indexer provides a performance boost by breaking downloaded resources into manageable pieces. This will be used in conjunction with the [Downloader](https://github.com/unfoldingWord-dev/ts-requirements/wiki/Module-Interfaces#tsdownloader).
+The Indexer provides a performance boost by breaking downloaded resources into manageable pieces. This will be used in conjunction with the [[ts.Downloader]].
 
 ##Interface
 * `index(project proj)`
