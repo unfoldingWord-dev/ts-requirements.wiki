@@ -1,6 +1,13 @@
 The Translator manages all the projects and languages in the application.
 
-> [Interface](https://github.com/unfoldingWord-dev/ts-requirements/wiki/Module-Interfaces#tstranslator)
+##Interface
+* `project getLastProject()` returns the project that was last opened
+* `project getProject(string projectId, string sourceLanguageId, string resourceId)` return a project by id
+* `project[] getProjects()` returns the list of all projects
+* `targetLanguage getTargetLanguage(string targetLanguageId)` returns a target language by id
+* `targetLanguage getTargetLanguage(project p)` returns the current target language for the project
+* `targetLanguage[] getTargetLanguages()` returns the list of all target languages
+* `targetLanguage getLastTargetlanguage()` returns the current target language for the last opened project
 
 ##Sub Modules
 The translator organizes functionality into a few sub modules.
