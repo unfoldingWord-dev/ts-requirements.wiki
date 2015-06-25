@@ -52,7 +52,7 @@ Accepts structured text and outputs formatted user readable text. The text found
 * `string renderDokuWiki(string input)`
 
 ## ts.Navigator
-Maintains the navigation state within the program
+Maintains the navigation state within the program. The application ui will remain loosely coupled so that it can be easily updated/fixed/changed. The navigator will serve as the boilerplate on which the ui functions. In general the ui should *only* communicate directly with the navigator.
 
 [[Navigator Requirements]]
 
