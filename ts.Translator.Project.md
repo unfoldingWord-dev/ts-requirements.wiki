@@ -8,3 +8,11 @@ The translated content is further organized into chapters ([[ts.Translator.Chapt
 * `ts.Translator.Frame getFrame(string chapterId, string frameId)`
 * `ts.Translator.SourceLanguage getSourceLanguage()`
 * `ts.Translator.SourceLanguage[] getSourceLanguages()` convenience method to return all source languages for the project
+* `string getTitle()` returns the title of the project
+* `string getDescription()` returns the description of the project
+* `string getImage()` returns the path to the project image
+* `string getSortKey()` returns the sort key
+* `ts.Translator.Term getTerm(string id)` returns a key term by id
+* `ts.Translator.Term[] getTerms()` returns all the key terms in the project
+
+> TODO: we need to spec out how the project meta will be handled. These are really just categories.
