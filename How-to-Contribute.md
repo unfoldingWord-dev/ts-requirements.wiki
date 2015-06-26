@@ -17,7 +17,7 @@ Contributing is very easy.
 3. Use the [git branching model].
 4. Add a feature, fix a bug, or make something awesome.
 5. Push your local branch to your fork.
-6. Create a pull request. See [Creating a pull request](https://help.github.com/articles/creating-a-pull-request/) for instructions.
+6. Create a pull request to the development branch on the upstream repository. See [Creating a pull request](https://help.github.com/articles/creating-a-pull-request/) for instructions.
 
 ##Cloning Instructions
 If you are new to git or github all the cloning, branching, and forking can be confusing. Here is a quick step by step tutorial to help you set up your repositories.
