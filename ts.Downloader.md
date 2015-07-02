@@ -23,6 +23,9 @@ Example:
     If the new date_modified is greater than our cached value then download the file.
     Otherwise use the cached language catalog.
 
+## Incremental
+The downloader must be able to download enough information to determine if there are new or updated projects on the server. e.g. the projects catalog, languages catalog, and resources catalog. This initial set of information will be used when setting up an UI for browsing online content. In this manner users will be able to browse the available content while downloading a minimal amount of data. When the user chooses, from the afore mentioned UI, some content to download at that point the downloader must be able to finish downloading the specified content. e.g. the source, notes, checking questions, etc.
+
 ## Optimization
 The downloader must not download duplicate content. All content in the api is uniquely identified by it's url (excluding any query parameters).
 In order to prevent duplicate downloads the downloader should generate and store an md5 sum of the content's url. The suggested practice is to name the downloaded content file with the md5 sum. e.g. `[md5 sum].json`.
