@@ -1,15 +1,15 @@
 The Translator manages all the projects and languages in the application.
 
 ##Interface
-* `ts.Translator.Project getLastProject()` returns the project that was last opened
-* `ts.Translator.Project getProject(string projectId, string sourceLanguageId, string resourceId)` return a project by id
-* `ts.Translator.Project[] getProjects(string preferredLocales[])` returns the list of all projects with their source language set to one of the preferred locales (so the user can read it) if possible.
-* `ts.Translator.TargetLanguage getTargetLanguage(string targetLanguageId)` returns a target language by id
-* `ts.Translator.TargetLanguage getTargetLanguage(ts.Translator.Project p)` returns the current target language for the project
-* `ts.Translator.TargetLanguage[] getTargetLanguages()` returns the list of all target languages
-* `ts.Translator.TargetLanguage[] getTargetLanguages(ts.Translator.Project p)` returns a list of active target languages for the project
-* `ts.Translator.TargetLanguage getLastTargetlanguage()` returns the current target language for the last opened project
-* `ts.Translator.SourceLanguage[] getSourceLanguages(ts.Translator.Project p)` returns all the source languages in the project
+* `Project getLastProject()` returns the project that was last opened
+* `Project getProject(string projectId, string sourceLanguageId, string resourceId)` return a project by id
+* `Project[] getProjects(string preferredLocales[])` returns the list of all projects with their source language set to one of the preferred locales (so the user can read it) if possible.
+* `TargetLanguage getTargetLanguage(string targetLanguageId)` returns a target language by id
+* `TargetLanguage getTargetLanguage(ts.Translator.Project p)` returns the current target language for the project
+* `TargetLanguage[] getTargetLanguages()` returns the list of all target languages
+* `TargetLanguage[] getTargetLanguages(Project p)` returns a list of active target languages for the project
+* `TargetLanguage getLastTargetlanguage()` returns the current target language for the last opened project
+* `SourceLanguage[] getSourceLanguages(Project p)` returns all the source languages in the project
 
 ##Sub Modules
 The translator organizes functionality into a few sub modules.
