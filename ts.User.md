@@ -2,8 +2,12 @@ The User contains information about the person that is using the application.
 
 ##Interface
 * `loadProfile(string key, string password = null)`
-* `setProfile(Profile p)`
 * `Profile createProfile(string key)`
+
+##Sub Modules
+The user organizes functionality into a few sub modules.
+
+* [[ts.User.Profile]]
 
 ##Mutli-User
 This module should be able to support multiple user profiles that can be loaded up by some key (possibly an email or name) with an optional password (for (de/en)cryption purposes). Only one profile may be loaded at any given time.
