@@ -50,33 +50,17 @@ Here's some pseudo code illustrating how access to the projects should be handle
 
 Notice there are two ways to get a project and target language. You can either ask for what was last opened or specifically look them up by id. If for any reason what was "last opened" cannot be found the result should be null.
 
-###Example Settings
-Below is some pseudo code illustrating what information needs to be stored for the projects. At any point in time the application will only remember the last used source language, resource, and target language for each project. If the user changes any of those configurations the settings for that project will be updated.
-
-
-    # language settings for projects
-    // key[project] -> value[source, resource, target]
-    key[obs] -> value[en, ulb, fr]
-    key[gen] -> value[aa, udb, de]
-    key[ch1] -> value[aa, ulb, de]
-    ...
-
-    # last open project settings
-    key[last_project_id] -> value[ch1]
-    key[last_chapter] -> value[1]
-    key[last_frame] -> value[1]
-
-If a situation arises where any of this information is missing or corrupt the module should be prepared to handle that. For example if any of the last open project settings are missing or invalid the module should respond as if a project has never been selected.
-
 ##Settings
-Below are the settings and their types that will be used by the translator
+At any point in time the application will only remember the last used source language, resource, and target language for each project. If the user changes any of those configurations the settings for that project will be updated. Below are the settings and their types that will be used by the translator:
 
-* string `last_project_id` 
-* string `last_chapter_id`
-* string `last_frame_id`
-* string `[project_id]_source_language_id`
-* string `[project_id]_resource_id`
-* string `[project_id]_target_language_id`
+* string `last_project_id` the id of the project that was last opened
+* string `last_chapter_id` the id id of the chapter that was last opened
+* string `last_frame_id` the id of the frame that was last opened
+* string `[project_id]_source_language_id` the id of the source language last used in the project
+* string `[project_id]_resource_id` the id of the resource last used in the project
+* string `[project_id]_target_language_id` the id of the target language last used in the project
+
+If a situation arises where any of this information is missing or corrupt the module should be prepared to handle that. For example if any of the last open project settings are missing or invalid the module should reset the related settings and respond as if a project was never been selected.
 
 ## Access Languages
 The Translator serves as the high level interaction between languages. e.g. language definitions are loaded from the disk and made available through the Translator. The list of languages are available at the [translationStudio API](https://door43.org/en/dev/api/translationstudio) in the Target Languages Catalog. In order to ensure we have the most complete list of languages the project source languages (found in the languages catalogs) are union-ed with the Target Languages Catalog. Otherwise if a project source language were not otherwise defined in the Target Languages Catalog we would encounter errors when loading projects.
