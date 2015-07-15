@@ -70,4 +70,4 @@ each file will be named appropriately so that the indexer can retrieve the infor
 Indexing the source will be more complex because there are two levels of separation: chapters and frames.
 
 ## Retrieve Indices
-The Indexer must be able to retrieve a variety of indexed content based on a set of parameters. The returned data will always be raw Json or an array of raw Json.
+The Indexer must be able to retrieve a variety of indexed content based on a set of parameters without having to parse anything. The returned data will always be raw Json or an array of raw Json.
