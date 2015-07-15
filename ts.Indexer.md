@@ -16,8 +16,6 @@ var p = index.getProject('obs');
 ```
 
 ##Interface
-For each of the `get` methods below only the information found in their catalogs are included. e.g. if you ask for a project it will only contain the `id`, `date_modified`, `sort` and `languages_catalog` not any information about the languages, resources, or the source.
-
 * `indexProjects(String catalogJson)`
 * `indexSourceLanguages(String projectId, String catalogJson)`
 * `indexResources(String projectId, String sourceLanguageId, String catalogJson)`
