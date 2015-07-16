@@ -71,3 +71,65 @@ Indexing the source will be more complex because there are two levels of separat
 
 ## Retrieve Indices
 The Indexer must be able to retrieve a variety of indexed content based on a set of parameters without having to parse anything. The returned data will always be raw Json or an array of raw Json.
+
+###Index Structure
+Here is a contrived example of what the index looks like on the filesystem.
+
+    /
+    |-data/
+    |     |-00e695f3344c703eddc07b9b2c7a176e/
+    |     |     |-obs.json
+    |     |     |-gen.json
+    |     |
+    |     |-0a7c27d190de21880cfbda683fea6837/
+    |     |     |-ar.json
+    |     |     |-en.json
+    |     |
+    |     |-0a7c27d190de21880cfbda683fea6835/
+    |     |     |-udb.json
+    |     |     |-ulb.json
+    |     |
+    |     |-0a6755d4992b2d0e7b81464bb2bef29f/
+    |     |     |-[chapter]/
+    |     |     |    |-[frame].json
+    |     |     |    ...
+    |     |     ...
+    |     |
+    |     |-0af71949049c563295978b846a2e6d1e/
+    |     |     |-[chapter]/
+    |     |     |    |-[frame].json
+    |     |     |    ...
+    |     |     ...
+    |     |
+    |     |-0b4048ac273900b98e731ac070d5b953/
+    |     |     |-[chapter]/
+    |     |     |    |-chapter.json
+    |     |     |    |-[frame].json
+    |     |     |    ...
+    |     |     ...
+    |     |
+    |     |-0bb69e596195560ab94bbb1bba60a4c6/
+    |     |     |-term.json
+    |     ...
+    |
+    |-source/
+          |-projects_catalog.link (contains "00e695f3344c703eddc07b9b2c7a176e")
+          |-obs/
+          ...
+          |-gen/
+               |-languages_catalog.link (contains "0a7c27d190de21880cfbda683fea6837")
+               |-ar/
+               ...
+               |-en/
+                   |-resources_catalog.link (contains "0a7c27d190de21880cfbda683fea6835")
+                   |-udb/
+                   ...
+                   |-ulb/
+                        |-checking_questions.link (contains "0a6755d4992b2d0e7b81464bb2bef29f")
+                        |-notes.link (contains "0af71949049c563295978b846a2e6d1e")
+                        |-source.link (contains "0b4048ac273900b98e731ac070d5b953")
+                        |-terms.link (contains "0bb69e596195560ab94bbb1bba60a4c6")
+
+The indexer stores all of the data in the `data` directory while the logical structure of the content is organized in the `source` directory. The contents of a file added to the index are organized by an identifier such as `00e695f3344c703eddc07b9b2c7a176e`. This identifier uniquely identifies a version of some content placed into the index. This allows modules using the indexer to utilize the indexer without unnecessarily replicating content.
+
+For example the [[ts.Downloader]] generates an identifier from the content's api url in order to ensure duplicate content is never downloaded (e.g. terms.link). This works because the first time the downloader retrieves a file from the server and gives it to the indexer, any existing content under the related identifier is replaced. The next time the application attempts to download this same content (with the same identifier) it will first check if the content has already been downloaded (it has) and if the `date_modified` in the indexed content indicates it is out of date (it is not). This is particularly critical for the `terms.json` because all Bible translations use the same `terms.json` content. 
