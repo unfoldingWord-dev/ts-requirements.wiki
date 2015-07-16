@@ -2,6 +2,9 @@ Here is an overview of modules and their interfaces used in tS. This list is ord
 
 There are some cases where modules will need to be used in close conjunction, but we'll need to work on keeping everything decoupled.
 
+## [[ts.App]]
+Handles the application context. This will be globally accessible and provide utilities such as generators for use in all areas of the application.
+
 ## [[ts.Configurator]]
 Handles user and system configuration settings. e.g. if you want to retrieve or store a setting in the application you must talk to the configurator.
 
