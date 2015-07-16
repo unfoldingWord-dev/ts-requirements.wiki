@@ -11,3 +11,4 @@ public Indexer getIndex(name) {
   String path = Configurator.getString('index_root_path') + "/" + name;
   return new Indexer(path);
 }
+```
