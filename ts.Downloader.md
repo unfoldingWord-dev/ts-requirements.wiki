@@ -2,10 +2,14 @@ The Downloader accesses the [translationStudio API](https://door43.org/en/dev/ap
 
 ##Interface
 * `String downloadProjectList()`
-* `String downloadLanguageList(project proj)`
-* `language downloadLanguage(project proj, language lang)`
-* `project downloadProject(project proj)`
-* `project[] downloadProjects()`
+* `String downloadSourceLanguageList(String projectId)`
+* `String downloadResourceList(String projectId, String sourceLanguageId)`
+* `String downloadSource(String projectId, String sourceLanguageId, String resourceId)`
+* `String downloadTerms(String projectId, String sourceLanguageId, String resourceId)`
+* `String downloadNotes(String projectId, String sourceLanguageId, String resourceId)`
+* `String downloadCheckingQuestions(String projectId, String sourceLanguageId, String resourceId)`
+
+>Note: the methods above that receive id's will look into the downloader index to retrieve the correct url for downloading.
 
 ## Indexing
 The downloader will send downloaded content to the [[ts.Indexer]] which will process the data and store it in a form efficient for loading later on.
