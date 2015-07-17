@@ -1,0 +1,1 @@
+This page illustrates how [modules](https://github.com/unfoldingWord-dev/ts-requirements/wiki/Module-Interfaces) interact with each other and the events that occur in [features](https://github.com/unfoldingWord-dev/ts-requirements/tree/master/features).
