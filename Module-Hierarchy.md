@@ -22,7 +22,7 @@ This page illustrates how [modules](https://github.com/unfoldingWord-dev/ts-requ
 
 ## Download Source Projects
 * The user initiates the server library browser from the UI
-* An intermediate tool orchestrates the following events:
+* An intermediate tool orchestrates *most* of the following events:
  * An instance of [[ts.Indexer]] is created using the `download_index`
  * Another instance of the [[ts.Indexer]] is created using the `app_index`
  * The [[ts.Downloader]] is directed to download the projects catalog
