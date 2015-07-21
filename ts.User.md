@@ -1,18 +1,53 @@
 The User contains information about the person that is using the application.
 
+A user must be instantiated before it can be used e.g.
+```
+var user = new ts.User("my user", "my password");
+user.setEmail("jondoe@example.com");
+user.commit();
+echo user.getEmail();
+```
+
 ##Interface
-* `loadProfile(string key, string password = null)` returns an existing profile or creates a new one.
-
-##Sub Modules
-The user organizes functionality into a few sub modules.
-
-* [[ts.User.Profile]]
+* `constructor(String username, String password = null)` loads or creates a new profile instance on the disk
+* `setEmail(String email)`
+* `setName(String name)`
+* `setPhone(String phone)`
+* `String getEmail()`
+* `String getName()`
+* `String getPhone()`
+* `Boolean commit()` saves changes to the disk. Returns false if the commit failed
 
 ##Mutli-User
-This module should be able to support multiple user profiles that can be loaded up by some key (possibly an email or name) with an optional password (for (de/en)cryption purposes). Only one profile may be loaded at any given time.
+This module should be able to support multiple user profiles that can be loaded up by some key (possibly an email or name) with an optional password (for (de/en)cryption purposes). An instance of the user module can only represent a single user. However you can create multiple instances each with it's own profile loaded.
 
 ##Persistent
-The user information must be stored in a persistent manner so that it can be loaded again the next time the application loads. The actual profile saving should be handled by the [[ts.User.Profile]] model.
+The user information must be stored in a persistent manner so that it can be loaded again the next time the application loads.
+
+##Versioned
+Each user profile should be stored in a git repository. When changes are made to the profile they should be committed in order to maintain a versioned history.
+
+##Publishable
+Each profile repository should be able to be pushed to some remote repository.
+> NOTE: The details on the publishing requirement will be described later
+
+##Recorded Information
+The information stored in the user profile includes:
+* Name
+* Email
+* Phone (optional)
+
+Please note: Both a name and email must be provided before a profile can be successfully committed.
+On the disk these values will be stored in a simple json object for example:
+
+```
+{
+  "name":"Jon Doe",
+  "email":"jondoe@example.com",
+  "phone":"555-555-5555"
+}
+```
 
 ##Secure
-If a password is provided the user profile should be encrypted when saved.
+If a password is provided the user profile should be encrypted when saved and decrypted with opened.
+When creating a new user instance the module should throw an appropriate exception if the decryption fails.
