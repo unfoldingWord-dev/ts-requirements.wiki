@@ -9,7 +9,7 @@ echo user.getEmail();
 ```
 
 ##Interface
-* `constructor(String profilesDirectory, String email, String password = null)` loads or creates a new profile instance on the disk
+* `constructor(String profilesDirectory, String username, String password = null)` loads or creates a new profile instance on the disk
 * `setEmail(String email)`
 * `setName(String name)`
 * `setPhone(String phone)`
