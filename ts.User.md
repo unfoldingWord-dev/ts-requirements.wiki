@@ -32,7 +32,7 @@ var filepath= hash + "/profile.json"
 ```
 
 ##Versioned
-Each user profile should be stored in a git repository. When changes are made to the profile they should be committed in order to maintain a versioned history.
+Each user profile directory will be a git repository. When changes are made to the profile they should be committed in order to maintain a versioned history and to allow publishing to the server.
 
 ##Publishable
 Each profile repository should be able to be pushed to some remote repository.
