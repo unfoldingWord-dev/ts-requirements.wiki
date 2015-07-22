@@ -2,7 +2,7 @@ The User contains information about the person that is using the application.
 
 A user must be instantiated before it can be used e.g.
 ```
-var user = new ts.User("my user", "my password");
+var user = new ts.User("/home/myuser/profiles", "my user", "my password");
 user.setEmail("jondoe@example.com");
 user.commit();
 echo user.getEmail();
