@@ -24,11 +24,11 @@ This module should be able to support multiple user profiles that can be loaded 
 ##Persistent
 The user information must be stored in a persistent manner so that it can be loaded again the next time the application loads.
 
-The profile file name will be an md5 sum of the email address provided in the `constructor`. For example
+The profile will be saved in a directory named with the md5 sum of the email address provided in the `constructor`. For example
 ```
 var hash = md5("jondoe@example.com");
-var filename = hash + ".json"
-// filename is "0C0E8336309D657D4C4F0450CF8F5B73.json"
+var filepath= hash + "/profile.json"
+// filepath is "0C0E8336309D657D4C4F0450CF8F5B73/profile.json"
 ```
 
 ##Versioned
