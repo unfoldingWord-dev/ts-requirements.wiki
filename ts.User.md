@@ -16,7 +16,9 @@ echo user.getEmail();
 * `String getEmail()`
 * `String getName()`
 * `String getPhone()`
-* `Boolean commit()` saves changes to the disk. Returns false if the commit failed
+* `Boolean commit()`
+
+> NOTE: The email and name are required when publishing with the [[ts.Uploader]]. However, these constraints will be handled by that module.
 
 ##Mutli-User
 This module should be able to support multiple user profiles that can be loaded up by some key (possibly an email or name) with an optional password (for (de/en)cryption purposes). An instance of the user module can only represent a single user. However you can create multiple instances each with it's own profile loaded.
