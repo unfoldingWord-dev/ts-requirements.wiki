@@ -5,6 +5,9 @@ Please understand the difference between features and modules.
 
 Modules may have their own requirements that do not directly relate to any feature.
 
+##Standards
+You can view a list of standard values in their raw form on the [[Technical Standards]] page. These are values such as ports, etc. that are used to communicate with the application.
+
 ##Modules Specifications
 translationStudio is broken up into a set of distinct and decoupled modules. This organization of logic allows developers to easily work on different components that connect seamlessly together and make test driven development much simpler to implement.
 
