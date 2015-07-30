@@ -10,4 +10,4 @@ The uploader handles submitting data to the server. This module will primarily b
 * `uploadProject(ts.Translator.Project project)` uploads a project to the server
 
 ###Register
-This module will submit ssh keys to the server so that the app can push git repositories to the server. The code and specs for the server side of this method can be found at [https://github.com/unfoldingWord-dev/ts-server](ts-server)
+This module will submit ssh keys to the server so that the app can push git repositories to the server. The code and specs for the server side of this method can be found at [https://github.com/unfoldingWord-dev/ts-server](unfoldingWord-dev/ts-server)
