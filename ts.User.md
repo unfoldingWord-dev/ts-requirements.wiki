@@ -58,5 +58,6 @@ On the disk these values will be stored in a simple json object for example:
 ```
 
 ##Secure
+> Note: it is unclear whether or not this will be implemented.
 If a password is provided the user profile should be encrypted when saved and decrypted with opened.
 When creating a new user instance the module should throw an appropriate exception if the decryption fails.
