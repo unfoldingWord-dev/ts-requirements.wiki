@@ -41,5 +41,3 @@ This method will ensure the project directory is a git repository and initialize
 <git user>@<git server>:tS/<device id>/<project repository name>
 ```
 See [[Technical Standards]] for the current values of `git user`, `git server`, and `project repository name`.
-
-> TODO: finish writing up the spec for this.
