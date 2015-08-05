@@ -34,6 +34,8 @@ var p = index.getProject('obs');
 * `Json getProject(String projectId)`
 * `Json getSourceLanguage(String projectId, String sourceLanguageId)`
 * `Json getResource(String projectId, String sourceLanguageid, String resourceId)`
+* `Json getChapter(String projectId, String sourceLanguageid, String resourceId, String chapterId)`
+* `Json getFrame(String projectId, String sourceLanguageid, String resourceId, String chapterId, String frameId)`
 
 ## Generate Indexes
 The Indexer must be able to receive Json objects and split them up appropriately to build the index. For example
