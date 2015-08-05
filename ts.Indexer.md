@@ -19,9 +19,18 @@ var p = index.getProject('obs');
 * `indexProjects(String catalogJson)`
 * `indexSourceLanguages(String projectId, String catalogJson)`
 * `indexResources(String projectId, String sourceLanguageId, String catalogJson)`
+* `indexSource(String projectId, String sourceLanguageId, String resourceId, String catalogJson)`
+* `indexNotes(String projectId, String sourceLanguageId, String resourceId, String catalogJson)`
+* `indexTerms(String projectId, String sourceLanguageId, String resourceId, String catalogJson)`
+* `indexQuestions(String projectId, String sourceLanguageId, String resourceId, String catalogJson)`
 * `String[] getProjects()` returns an array of project ids
 * `String[] getSourceLanguages(String projectId)` returns an array of source language ids
 * `String[] getResources(String projectId, String sourceLanguageId)` returns an array of resource ids
+* `String[] getChapters(String projectId, String sourceLanguageId, String resourceId)` returns an array of chapter ids
+* `String[] getFrames(String projectId, String sourceLanguageId, String resourceId, String chapterId)` returns an array of frame ids
+* `String[] getNotes(String projectId, String sourceLanguageId, String resourceId, String chapterId, String frameId)` **NOT FULLY DESIGNED** returns an array of note ids
+* `String[] getTerms(String projectId, String sourceLanguageId, String resourceId)` **NOT FULLY DESIGNED** returns an array of term ids
+* `String[] getQuestions(String projectId, String sourceLanguageId, String resourceId, String chapterId, String frameId)` **NOT FULLY DESIGNED** returns an array of question ids
 * `Json getProject(String projectId)`
 * `Json getSourceLanguage(String projectId, String sourceLanguageId)`
 * `Json getResource(String projectId, String sourceLanguageid, String resourceId)`
