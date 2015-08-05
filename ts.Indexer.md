@@ -19,9 +19,9 @@ var p = index.getProject('obs');
 * `indexProjects(String catalogJson)`
 * `indexSourceLanguages(String projectId, String catalogJson)`
 * `indexResources(String projectId, String sourceLanguageId, String catalogJson)`
-* `Json[] getProjects()`
-* `Json[] getSourceLanguages(String projectId)`
-* `Json[] getResources(String projectId, String sourceLanguageId)`
+* `String[] getProjects()` returns an array of project ids
+* `String[] getSourceLanguages(String projectId)` returns an array of source language ids
+* `String[] getResources(String projectId, String sourceLanguageId)` returns an array of resource ids
 * `Json getProject(String projectId)`
 * `Json getSourceLanguage(String projectId, String sourceLanguageId)`
 * `Json getResource(String projectId, String sourceLanguageid, String resourceId)`
