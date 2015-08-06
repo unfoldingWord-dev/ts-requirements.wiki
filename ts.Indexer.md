@@ -1,12 +1,31 @@
-The Indexer provides a performance boost by breaking downloaded content into manageable pieces. This will be used in conjunction with the [[ts.Downloader]].
+The Indexer provides a performance boost by breaking downloaded or imported content into manageable pieces and allows for quick retrieval of that content and metadata. This will be used at the App level as well as in conjunction with [[ts.Downloader]] and [[ts.Importer]].
 
-In order to use the indexer you will need to instantiate it with the correct parameters.
+Start by importing the Indexer
 ```
-Indexer index = new Indexer(string path)
-// now you can use the index e.g.
-var p = index.getProject('obs');
+var Indexer = require('./indexer');
+```
+In order to use the indexer you will need to instantiate it with the correct parameters.
 
-// given the examples below p would contain the following information
+For App
+```
+var appIndex = new Indexer('app');
+```
+
+For [[ts.Downloader]]
+```
+var downloaderIndex = new Indexer('download');
+```
+
+For [[ts.Importer]]
+```
+var importerIndex = new Indexer('import');
+```
+
+Now you can retrieve content and metadata from the respective indexes
+```
+var p = appIndex.getProject('obs');
+
+// given the example above, p would contain the following information
 {
   "slug": "obs",
   "sort": "01",
