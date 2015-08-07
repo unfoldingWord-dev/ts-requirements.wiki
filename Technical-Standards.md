@@ -6,3 +6,4 @@ Here are a list of standards with regards to interfacing with the application.
 |Git User| `gitolite3` | The user on the server that handles git requests |
 |Git Server | `ts.door43.org` | The server to which git requests are made |
 |Project Repository Name | `uw-<project id>-<target language id>` | The file name structure for translation directory names |
+|Root catalog| `https://api.unfoldingword.org/ts/txt/2/catalog.json` | The top of the source api |
