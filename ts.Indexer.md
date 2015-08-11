@@ -2,7 +2,7 @@ The Indexer provides a performance boost by breaking downloaded or imported cont
 
 Start by importing the Indexer
 ```
-var Indexer = require('./indexer');
+var Indexer = require('./indexer').Indexer;
 ```
 In order to use the indexer you will need to instantiate it with the correct parameters.
 
