@@ -5,10 +5,10 @@ The Translator manages all the projects and languages in the application.
 * `Project getProject(string projectId, string sourceLanguageId, string resourceId)` return a project by id
 * `Project[] getProjects(string preferredLocales[])` returns the list of all projects with their source language set to one of the preferred locales (so the user can read it) if possible.
 * `TargetLanguage getTargetLanguage(string targetLanguageId)` returns a target language by id
-* `TargetLanguage getTargetLanguage(ts.Translator.Project p)` returns the current target language for the project
+* `TargetLanguage getCurrentTargetLanguage(ts.Translator.Project p)` returns the current target language for the project
 * `TargetLanguage[] getTargetLanguages()` returns the list of all target languages
 * `TargetLanguage[] getTargetLanguages(Project p)` returns a list of active target languages for the project
-* `TargetLanguage getLastTargetlanguage()` returns the current target language for the last opened project
+* `TargetLanguage getCurrentTargetlanguage()` returns the current target language for the last opened project
 * `SourceLanguage[] getSourceLanguages(Project p)` returns all the source languages in the project
 
 ##Sub Modules
@@ -34,7 +34,7 @@ Here's some pseudo code illustrating how access to the projects should be handle
 
     // load project and target language
     p = translator.getProject(pid, lid, rid)
-    tl = translator.getTargetLanguage(p)
+    tl = translator.getCurrentTargetLanguage(p)
 
     // load chapter and frames
     c = p.getChapter(cid)
