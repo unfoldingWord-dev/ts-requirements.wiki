@@ -36,6 +36,9 @@ Here's some pseudo code illustrating how access to the projects should be handle
     p = translator.getProject(pid, lid, rid)
     tl = translator.getCurrentTargetLanguage(p)
 
+    // initialize the translation from the project p into the target language tl.
+    tl.init(p)
+
     // load chapter and frames
     c = p.getChapter(cid)
     f = c.getFrame(fid)
