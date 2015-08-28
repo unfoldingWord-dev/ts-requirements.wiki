@@ -5,7 +5,7 @@ This page contains a draft of future versions of the [translationStudio API](htt
 > Values not currently defined are indicated by `[TBD]`
 
 ##translationNotes (tN)
-`https://api.unfoldingword.org/ts/txt/3/obs/en/tn.json?date_modified=20150723`
+`https://api.unfoldingword.org/ts/txt/3/obs/en/tn.json`
 ```
 {
   chapters:[
@@ -49,7 +49,7 @@ This page contains a draft of future versions of the [translationStudio API](htt
 ```
 
 ##checkingQuestions (cQ)
-``https://api.unfoldingword.org/ts/txt/3/obs/en/cq.json?date_modified=20150723``
+`https://api.unfoldingword.org/ts/txt/3/obs/en/cq.json`
 ```
 {
   chapters: [
