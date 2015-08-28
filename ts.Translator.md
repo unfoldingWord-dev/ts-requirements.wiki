@@ -76,7 +76,7 @@ The Translator must be able to persist changes to a translation project to the d
 
 On the ui side, translation changes will be automatically saved every 5 seconds. Because of this delay it is necessary stage the changes so that data is not lost when navigating around the ui. Then the staged changes will be saved at specific times or events within the program.
 
-## Project File Structure
+## Translation Folder Structure
 A translation project is stored on the disk as a git repository. These repositories have a specific folder structure that satisfies needs on the server as well as local translation management.
 
     uw-obs-de/
@@ -97,8 +97,36 @@ Within the project directory is of course the `.git` directory, a `manifest.json
 
 Within each chapter directory are files for each frame as well as the chapter reference and title.
 
+##Translation Manifest Structure
+```
+{
+  "generator": {
+    "name":"ts-android",
+    "version":1
+  },
+  "target_language": {
+    "direction": "ltr",
+    "id": "aa",
+    "name": "Afaraf"
+  },
+  "project_id": "obs",
+  "source_languages": {
+    "en": {
+      "date_modified": 20150427,
+      "resources": {
+        "obs": {
+          "date_modified": 20150723
+        },
+        ...
+      }
+    },
+    ...
+  }
+}
+```
+
 ##Translator Directory Structure
-The translator will store all translation projects (see Project File Structure) in a single directory. In addition to containing a directory for each translation project the translator will maintain a list of active translations in a json file. For example:
+The translator will store all translation projects (see Translation Folder Structure) in a single directory. In addition to containing a directory for each translation project the translator will maintain a list of active translations in a json file. For example:
 ```
 uw-obs-de/
 uw-gen-fr/
