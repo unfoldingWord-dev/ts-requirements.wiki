@@ -96,3 +96,26 @@ A translation project is stored on the disk as a git repository. These repositor
 Within the project directory is of course the `.git` directory, a `manifest.json` file that keeps track of the source language version, and a `READY` file that indicates the translation finished. Both the `manifest.json` and `READY` files are strictly for use by the server (once pushed). The rest of the directories are the chapters.
 
 Within each chapter directory are files for each frame as well as the chapter reference and title.
+
+##Translator Directory Structure
+The translator will store all translation projects (see Project File Structure) in a single directory. In addition to containing a directory for each translation project the translator will maintain a list of active translations in a json file. For example:
+```
+uw-obs-de/
+uw-gen-fr/
+...
+translations.json
+```
+
+The structure of the `translations.json` file is as follows
+```
+[
+  {
+    "target_language_id":"de",
+    "project_id":"obs"
+  },
+  {
+    "target_language_id":"fr",
+    "project_id":"gen"
+  },
+  ...
+]
