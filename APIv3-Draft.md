@@ -16,7 +16,7 @@ Provides a frame level definition of translationNotes
       frames:[
         {
           id:"01",
-          tn:[
+          items:[
             {
               id:"[TBD]",
               ref:"the forth day",
@@ -32,7 +32,7 @@ Provides a frame level definition of translationNotes
         },
         {
           id:"02",
-          tn:[
+          items:[
              ...
           ]
         }
@@ -62,7 +62,7 @@ Profiles a frame level definition of checkingQuestions
       frames: [
         {
           id: "01",
-          cq: [
+          items: [
             {
               id:"[TBD]",
               q: "After the flood, did the people fill the earth as God had commanded?",
@@ -86,7 +86,7 @@ Profiles a frame level definition of checkingQuestions
         },
         {
           id: "02",
-          cq: [
+          items: [
              ...
           ]
         }
@@ -116,7 +116,7 @@ Provides a frame level definition of translationWords.
       frames: [
         {
           id: "01",
-          tw: [
+          items: [
             {
               id:"[TBD]"
             },
@@ -125,7 +125,7 @@ Provides a frame level definition of translationWords.
         },
         {
           id: "02",
-          tw: [
+          items: [
              ...
           ]
         }
