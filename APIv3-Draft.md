@@ -51,7 +51,7 @@ Provides a frame level definition of translationNotes
 
 ##checkingQuestions (cQ)
 Profiles a frame level definition of checkingQuestions
-
+> There can be some redundancy with checkingQuestions so we may separate it into two catalogs like we plan to with translationWords.
 `https://api.unfoldingword.org/ts/txt/3/obs/en/cq.json`
 ```
 {
