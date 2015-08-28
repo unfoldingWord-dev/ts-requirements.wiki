@@ -45,7 +45,6 @@ This page contains a draft of future versions of the [translationStudio API](htt
     ...
   ]
 }
-
 ```
 
 ##checkingQuestions (cQ)
@@ -97,5 +96,40 @@ This page contains a draft of future versions of the [translationStudio API](htt
     ...
   ]
 }
+```
 
+##translationWords (tW)
+`https://api.unfoldingword.org/ts/txt/3/obs/en/tw.json`
+```
+{
+  chapters: [
+    {
+      id: "01"
+      frames: [
+        {
+          id: "01",
+          tw: [
+            {
+              id:"[TBD]"
+            },
+            ...
+          ]
+        },
+        {
+          id: "02",
+          tw: [
+             ...
+          ]
+        }
+      ]
+    },
+    {
+      id: "02",
+      frames: [
+        ...
+      ]
+    },
+    ...
+  ]
+}
 ```
