@@ -5,6 +5,8 @@ This page contains a draft of future versions of the [translationStudio API](htt
 > Values not currently defined are indicated by `[TBD]`
 
 ##translationNotes (tN)
+Provides a frame level definition of translationNotes
+
 `https://api.unfoldingword.org/ts/txt/3/obs/en/tn.json`
 ```
 {
@@ -48,6 +50,8 @@ This page contains a draft of future versions of the [translationStudio API](htt
 ```
 
 ##checkingQuestions (cQ)
+Profiles a frame level definition of checkingQuestions
+
 `https://api.unfoldingword.org/ts/txt/3/obs/en/cq.json`
 ```
 {
@@ -99,6 +103,9 @@ This page contains a draft of future versions of the [translationStudio API](htt
 ```
 
 ##translationWords (tW)
+Provides a frame level definition of translationWords.
+> Note: the actual definitions are supplied elsewhere due to common reuse of terms across projects. This eliminates redundant definitions.
+
 `https://api.unfoldingword.org/ts/txt/3/obs/en/tw.json`
 ```
 {
