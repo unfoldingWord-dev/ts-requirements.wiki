@@ -17,7 +17,7 @@ This page contains a draft of future versions of the [translationStudio API](htt
           tn:[
             {
               id:"[TBD]",
-              ref:"the forth day".,
+              ref:"the forth day",
               text: "The next in the orderly series of days in which God created."
             },
             {
@@ -39,6 +39,58 @@ This page contains a draft of future versions of the [translationStudio API](htt
     {
       id:"02",
       frames:[
+        ...
+      ]
+    },
+    ...
+  ]
+}
+
+```
+
+##checkingQuestions (cQ)
+``https://api.unfoldingword.org/ts/txt/3/obs/en/cq.json?date_modified=20150723``
+```
+{
+  chapters: [
+    {
+      id: "01"
+      frames: [
+        {
+          id: "01",
+          cq: [
+            {
+              id:"[TBD]",
+              q: "After the flood, did the people fill the earth as God had commanded?",
+              a: "No. They gathered together and built a city.",
+              ref: [
+                "04-01",
+                ...
+              ]
+            },
+            {
+              id: "[TBD]",
+              q: "How many different languages where there in the world at that time?",
+              a: "There was only one language.",
+              ref: [
+                "04-01",
+                ...
+              ]
+            },
+            ...
+          ]
+        },
+        {
+          id: "02",
+          cq: [
+             ...
+          ]
+        }
+      ]
+    },
+    {
+      id: "02",
+      frames: [
         ...
       ]
     },
