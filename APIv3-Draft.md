@@ -4,6 +4,78 @@ This page contains a draft of future versions of the [translationStudio API](htt
 
 > Values not currently defined are indicated by `[TBD]`
 
+##Projects Catalog
+`https://api.unfoldingword.org/ts/txt/3/projects.json`
+```
+[
+  {
+    date_modified: "20150826",
+    lang_catalog: "https://api.unfoldingword.org/ts/txt/3/obs/languages.json?date_modified=20150826",
+    meta: [ ],
+    id: "obs",
+    sort: "01"
+  },
+  {
+    date_modified: "20150827",
+    lang_catalog: "https://api.unfoldingword.org/ts/txt/3/1ch/languages.json?date_modified=20150827",
+    meta: [
+      "bible-ot"
+    ],
+    id: "1ch",
+    sort: "13"
+  },
+  ...
+]
+```
+
+##Source Languages Catalog
+`https://api.unfoldingword.org/ts/txt/3/obs/languages.json`
+```
+[
+  {
+    date_modified: "20141208",
+    direction: "ltr",
+    name: "English",
+    id: "en"
+    project: {
+      desc: "unfoldingWord | Open Bible Stories",
+      meta: [ ],
+      name: "Open Bible Stories"
+    },
+    res_catalog: "https://api.unfoldingword.org/ts/txt/3/obs/en/resources.json?date_modified=20141208"
+  },
+  ...
+]
+```
+
+##Resources Catalog
+`https://api.unfoldingword.org/ts/txt/3/obs/en/resources.json`
+```
+[
+  {
+    
+    date_modified: "20150826",
+    name: "Open Bible Stories",
+    id: "obs",
+    status: {
+      checking_entity: "Distant Shores Media; Wycliffe Associates",
+      checking_level: "3",
+      comments: "Original source text.",
+      contributors: "Distant Shores Media",
+      publish_date: "2015-08-26",
+      source_text: "en",
+      source_text_version: "4",
+      version: "4"
+    },
+    source: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/source.json?date_modified=20150826",
+    tn: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/tn.json?date_modified=20150723",
+    cq_catalog: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/cq.json?date_modified=20150506",
+    tw_catalog: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/tw.json?date_modified=20150409"
+  },
+  ...
+]
+```
+
 ##translationNotes (tN)
 Provides a frame level definition of translationNotes
 
