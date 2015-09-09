@@ -15,6 +15,10 @@ A language into which any project may be translated.
 ##Target Translation
 The creative work of translating a single `Project` into a single `Target Language`.
 
+A `Target Translation` is the result of a translator actually performing the work of translating a `Project` into a `Target Language`. This creative work is what gets uploaded to Door43 and progresses from checking level 1 on up.
+
+Information regarding `Source Language`s used in the translation in addition to other information will be included as meta data, however these are not considered structural to the definition of `Target Translation`. That is to say, a `Target Translation` can be effectively represented as just a `Project` and `Target Language` without any other information.
+
 This is composed of one each of
 * `Project`
 * `Target Language`
