@@ -15,8 +15,20 @@ A language into which any project may be translated.
 ##Target Translation
 The creative work of translating a single `Project` into a single `Target Language`.
 
+This is composed of one each of
+* `Project`
+* `Target Language`
+
 ##Source Language
 A language in which a translation of a single `Project` exists and has met or exceeded checking level 3.
 
+##Resource
+A set of translated materials under a single `Source Language`. A `Source Language` may have one or more `Resource`s which represent different translation versions within that `Source Language`.
+
 ##Source Translation
 A translation of a single `Project` which has met or exceeded checking level 3.
+
+This is composed of one each of
+* `Project`
+* `Source Language`
+* `Resource`
