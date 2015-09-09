@@ -30,6 +30,8 @@ A set of translated materials under a single `Source Language`. A `Source Langua
 ##Source Translation
 A translation of a single `Project` which has met or exceeded checking level 3.
 
+More specifically this represents a single `Resource` within a single `Source Language` within a single `Project`. The difference between this construct and a normal `Resource` is it directly contains information about the `Source Language` and the `Project`. This encapsulation allows for better abstraction without misrepresenting the programmers intent.
+
 This is composed of one each of
 * `Project`
 * `Source Language`
