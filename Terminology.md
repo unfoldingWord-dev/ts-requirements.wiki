@@ -2,10 +2,10 @@
 Some creative work available for translation that has at least one `Source Translation`.
 
 ##Category
-A single term of categorization for the purpose of organizing related `Project`s into navigable groups. A project may have none or multiple `Category`s.
+A single term of categorization for the purpose of organizing related `Project`s into navigable groups. For example `New Testament` and `Old Testament`. A project may have none or multiple `Category`s.
 
 ##Project Category
-A representation of both `Project`s `and Categorie`s. A single `Project Category` may either represent a single `Project` or a single `Category`. In this manner whenever the user sees a list of `Project`s and/or `Category`s in the application they are actually seeing a list of `Project Category`s that are rendered appropriately depending on what they are representing.
+A representation of both `Project`s `and Category`s. A single `Project Category` may either represent a single `Project` or a single `Category`. In this manner whenever the user sees a list of `Project`s and/or `Category`s in the application they are actually seeing a list of `Project Category`s that are rendered appropriately depending on what they are representing.
 
 This can be thought of as a light wrapper around `Project`s and `Category`s purely for the purpose of better programming abstraction.
 
