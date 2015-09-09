@@ -22,6 +22,8 @@ This is composed of one each of
 ##Source Language
 A language in which a translation of a single `Project` exists and has met or exceeded checking level 3.
 
+>Note: In order to be considered a `Source Language` only one of it's `Resource`s need meet or exceed checking level 3.
+
 ##Resource
 A set of translated materials under a single `Source Language`. A `Source Language` may have one or more `Resource`s which represent different translation versions within that `Source Language`.
 
