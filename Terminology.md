@@ -1,7 +1,7 @@
 ##Project
 Some creative work available for translation that has at least one `Source Translation`.
 
-A project id may not contain any hyphens.
+A project id most not contain any hyphens.
 
 ##Category
 A single term of categorization for the purpose of organizing related `Project`s into navigable groups. For example `New Testament` and `Old Testament`. A project may have none or multiple `Category`s.
@@ -37,7 +37,7 @@ A source language id may contains hyphens.
 ##Resource
 A set of translated materials under a single `Source Language`. A `Source Language` may have one or more `Resource`s which represent different translation versions within that `Source Language`.
 
-A resource id must have no hyphens.
+A resource id must not contain any hyphens.
 
 ##Source Translation
 A translation of a single `Project` which has met or exceeded checking level 3.
