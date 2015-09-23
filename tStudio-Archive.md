@@ -34,11 +34,13 @@ Below is an example manifest.
     "name":"ts-android",
     "build":97 -- the apk build number
   },
-  "container_version": 2, -- the version of the tstudio archive
+  "package_version": 2, -- the version of the tstudio archive
+  "timestamp": 1443030956780,
   "target_translations": [
     {
       "path": "uw-obs-aa"
       "id": "uw-obs-aa",
+      "git_head": "83f7d37ce55c5460933e02fd8b15eba77e6885ce",
       "direction": "ltr",
       "target_language_name": "Afaraf"
       "project_name": "Open Bible Stories"
@@ -46,6 +48,7 @@ Below is an example manifest.
     {
       "path": "uw-1jn-de"
       "id": "uw-1jn-de",
+      "git_head": "p4jwd37ce55c54609396r9fd8b15eba77e9eovnt",
       "direction": "ltr",
       "target_language_name": "Deutsch"
       "project_name": "1 John"
