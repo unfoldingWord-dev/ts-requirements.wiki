@@ -3,6 +3,9 @@ This archive format is used to transfer target translations and (optionally) sou
 ##Extension
 `.tstudio`
 
+##Container Version
+`2`
+
 ##Container Type
 `zip`
 
@@ -29,9 +32,9 @@ Below is an example manifest.
 {
   "generator": {
     "name":"ts-android",
-    "build":97
+    "build":97 -- the apk build number
   },
-  "package_version": 2,
+  "container_version": 2, -- the version of the tstudio archive
   "target_translations": [
     {
       "path": "uw-obs-aa"
