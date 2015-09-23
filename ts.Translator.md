@@ -1,15 +1,76 @@
-The Translator manages all the projects and languages in the application.
+The Translator manages all the target translations in the application.
 
 ##Interface
-* `Project getLastProject()` returns the project that was last opened
-* `Project getProject(string projectId, string sourceLanguageId, string resourceId)` return a project by id
-* `Project[] getProjects(string preferredLocales[])` returns the list of all projects with their source language set to one of the preferred locales (so the user can read it) if possible.
-* `TargetLanguage getTargetLanguage(string targetLanguageId)` returns a target language by id
-* `TargetLanguage getCurrentTargetLanguage(ts.Translator.Project p)` returns the current target language for the project
-* `TargetLanguage[] getTargetLanguages()` returns the list of all target languages
-* `TargetLanguage[] getTargetLanguages(Project p)` returns a list of active target languages for the project
-* `TargetLanguage getCurrentTargetlanguage()` returns the current target language for the last opened project
-* `SourceLanguage[] getSourceLanguages(Project p)` returns all the source languages in the project
+**void addSourceTranslation(String targetTranslationId, SourceTranslation sourceTranslation)**
+
+Adds a source translation to a target translation. This effectively adds a tab to the source translation card in addition to recording it in the list of used source translations.
+
+-
+
+**String compileTranslation(String text)**
+
+Compiles all the special formatting code (used for display to the user) back into the proper translation format e.g. USX, USFM.
+
+-
+
+**TargetTranslation createTargetTranslation(TargetLanguage targetLanguage, String projectId)**
+
+Creates a new target translation on the disk
+
+-
+
+**void deleteTargetTranslation(String targetTranslationId)**
+
+Deletes a target translation from the disk
+
+-
+
+**void export(TargetTranslation targetTranslation, File outputFile)**
+
+Exports a target translation into `.tstudio` format to the output file specified.
+
+-
+
+**String getSelectedSourceTranslationId(String targetTranslationId)**
+
+Returns the id of the selected source translation or the first available if none is selected
+
+-
+
+**String[] getSourceTranslationIds(String targetTranslationId)**
+
+Returns an array of source translation id's that are open in the target translation. These are effectively the open tabs in the ui.
+
+-
+
+**TargetTranslation getTargetTranslation(String targetTranslationId)**
+
+Returns a target translation if it exists
+
+-
+
+**TargetTranslation getTargetTranslation(String targetLanguageId, String projectId)**
+
+Returns a target translation if it exists
+
+-
+
+**TargetTranslation[] getTargetTranslations()**
+
+Returns an array of all target translations on the disk
+
+-
+
+**void removeSourceTranslation(String targetTranslationId, String sourceTranslationId)**
+
+Removes a source translation from the target translation's list of *open* source translations.
+> Note: this does not remove the source translation from the list of *used* sourceTranslations.
+
+-
+
+**void setSelectedSourceTranslation(String targetTranslationId, String sourceTranslationId)**
+
+Sets the source translation that is currently selected for a target translation. This is effectively the currently selected tab.
 
 ##Sub Modules
 The translator organizes functionality into a few sub modules.
