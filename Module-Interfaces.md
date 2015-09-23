@@ -5,6 +5,8 @@ Each module should be self contained as much as possible. There will be cases wh
 ## [[ts.Configurator]]
 Handles user and system configuration settings. e.g. if you want to retrieve or store a setting in the application you must talk to the configurator.
 
+> This module may not be required for every platform depending on existing tools.
+
 ## [[ts.Indexer]]
 Generates and retrieves indexes from project sources. This is particular important in mobile environments where resources are limited. Generating an index of the project sources will allow the application to retrieve only the necessary information thus conserving resources.
 
