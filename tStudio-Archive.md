@@ -40,7 +40,7 @@ Below is an example manifest.
     {
       "path": "uw-obs-aa"
       "id": "uw-obs-aa",
-      "git_head": "83f7d37ce55c5460933e02fd8b15eba77e6885ce",
+      "commit_hash": "83f7d37ce55c5460933e02fd8b15eba77e6885ce",
       "direction": "ltr",
       "target_language_name": "Afaraf"
       "project_name": "Open Bible Stories"
@@ -48,7 +48,7 @@ Below is an example manifest.
     {
       "path": "uw-1jn-de"
       "id": "uw-1jn-de",
-      "git_head": "p4jwd37ce55c54609396r9fd8b15eba77e9eovnt",
+      "commit_hash": "p4jwd37ce55c54609396r9fd8b15eba77e9eovnt",
       "direction": "ltr",
       "target_language_name": "Deutsch"
       "project_name": "1 John"
