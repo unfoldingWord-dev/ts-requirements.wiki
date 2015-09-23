@@ -35,7 +35,7 @@ Below is an example manifest.
     "build":97 -- the apk build number
   },
   "package_version": 2, -- the version of the tstudio archive
-  "timestamp": 1443030956780,
+  "timestamp": 1443030956780, -- unix timestamp
   "target_translations": [
     {
       "path": "uw-obs-aa"
