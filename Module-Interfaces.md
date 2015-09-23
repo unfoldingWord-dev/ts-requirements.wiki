@@ -45,9 +45,3 @@ Performs networking operations between program instances on the local network.
 
 ## [[ts.Signer]]
 Verifies and generates security signatures
-
-## [[ts.Executor]] (uncertain)
-Executes synchronous operations that maintain state and provide progress updates.
-
-## [[ts.Migrator]] (uncertain)
-Performs migration operations between program releases.
