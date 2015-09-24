@@ -1,11 +1,6 @@
 The Translator manages all the target translations in the application.
 
 ##Interface
-**void addSourceTranslation(String targetTranslationId, SourceTranslation sourceTranslation)**
-
-Adds a source translation to a target translation. This effectively adds a tab to the source translation card in addition to recording it in the list of used source translations.
-
--
 
 **String compileTranslation(String text)**
 
@@ -33,18 +28,6 @@ Exports a target translation as a [[tstudio archive]] to the output file specifi
 
 -
 
-**String getSelectedSourceTranslationId(String targetTranslationId)**
-
-Returns the id of the selected source translation or the first available if none is selected
-
--
-
-**String[] getSourceTranslationIds(String targetTranslationId)**
-
-Returns an array of source translation id's that are open in the target translation. These are effectively the open tabs in the ui.
-
--
-
 **TargetTranslation getTargetTranslation(String targetTranslationId)**
 
 Returns a target translation if it exists
@@ -63,30 +46,7 @@ Returns an array of all target translations on the disk
 
 -
 
-**void removeSourceTranslation(String targetTranslationId, String sourceTranslationId)**
-
-Removes a source translation from the target translation's list of *open* source translations.
-> Note: this does not remove the source translation from the list of *used* sourceTranslations.
-
--
-
-**void setSelectedSourceTranslation(String targetTranslationId, String sourceTranslationId)**
-
-Sets the source translation that is currently selected for a target translation. This is effectively the currently selected tab.
-
-##Sub Modules
-The translator organizes functionality into a few sub modules.
-* [[ts.Translator.Project]]
-* [[ts.Translator.TargetLanguage]]
-* [[ts.Translator.SourceLanguage]]
-* [[ts.Translator.Resource]]
-* [[ts.Translator.Chapter]]
-* [[ts.Translator.Frame]]
-
-## Access Projects
-The Translator serves as the high level interaction between translation projects and their files on the disk. e.g. translation projects are loaded from the disk and made available through the Translator. 
-
-This will require some coordination with the [[ts.Downloader]] (indirectly) and [[ts.Indexer]].
+## the content is old and needs to be removed
 
 ###Example Code
 Here's some pseudo code illustrating how access to the projects should be handled. This structure strives to provide simple methods for accessing required objects while keeping things as loosely coupled as possible.
