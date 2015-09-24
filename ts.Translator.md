@@ -46,7 +46,7 @@ Returns an array of all target translations on the disk
 
 -
 
-## the content is old and needs to be removed
+## the content below is old and needs to be removed
 
 ###Example Code
 Here's some pseudo code illustrating how access to the projects should be handled. This structure strives to provide simple methods for accessing required objects while keeping things as loosely coupled as possible.
