@@ -1,5 +1,8 @@
 The Translator manages all the target translations in the application.
 
+##Package Version
+`2`
+
 ##Interface
 
 **String compileTranslation(String text)**
