@@ -43,7 +43,7 @@ Below is an example manifest.
       "commit_hash": "83f7d37ce55c5460933e02fd8b15eba77e6885ce",
       "direction": "ltr",
       "target_language_name": "Afaraf"
-      "project_name": "Open Bible Stories"
+      "project_name": "Open Bible Stories" -- optional
     },
     {
       "path": "uw-1jn-de"
@@ -51,7 +51,7 @@ Below is an example manifest.
       "commit_hash": "p4jwd37ce55c54609396r9fd8b15eba77e9eovnt",
       "direction": "ltr",
       "target_language_name": "Deutsch"
-      "project_name": "1 John"
+      "project_name": "1 John" -- optional
     },
     ...
   ],
