@@ -128,8 +128,9 @@ Within each chapter directory are files for each frame as well as the chapter re
 {
   "generator": {
     "name":"ts-android",
-    "version":1
+    "build":102 -- the apk build number
   },
+  "package_version": 2, -- the version of the manifest format
   "target_language": {
     "direction": "ltr",
     "id": "aa",
