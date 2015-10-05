@@ -3,7 +3,7 @@ This archive format is used to transfer target translations and (optionally) sou
 ##Extension
 `.tstudio`
 
-##Container Version
+##Package Version
 `2`
 
 ##Container Type
