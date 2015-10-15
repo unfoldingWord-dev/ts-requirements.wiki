@@ -1,15 +1,55 @@
 The Downloader accesses the [translationStudio API](https://door43.org/en/dev/api/translationstudio) in a data efficient manner. Caching and incremental downloads allow users to browse available content with minimal bandwidth consumption.
 
 ##Interface
-* `String downloadProjectList()`
-* `String downloadSourceLanguageList(String projectId)`
-* `String downloadResourceList(String projectId, String sourceLanguageId)`
-* `String downloadSource(String projectId, String sourceLanguageId, String resourceId)`
-* `String downloadTerms(String projectId, String sourceLanguageId, String resourceId)`
-* `String downloadNotes(String projectId, String sourceLanguageId, String resourceId)`
-* `String downloadCheckingQuestions(String projectId, String sourceLanguageId, String resourceId)`
+**Boolean downloadCheckingQuestions(SourceTranslation sourceTranslation, Indexer targetIndex)**
 
->Note: the methods above that receive id's will look into the downloader index to retrieve the correct url for downloading.
+Downloads the checkingQuestions for a source translation from the server. The downloaded content will be placed in the `targetIndex`.
+
+-
+
+**Boolean downloadNotes(SourceTranslation sourceTranslation, Indexer targetIndex)**
+
+Downloads the translationNotes for a source translation from the server. The downloaded content will be placed in the `targetIndex`.
+
+-
+
+**Boolean downloadProjectList()**
+
+Downloads the project catalog from the server
+
+-
+
+**Boolean downloadResourceList(String projectId, String sourceLanguageId)**
+
+Downloads the resources catalog for a source language from the server
+
+-
+
+**Boolean downloadSource(SourceTranslation sourceTranslation, Indexer, targetIndex)**
+
+Downloads the source for a source translation from the server. The downloaded content is placed in the `targetIndex`.
+
+**Boolean downloadSourceLanguageList(String projectId)**
+
+Downloads the source languages for a project from the server
+
+-
+
+**Boolean downloadTermAssignments(SourceTranslation sourceTranslation, Indexer targetIndex)**
+
+Downloads the translationWord assignments for a source translation from the server. The downloaded content is placed in the `targetIndex`.
+
+-
+
+**String downloadTerms(SourceTranslation sourceTranslation, Indexer targetIndex)**
+
+Downloads the translationWords for a source translation from the server. The downloaded content is placed in the `targetIndex`.
+
+**Indexer getIndex**
+
+Returns the downloader's index.
+
+-
 
 ## Indexing
 The downloader will send downloaded content to the [[ts.Indexer]] which will process the data and store it in a form efficient for loading later on.
