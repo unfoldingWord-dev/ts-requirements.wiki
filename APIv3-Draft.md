@@ -62,8 +62,8 @@ This page contains a draft of future versions of the [translationStudio API](htt
     name: "Open Bible Stories",
     slug: "obs",
     status: {
-      checking_entity: "Distant Shores Media; Wycliffe Associates",
-      checking_level: "3",
+      checking_ent: "Distant Shores Media; Wycliffe Associates",
+      checking_lvl: "3",
       comments: "Original source text.",
       contributors: "Distant Shores Media",
       pub_date: "2015-08-26",
