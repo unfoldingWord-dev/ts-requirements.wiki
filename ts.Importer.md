@@ -1,3 +1,5 @@
+> DEPRECATED - see [[ts.Library]] and [[ts.Translator]].
+
 The importer will be able to import translations in a number of different file formats into the application. These translations can be either source translations e.g. from a gateway language or a translation into one of the target languages.
 
 ##Interface
