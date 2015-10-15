@@ -13,15 +13,15 @@ This page contains a draft of future versions of the [translationStudio API](htt
 [
   {
     date_modified: "20150826",
-    lang_catalog: "https://api.unfoldingword.org/ts/txt/3/obs/catalog.json?date_modified=20150826",
-    category_slugs: [ ],
+    lang_cat: "https://api.unfoldingword.org/ts/txt/3/obs/catalog.json?date_modified=20150826",
+    cat_slugs: [ ],
     slug: "obs",
     sort: "01"
   },
   {
     date_modified: "20150827",
-    lang_catalog: "https://api.unfoldingword.org/ts/txt/3/1ch/catalog.json?date_modified=20150827",
-    category_slugs: [
+    lang_cat: "https://api.unfoldingword.org/ts/txt/3/1ch/catalog.json?date_modified=20150827",
+    cat_slugs: [
       "bible-ot"
     ],
     slug: "1ch",
@@ -43,10 +43,10 @@ This page contains a draft of future versions of the [translationStudio API](htt
     slug: "en"
     project: {
       desc: "unfoldingWord | Open Bible Stories",
-      category_names: [ ],
+      cat_names: [ ],
       name: "Open Bible Stories"
     },
-    res_catalog: "https://api.unfoldingword.org/ts/txt/3/obs/en/catalog.json?date_modified=20141208"
+    res_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/catalog.json?date_modified=20141208"
   },
   ...
 ]
@@ -67,14 +67,14 @@ This page contains a draft of future versions of the [translationStudio API](htt
       comments: "Original source text.",
       contributors: "Distant Shores Media",
       publish_date: "2015-08-26",
-      source_text: "en",
-      source_text_version: "4",
-      version: "4"
+      src_text: "en",
+      src_ver: "4",
+      ver: "4"
     },
-    source_catalog: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/source/catalog.json?date_modified=20150826",
-    tn_catalog: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/tn/catalog.json?date_modified=20150723",
-    cq_catalog: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/cq/catalog.json?date_modified=20150506",
-    tw_catalog: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/tw/catalog.json?date_modified=20150409"
+    src_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/src/catalog.json?date_modified=20150826",
+    tn_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/tn/catalog.json?date_modified=20150723",
+    cq_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/cq/catalog.json?date_modified=20150506",
+    tw_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/tw/catalog.json?date_modified=20150409"
   },
   ...
 ]
