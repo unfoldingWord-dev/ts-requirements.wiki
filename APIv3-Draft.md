@@ -5,8 +5,11 @@ This page contains a draft of future versions of the [translationStudio API](htt
 > Values not currently defined are indicated by `[TBD]`
 
 ##Projects Catalog
-`https://api.unfoldingword.org/ts/txt/3/projects.json`
+`https://api.unfoldingword.org/ts/txt/3/catalog.json`
 ```
+{
+  "slug": "projects",
+  "data":
 [
   {
     date_modified: "20150826",
@@ -26,10 +29,11 @@ This page contains a draft of future versions of the [translationStudio API](htt
   },
   ...
 ]
+}
 ```
 
 ##Source Languages Catalog
-`https://api.unfoldingword.org/ts/txt/3/obs/languages.json`
+`https://api.unfoldingword.org/ts/txt/3/obs/catalog.json`
 ```
 [
   {
@@ -49,7 +53,7 @@ This page contains a draft of future versions of the [translationStudio API](htt
 ```
 
 ##Resources Catalog
-`https://api.unfoldingword.org/ts/txt/3/obs/en/resources.json`
+`https://api.unfoldingword.org/ts/txt/3/obs/en/catalog.json`
 ```
 [
   {
@@ -79,7 +83,7 @@ This page contains a draft of future versions of the [translationStudio API](htt
 ##translationNotes (tN)
 Provides a frame level definition of translationNotes
 
-`https://api.unfoldingword.org/ts/txt/3/obs/en/tn.json`
+`https://api.unfoldingword.org/ts/txt/3/obs/en/tn/catalog.json`
 ```
 {
   chapters:[
@@ -125,7 +129,7 @@ Provides a frame level definition of translationNotes
 Profiles a frame level definition of checkingQuestions
 > There can be some redundancy with checkingQuestions so we may separate it into two catalogs like we plan to with translationWords.
 
-`https://api.unfoldingword.org/ts/txt/3/obs/en/cq.json`
+`https://api.unfoldingword.org/ts/txt/3/obs/en/cq/catalog.json`
 ```
 {
   chapters: [
@@ -179,7 +183,7 @@ Profiles a frame level definition of checkingQuestions
 Provides a frame level definition of translationWords.
 > Note: the actual definitions are supplied elsewhere due to common reuse of terms across projects. This eliminates redundant definitions.
 
-`https://api.unfoldingword.org/ts/txt/3/obs/en/tw.json`
+`https://api.unfoldingword.org/ts/txt/3/obs/en/tw/catalog.json`
 ```
 {
   chapters: [
