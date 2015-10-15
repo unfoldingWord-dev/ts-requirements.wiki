@@ -11,17 +11,17 @@ This page contains a draft of future versions of the [translationStudio API](htt
   {
     date_modified: "20150826",
     lang_catalog: "https://api.unfoldingword.org/ts/txt/3/obs/languages.json?date_modified=20150826",
-    meta: [ ],
-    id: "obs",
+    category_slugs: [ ],
+    slug: "obs",
     sort: "01"
   },
   {
     date_modified: "20150827",
     lang_catalog: "https://api.unfoldingword.org/ts/txt/3/1ch/languages.json?date_modified=20150827",
-    meta: [
+    category_slugs: [
       "bible-ot"
     ],
-    id: "1ch",
+    slug: "1ch",
     sort: "13"
   },
   ...
@@ -36,10 +36,10 @@ This page contains a draft of future versions of the [translationStudio API](htt
     date_modified: "20141208",
     direction: "ltr",
     name: "English",
-    id: "en"
+    slug: "en"
     project: {
       desc: "unfoldingWord | Open Bible Stories",
-      meta: [ ],
+      category_names: [ ],
       name: "Open Bible Stories"
     },
     res_catalog: "https://api.unfoldingword.org/ts/txt/3/obs/en/resources.json?date_modified=20141208"
@@ -56,7 +56,7 @@ This page contains a draft of future versions of the [translationStudio API](htt
     
     date_modified: "20150826",
     name: "Open Bible Stories",
-    id: "obs",
+    slug: "obs",
     status: {
       checking_entity: "Distant Shores Media; Wycliffe Associates",
       checking_level: "3",
@@ -90,12 +90,12 @@ Provides a frame level definition of translationNotes
           id:"01",
           items:[
             {
-              id:"[TBD]",
+              slug:"[TBD]",
               ref:"the forth day",
               text: "The next in the orderly series of days in which God created."
             },
             {
-              id:"[TBD]",
+              slug:"[TBD]",
               ref:"God spoke",
               text: "God created the sun, moon, and stars by speaking a command."
             },
@@ -103,7 +103,7 @@ Provides a frame level definition of translationNotes
           ]
         },
         {
-          id:"02",
+          slug:"02",
           items:[
              ...
           ]
@@ -111,7 +111,7 @@ Provides a frame level definition of translationNotes
       ]
     },
     {
-      id:"02",
+      slug:"02",
       frames:[
         ...
       ]
@@ -130,13 +130,13 @@ Profiles a frame level definition of checkingQuestions
 {
   chapters: [
     {
-      id: "01"
+      slug: "01"
       frames: [
         {
-          id: "01",
+          slug: "01",
           items: [
             {
-              id:"[TBD]",
+              slug:"[TBD]",
               q: "After the flood, did the people fill the earth as God had commanded?",
               a: "No. They gathered together and built a city.",
               ref: [
@@ -145,7 +145,7 @@ Profiles a frame level definition of checkingQuestions
               ]
             },
             {
-              id: "[TBD]",
+              slug: "[TBD]",
               q: "How many different languages where there in the world at that time?",
               a: "There was only one language.",
               ref: [
@@ -157,7 +157,7 @@ Profiles a frame level definition of checkingQuestions
           ]
         },
         {
-          id: "02",
+          slug: "02",
           items: [
              ...
           ]
@@ -165,7 +165,7 @@ Profiles a frame level definition of checkingQuestions
       ]
     },
     {
-      id: "02",
+      slug: "02",
       frames: [
         ...
       ]
@@ -184,19 +184,19 @@ Provides a frame level definition of translationWords.
 {
   chapters: [
     {
-      id: "01"
+      slug: "01"
       frames: [
         {
-          id: "01",
+          slug: "01",
           items: [
             {
-              id:"[TBD]"
+              slug:"[TBD]"
             },
             ...
           ]
         },
         {
-          id: "02",
+          slug: "02",
           items: [
              ...
           ]
@@ -204,7 +204,7 @@ Provides a frame level definition of translationWords.
       ]
     },
     {
-      id: "02",
+      slug: "02",
       frames: [
         ...
       ]
