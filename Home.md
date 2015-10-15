@@ -10,7 +10,7 @@ Numerous terms and phrases have been developed around this project to illustrate
 ##Standards
 You can view a list of default technical values in their raw form on the [[Technical Standards]] page. These are values such as servers, ports, etc. that are used to communicate within a client-server environment.
 
-##Modules Specifications
+##Modules
 translationStudio is broken up into a set of distinct and (mostly) decoupled modules. This organization of logic allows developers to easily work on different components that connect seamlessly together and make test driven development much simpler to implement.
 
 See [[Module Interfaces]] for detailed information about these modules.
