@@ -1,4 +1,4 @@
-A target language is any language *to* which a project ([[ts.Translator.Project]]) is being translated. 
+A target language is any language *to* which a project ([[ts.Library.Project]]) is being translated. 
 
 ##Interface
 * `setReady(ts.Translator.Project p, boolean ready=true)` flags the translation as being complete
