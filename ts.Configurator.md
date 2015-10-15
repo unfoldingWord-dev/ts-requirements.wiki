@@ -1,4 +1,4 @@
-The Configurator provides a unified system for managing application settings.
+The Configurator provides a unified system for managing application settings. Development of this module may be optional depending on available tools on the platform. For example Android already has sufficient tools for custom configurations.
 
 ##Interface
 * `string getString(string key)`
