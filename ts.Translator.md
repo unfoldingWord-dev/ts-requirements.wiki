@@ -1,6 +1,6 @@
 The Translator manages all the target translations in the application.
 
-##Package Version
+##Version
 `2`
 
 ##Interface
