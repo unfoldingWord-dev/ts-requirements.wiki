@@ -13,14 +13,14 @@ This page contains a draft of future versions of the [translationStudio API](htt
 [
   {
     date_modified: "20150826",
-    lang_catalog: "https://api.unfoldingword.org/ts/txt/3/obs/languages.json?date_modified=20150826",
+    lang_catalog: "https://api.unfoldingword.org/ts/txt/3/obs/catalog.json?date_modified=20150826",
     category_slugs: [ ],
     slug: "obs",
     sort: "01"
   },
   {
     date_modified: "20150827",
-    lang_catalog: "https://api.unfoldingword.org/ts/txt/3/1ch/languages.json?date_modified=20150827",
+    lang_catalog: "https://api.unfoldingword.org/ts/txt/3/1ch/catalog.json?date_modified=20150827",
     category_slugs: [
       "bible-ot"
     ],
@@ -46,7 +46,7 @@ This page contains a draft of future versions of the [translationStudio API](htt
       category_names: [ ],
       name: "Open Bible Stories"
     },
-    res_catalog: "https://api.unfoldingword.org/ts/txt/3/obs/en/resources.json?date_modified=20141208"
+    res_catalog: "https://api.unfoldingword.org/ts/txt/3/obs/en/catalog.json?date_modified=20141208"
   },
   ...
 ]
@@ -71,10 +71,10 @@ This page contains a draft of future versions of the [translationStudio API](htt
       source_text_version: "4",
       version: "4"
     },
-    source: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/source.json?date_modified=20150826",
-    tn: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/tn.json?date_modified=20150723",
-    cq_catalog: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/cq.json?date_modified=20150506",
-    tw_catalog: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/tw.json?date_modified=20150409"
+    source_catalog: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/source/catalog.json?date_modified=20150826",
+    tn_catalog: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/tn/catalog.json?date_modified=20150723",
+    cq_catalog: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/cq/catalog.json?date_modified=20150506",
+    tw_catalog: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/tw/catalog.json?date_modified=20150409"
   },
   ...
 ]
