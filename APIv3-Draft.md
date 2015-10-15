@@ -84,10 +84,10 @@ Provides a frame level definition of translationNotes
 {
   chapters:[
     {
-      id:"01"
+      slug:"01"
       frames:[
         {
-          id:"01",
+          slug:"01",
           items:[
             {
               slug:"[TBD]",
