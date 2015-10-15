@@ -1,3 +1,5 @@
+> DEPRECATED
+
 A target language is any language *to* which a project ([[ts.Library.Project]]) is being translated. 
 
 ##Interface
