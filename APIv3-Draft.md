@@ -12,14 +12,14 @@ This page contains a draft of future versions of the [translationStudio API](htt
   "data":
 [
   {
-    date_modified: "20150826",
+    mod: "20150826",
     lang_cat: "https://api.unfoldingword.org/ts/txt/3/obs/catalog.json?date_modified=20150826",
     cat_slugs: [ ],
     slug: "obs",
     sort: "01"
   },
   {
-    date_modified: "20150827",
+    mod: "20150827",
     lang_cat: "https://api.unfoldingword.org/ts/txt/3/1ch/catalog.json?date_modified=20150827",
     cat_slugs: [
       "bible-ot"
@@ -37,11 +37,11 @@ This page contains a draft of future versions of the [translationStudio API](htt
 ```
 [
   {
-    date_modified: "20141208",
-    direction: "ltr",
+    mod: "20141208",
+    dir: "ltr",
     name: "English",
     slug: "en"
-    project: {
+    proj: {
       desc: "unfoldingWord | Open Bible Stories",
       cat_names: [ ],
       name: "Open Bible Stories"
@@ -58,7 +58,7 @@ This page contains a draft of future versions of the [translationStudio API](htt
 [
   {
     
-    date_modified: "20150826",
+    mod: "20150826",
     name: "Open Bible Stories",
     slug: "obs",
     status: {
@@ -66,7 +66,7 @@ This page contains a draft of future versions of the [translationStudio API](htt
       checking_level: "3",
       comments: "Original source text.",
       contributors: "Distant Shores Media",
-      publish_date: "2015-08-26",
+      pub_date: "2015-08-26",
       src_text: "en",
       src_ver: "4",
       ver: "4"
