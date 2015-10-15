@@ -1,3 +1,5 @@
+> If you want to help develop please read [[How To Contribute]].
+
 ##Terminology
 First please understand the difference between features and modules.
 * **Features** define the desired outcomes (requirements) to user interaction.
