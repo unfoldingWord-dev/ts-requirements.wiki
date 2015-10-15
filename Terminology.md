@@ -1,7 +1,7 @@
 ##Project
 Some creative work available for translation that has at least one `Source Translation`.
 
-A project id most not contain any hyphens.
+A project id must not contain any hyphens.
 
 ##Category
 A single term of categorization for the purpose of organizing related `Project`s into navigable groups. For example `New Testament` and `Old Testament`. A project may have none or multiple `Category`s.
