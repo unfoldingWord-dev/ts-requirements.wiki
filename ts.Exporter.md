@@ -1,3 +1,5 @@
+> DEPRECATED - see [[ts.Library]] and [[ts.Translator]].
+
 The Exporter compiles a translation project into shareable multiple formats. The output is either a single file or a zipped archive for ease of sharing.
 
 ##Interface
