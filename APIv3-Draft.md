@@ -10,14 +10,14 @@ This page contains a draft of future versions of the [translationStudio API](htt
 [
   {
     mod: "20150826",
-    lang_cat: "https://api.unfoldingword.org/ts/txt/3/obs/catalog.json?date_modified=20150826",
+    lang_cat: "https://api.unfoldingword.org/ts/txt/3/obs/catalog.json?mod=20150826",
     category_slugs: [ ],
     slug: "obs",
     sort: "01"
   },
   {
     mod: "20150827",
-    lang_cat: "https://api.unfoldingword.org/ts/txt/3/1ch/catalog.json?date_modified=20150827",
+    lang_cat: "https://api.unfoldingword.org/ts/txt/3/1ch/catalog.json?mod=20150827",
     category_slugs: [
       "bible-ot"
     ],
@@ -42,7 +42,7 @@ This page contains a draft of future versions of the [translationStudio API](htt
       category_names: [ ],
       name: "Open Bible Stories"
     },
-    res_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/catalog.json?date_modified=20141208"
+    res_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/catalog.json?mod=20141208"
   },
   ...
 ]
@@ -67,10 +67,10 @@ This page contains a draft of future versions of the [translationStudio API](htt
       src_ver: "4",
       ver: "4"
     },
-    src_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/src/catalog.json?date_modified=20150826",
-    tn_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/tn/catalog.json?date_modified=20150723",
-    cq_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/cq/catalog.json?date_modified=20150506",
-    tw_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/tw/catalog.json?date_modified=20150409"
+    src_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/src/catalog.json?mod=20150826",
+    tn_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/tn/catalog.json?mod=20150723",
+    cq_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/cq/catalog.json?mod=20150506",
+    tw_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/tw/catalog.json?mod=20150409"
   },
   ...
 ]
