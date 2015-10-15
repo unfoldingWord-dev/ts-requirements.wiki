@@ -15,7 +15,7 @@ You can view a list of default technical values in their raw form on the [[Techn
 ##Modules
 translationStudio is broken up into a set of distinct and (mostly) decoupled modules. This organization of logic allows developers to easily work on different components that connect seamlessly together and make test driven development much simpler to implement.
 
-See [[Module Interfaces]] for detailed information about these modules.
+Module details are available in the menu and are preceded by `ts.`.
 
 ##Features
 The Features can be found in [[https://github.com/unfoldingWord-dev/ts-requirements/tree/master/features]]. These are designed to be executed programmatically while performing acceptance tests.
