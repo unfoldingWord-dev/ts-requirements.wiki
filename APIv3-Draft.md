@@ -7,21 +7,18 @@ This page contains a draft of future versions of the [translationStudio API](htt
 ##Projects Catalog
 `https://api.unfoldingword.org/ts/txt/3/catalog.json`
 ```
-{
-  "slug": "projects",
-  "data":
 [
   {
     mod: "20150826",
     lang_cat: "https://api.unfoldingword.org/ts/txt/3/obs/catalog.json?date_modified=20150826",
-    cat_slugs: [ ],
+    category_slugs: [ ],
     slug: "obs",
     sort: "01"
   },
   {
     mod: "20150827",
     lang_cat: "https://api.unfoldingword.org/ts/txt/3/1ch/catalog.json?date_modified=20150827",
-    cat_slugs: [
+    category_slugs: [
       "bible-ot"
     ],
     slug: "1ch",
@@ -29,7 +26,6 @@ This page contains a draft of future versions of the [translationStudio API](htt
   },
   ...
 ]
-}
 ```
 
 ##Source Languages Catalog
@@ -43,7 +39,7 @@ This page contains a draft of future versions of the [translationStudio API](htt
     slug: "en"
     proj: {
       desc: "unfoldingWord | Open Bible Stories",
-      cat_names: [ ],
+      category_names: [ ],
       name: "Open Bible Stories"
     },
     res_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/catalog.json?date_modified=20141208"
