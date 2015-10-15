@@ -1,3 +1,5 @@
+> DEPRECATED
+
 The Navigator maintains the navigational history and is the primary method of navigation within the application.
 Navigational events will be triggered which may be handled by UI components in a loosely coupled manner. The result is a framework agnostic of UI implementation.
 
