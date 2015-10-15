@@ -1,3 +1,5 @@
+> DEPRECATED
+
 Below is an overview of modules and their interfaces used in tS. The specifications defined on this and subsequent pages are designed to be agnostic to platform. If you would like to see how these modules interact with each other visit the [[Module Hierarchy]] page.
 
 Each module should be self contained as much as possible. There will be cases where modules will need to be used in close conjunction, but limiting this coupling will greatly reduce the possibility of bugs.
