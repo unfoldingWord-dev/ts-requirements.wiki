@@ -70,7 +70,8 @@ This page contains a draft of future versions of the [translationStudio API](htt
     src_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/src/catalog.json?mod=20150826",
     tn_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/tn/catalog.json?mod=20150723",
     cq_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/cq/catalog.json?mod=20150506",
-    tw_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/tw/catalog.json?mod=20150409"
+    tw_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/tw/catalog.json?mod=20150409",
+    twa_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/twa/catalog.json?mod=20150409"
   },
   ...
 ]
