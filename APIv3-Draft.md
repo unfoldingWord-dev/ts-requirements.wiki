@@ -67,11 +67,11 @@ This page contains a draft of future versions of the [translationStudio API](htt
       src_ver: "4",
       ver: "4"
     },
-    src_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/src/catalog.json?mod=20150826",
-    tn_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/tn/catalog.json?mod=20150723",
-    cq_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/cq/catalog.json?mod=20150506",
-    tw_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/tw/catalog.json?mod=20150409",
-    twa_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/obs/twa/catalog.json?mod=20150409"
+    src_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/src/catalog.json?mod=20150826",
+    tn_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/tn/catalog.json?mod=20150723",
+    cq_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/cq/catalog.json?mod=20150506",
+    tw_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/tw/catalog.json?mod=20150409",
+    twa_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/twa/catalog.json?mod=20150409"
   },
   ...
 ]
