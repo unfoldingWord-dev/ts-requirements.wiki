@@ -1,53 +1,57 @@
-The Downloader accesses the [translationStudio API](https://door43.org/en/dev/api/translationstudio) in a data efficient manner. Caching and incremental downloads allow users to browse available content with minimal bandwidth consumption.
+The Downloader acts as an interface between the [translationStudio API](https://door43.org/en/dev/api/translationstudio) and the rest of the app.
 
 ##Interface
-**Boolean downloadCheckingQuestions(SourceTranslation sourceTranslation, Indexer targetIndex)**
+**Boolean downloadProjectList([[ts.Indexer]] indexer)**
 
-Downloads the checkingQuestions for a source translation from the server. The downloaded content will be placed in the `targetIndex`.
-
--
-
-**Boolean downloadNotes(SourceTranslation sourceTranslation, Indexer targetIndex)**
-
-Downloads the translationNotes for a source translation from the server. The downloaded content will be placed in the `targetIndex`.
+Downloads the project catalog from the server and sends it to the indexer.
 
 -
 
-**Boolean downloadProjectList()**
+**Boolean downloadSourceLanguageList(String projectSlug, [[ts.Indexer]] indexer)**
 
-Downloads the project catalog from the server
-
--
-
-**Boolean downloadResourceList(String projectId, String sourceLanguageId)**
-
-Downloads the resources catalog for a source language from the server
+Downloads the source languages for a project from the server and sends it to the indexer.
 
 -
 
-**Boolean downloadSource(SourceTranslation sourceTranslation, Indexer, targetIndex)**
+**Boolean downloadResourceList(String projectSlug, String sourceLanguageSlug, [[ts.Indexer]] indexer)**
 
-Downloads the source for a source translation from the server. The downloaded content is placed in the `targetIndex`.
-
-**Boolean downloadSourceLanguageList(String projectId)**
-
-Downloads the source languages for a project from the server
+Downloads the resources catalog for a source language from the server and sends it to the indexer.
 
 -
 
-**Boolean downloadTermAssignments(SourceTranslation sourceTranslation, Indexer targetIndex)**
+**Boolean downloadSource([[ts.SourceTranslation]] sourceTranslation, [[ts.Indexer]], indexer)**
 
-Downloads the translationWord assignments for a source translation from the server. The downloaded content is placed in the `targetIndex`.
+Downloads the source text for a source translation from the server and sends it to the indexer.
 
 -
 
-**String downloadTerms(SourceTranslation sourceTranslation, Indexer targetIndex)**
+**String downloadWords([[ts.SourceTranslation]] sourceTranslation, [[ts.Indexer]] indexer)**
 
-Downloads the translationWords for a source translation from the server. The downloaded content is placed in the `targetIndex`.
+Downloads the translationWords for a source translation from the server and sends it to the indexer.
 
-**Indexer getIndex**
+-
 
-Returns the downloader's index.
+**Boolean downloadWordAssignments([[ts.SourceTranslation]] sourceTranslation, [[ts.Indexer]] indexer)**
+
+Downloads the translationWord assignments for a source translation from the server and sends it to the indexer.
+
+-
+
+**Boolean downloadNotes([[ts.SourceTranslation]] sourceTranslation, [[ts.Indexer]] indexer)**
+
+Downloads the translationNotes for a source translation from the server and sends it to the indexer.
+
+-
+
+**Boolean downloadCheckingQuestions([[ts.SourceTranslation]] sourceTranslation, [[ts.Indexer]] indexer)**
+
+Downloads the checkingQuestions for a source translation from the server and sends it to the indexer.
+
+-
+
+**Boolean downloadTargetLanguages([[ts.Indexer]] indexer)**
+
+Downloads the target languages from the server and sends it to the indexer.
 
 -
 
