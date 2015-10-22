@@ -19,31 +19,31 @@ Downloads the resources catalog for a source language from the server and sends 
 
 -
 
-**Boolean downloadSource([[ts.SourceTranslation]] sourceTranslation, [[ts.Indexer]], indexer)**
+**Boolean downloadSource([[ts.Library.SourceTranslation]] sourceTranslation, [[ts.Indexer]], indexer)**
 
 Downloads the source text for a source translation from the server and sends it to the indexer.
 
 -
 
-**String downloadWords([[ts.SourceTranslation]] sourceTranslation, [[ts.Indexer]] indexer)**
+**String downloadWords([[ts.Library.SourceTranslation]] sourceTranslation, [[ts.Indexer]] indexer)**
 
 Downloads the translationWords for a source translation from the server and sends it to the indexer.
 
 -
 
-**Boolean downloadWordAssignments([[ts.SourceTranslation]] sourceTranslation, [[ts.Indexer]] indexer)**
+**Boolean downloadWordAssignments([[ts.Library.SourceTranslation]] sourceTranslation, [[ts.Indexer]] indexer)**
 
 Downloads the translationWord assignments for a source translation from the server and sends it to the indexer.
 
 -
 
-**Boolean downloadNotes([[ts.SourceTranslation]] sourceTranslation, [[ts.Indexer]] indexer)**
+**Boolean downloadNotes([[ts.Library.SourceTranslation]] sourceTranslation, [[ts.Indexer]] indexer)**
 
 Downloads the translationNotes for a source translation from the server and sends it to the indexer.
 
 -
 
-**Boolean downloadCheckingQuestions([[ts.SourceTranslation]] sourceTranslation, [[ts.Indexer]] indexer)**
+**Boolean downloadCheckingQuestions([[ts.Library.SourceTranslation]] sourceTranslation, [[ts.Indexer]] indexer)**
 
 Downloads the checkingQuestions for a source translation from the server and sends it to the indexer.
 
