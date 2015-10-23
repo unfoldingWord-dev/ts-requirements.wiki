@@ -25,7 +25,7 @@ Downloads the source text for a source translation from the server and sends it 
 
 -
 
-**String downloadWords([[ts.Library.SourceTranslation]] sourceTranslation, [[ts.Indexer]] indexer)**
+**Boolean downloadWords([[ts.Library.SourceTranslation]] sourceTranslation, [[ts.Indexer]] indexer)**
 
 Downloads the translationWords for a source translation from the server and sends it to the indexer.
 
