@@ -156,12 +156,11 @@ Within each chapter directory are files for each frame as well as the chapter re
 ```
 
 ##Translator Root Directory Structure
-The translator will store all translation projects (see Translation Project Folder Structure) in a single directory. In addition to containing a directory for each translation project the translator will maintain a list of active translations in a json file. For example:
+The translator will store all translation projects (see Translation Project Folder Structure) in a single directory. For example:
 ```
 uw-obs-de/
 uw-gen-fr/
 ...
-translations.json
 ```
 
 The structure of the `translations.json` file is as follows
