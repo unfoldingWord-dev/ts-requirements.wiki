@@ -140,15 +140,28 @@ Within each chapter directory are files for each frame as well as the chapter re
     "name": "Afaraf"
   },
   "project_id": "obs",
-  "source_languages": {
+  "source_languages": { -- languages used in the translation
     "en": {
       "date_modified": 20150427,
-      "resources": {
+      "resources": { -- resources used in the translation
         "obs": {
           "date_modified": 20150723
         },
         ...
       }
+    },
+    ...
+  },
+  "frames": { -- frames that are marked as done
+    "01-01": {
+      "finished": true
+    },
+    ...
+  },
+  "chapters": { -- chapters that are marked as done
+    "01": {
+      "title_finished": true,
+      "reference_finished": true
     },
     ...
   }
@@ -162,17 +175,3 @@ uw-obs-de/
 uw-gen-fr/
 ...
 ```
-
-The structure of the `translations.json` file is as follows
-```
-[
-  {
-    "target_language_id":"de",
-    "project_id":"obs"
-  },
-  {
-    "target_language_id":"fr",
-    "project_id":"gen"
-  },
-  ...
-]
