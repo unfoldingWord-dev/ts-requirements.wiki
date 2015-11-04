@@ -1,7 +1,8 @@
 The Translator manages all the target translations in the application.
 
 ##Version
-`2`
+`3`
+This version number corresponds to the package version of the target translation manifest.
 
 ##Interface
 
