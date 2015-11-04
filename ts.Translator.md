@@ -153,7 +153,7 @@ Within each chapter directory are files for each frame as well as the chapter re
     ...
   },
   "frames": { -- frames that are marked as done
-    "01-01": {
+    "01-01": { -- use the complex chapter-frame id
       "finished": true
     },
     ...
