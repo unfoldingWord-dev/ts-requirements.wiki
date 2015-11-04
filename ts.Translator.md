@@ -152,19 +152,23 @@ Within each chapter directory are files for each frame as well as the chapter re
     },
     ...
   },
-  "frames": { -- frames that are marked as done
-    "01-01": { -- use the complex chapter-frame id
-      "finished": true
-    },
+  "finished_frames": { -- frames that are marked as done
+    "01-01", -- use the complex chapter-frame id
+    "01-02",
+    ...
+    "02-01",
     ...
   },
-  "chapters": { -- chapters that are marked as done
-    "01": {
-      "title_finished": true,
-      "reference_finished": true
-    },
+  "finished_titles": { -- chapters who's titles are marked as done
+    "01",
+    "02",
     ...
-  }
+  },
+  "finished_references": { -- chapters who's references are marked as done
+    "01",
+    "02",
+    ...
+  },
 }
 ```
 
