@@ -1,4 +1,4 @@
-The Translator manages all the target translations in the application.
+The Translator manages all the [[ts.Translator.TargetTranslation]]s in the application.
 
 ##Interface
 
