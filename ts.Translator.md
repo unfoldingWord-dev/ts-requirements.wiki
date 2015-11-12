@@ -46,18 +46,6 @@ Returns an array of all target translations on the disk
 
 -
 
-##Settings (TODO: Move to app context)
-At any point in time the application will only remember the last used source language, resource, and target language for each project. If the user changes any of those configurations the settings for that project will be updated. Below are the settings and their types that will be used by the translator:
-
-* string `last_project_id` the id of the project that was last opened
-* string `last_chapter_id` the id id of the chapter that was last opened
-* string `last_frame_id` the id of the frame that was last opened
-* string `[project_id]_source_language_id` the id of the source language last used in the project
-* string `[project_id]_resource_id` the id of the resource last used in the project
-* string `[project_id]_target_language_id` the id of the target language last used in the project
-
-If a situation arises where any of this information is missing or corrupt the module should be prepared to handle that. For example if any of the last open project settings are missing or invalid the module should reset the related settings and respond as if a project was never been selected.
-
 ##Translator Root Directory Structure
 The translator will store all target translations (see [[ts.Translator.TargetTranslation]]) in a single directory. For example:
 ```
