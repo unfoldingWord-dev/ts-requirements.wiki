@@ -124,6 +124,8 @@ Within the project directory is of course the `.git` directory, a `manifest.json
 Within each chapter directory are files for each frame as well as the chapter reference and title.
 
 ##Target Translation Manifest Structure
+**version**: `3`
+
 ```
 {
   "generator": {
