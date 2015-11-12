@@ -46,37 +46,7 @@ Returns an array of all target translations on the disk
 
 -
 
-## the content below is old and needs to be removed
-
-###Example Code
-Here's some pseudo code illustrating how access to the projects should be handled. This structure strives to provide simple methods for accessing required objects while keeping things as loosely coupled as possible.
-
-    // load last project and target language
-    p = translator.getLastProject()
-    tl = translator.getLastTargetLanguage()
-
-    // load project and target language
-    p = translator.getProject(pid, lid, rid)
-    tl = translator.getCurrentTargetLanguage(p)
-
-    // initialize the translation from the project p into the target language tl.
-    tl.init(p)
-
-    // load chapter and frames
-    c = p.getChapter(cid)
-    f = c.getFrame(fid)
-    f = p.getFrame(cid, fid)
-
-    // load source and translation
-    s = f.getSource()
-    text = tl.getTranslation(f)
-
-    // work on text
-    tl.saveTranslation(f, text)
-
-Notice there are two ways to get a project and target language. You can either ask for what was last opened or specifically look them up by id. If for any reason what was "last opened" cannot be found the result should be null.
-
-##Settings
+##Settings (TODO: Move to app context)
 At any point in time the application will only remember the last used source language, resource, and target language for each project. If the user changes any of those configurations the settings for that project will be updated. Below are the settings and their types that will be used by the translator:
 
 * string `last_project_id` the id of the project that was last opened
@@ -88,7 +58,7 @@ At any point in time the application will only remember the last used source lan
 
 If a situation arises where any of this information is missing or corrupt the module should be prepared to handle that. For example if any of the last open project settings are missing or invalid the module should reset the related settings and respond as if a project was never been selected.
 
-## Access Languages
+## Access Languages (TODO: move to library)
 The Translator serves as the high level interaction between languages. e.g. language definitions are loaded from the disk and made available through the Translator. The list of languages are available at the [translationStudio API](https://door43.org/en/dev/api/translationstudio) in the Target Languages Catalog. In order to ensure we have the most complete list of languages the project source languages (found in the languages catalogs) are union-ed with the Target Languages Catalog. Otherwise if a project source language were not otherwise defined in the Target Languages Catalog we would encounter errors when loading projects.
 
 A language is comprised of the following information
@@ -100,7 +70,7 @@ A language is comprised of the following information
 ## Save Translation Projects
 The Translator must be able to persist changes to a translation project to the disk. This includes saving the changes to the files in addition to committing the changes to the translation project repository.
 
-On the ui side, translation changes will be automatically saved every 5 seconds. Because of this delay it is necessary stage the changes so that data is not lost when navigating around the ui. Then the staged changes will be saved at specific times or events within the program.
+On the ui side, translation changes will be saved immediately and committed every 2 minutes.
 
 ##Target Translation Project Folder Structure
 A translation project is stored on the disk as a git repository. These repositories have a specific folder structure that satisfies needs on the server as well as local translation management.
