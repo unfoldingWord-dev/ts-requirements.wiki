@@ -53,3 +53,9 @@ uw-obs-de/
 uw-gen-fr/
 ...
 ```
+
+##Exporting
+When exporting target translations there are a few guidelines to follow:
+
+* Bible projects are exported as a single `USX` file
+* Open Bible Stories is exported as a zipball of `USFM` files (one `USFM` file per chapter)
