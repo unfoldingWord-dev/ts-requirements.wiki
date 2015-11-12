@@ -22,7 +22,7 @@ Deletes a target translation from the disk
 
 **void export(TargetTranslation targetTranslation, File outputFile)**
 
-Exports a target translation as a [[tstudio archive]] to the output file specified.
+Exports a target translation as a [[tStudio Archive]] to the output file specified.
 
 > Note: The export archive will **only** include the target translation. No source translations will be included in the export.
 
