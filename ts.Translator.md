@@ -102,7 +102,7 @@ The Translator must be able to persist changes to a translation project to the d
 
 On the ui side, translation changes will be automatically saved every 5 seconds. Because of this delay it is necessary stage the changes so that data is not lost when navigating around the ui. Then the staged changes will be saved at specific times or events within the program.
 
-## Translation Project Folder Structure
+##Target Translation Project Folder Structure
 A translation project is stored on the disk as a git repository. These repositories have a specific folder structure that satisfies needs on the server as well as local translation management.
 
     uw-obs-de/
