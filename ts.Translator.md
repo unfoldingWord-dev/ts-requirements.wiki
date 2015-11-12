@@ -67,86 +67,8 @@ A language is comprised of the following information
 * *name* human readable name e.g. `English`
 * *direction* `ltr` or `rtl`
 
-## Save Translation Projects
-The Translator must be able to persist changes to a translation project to the disk. This includes saving the changes to the files in addition to committing the changes to the translation project repository.
-
-On the ui side, translation changes will be saved immediately and committed every 2 minutes.
-
-##Target Translation Project Folder Structure
-A translation project is stored on the disk as a git repository. These repositories have a specific folder structure that satisfies needs on the server as well as local translation management.
-
-    uw-obs-de/
-             |-.git/
-             |-01/
-             |   |-01.txt
-             |   |-02.txt
-             |   ...
-             |   |-reference.txt
-             |   |-title.txt
-             |
-             |-02/
-             ...
-             |-manifest.json
-             |-READY
-
-Within the project directory is of course the `.git` directory, a `manifest.json` file that keeps track of the source language version, and a `READY` file that indicates the translation finished. Both the `manifest.json` and `READY` files are strictly for use by the server (once pushed). The rest of the directories are the chapters.
-
-Within each chapter directory are files for each frame as well as the chapter reference and title.
-
-##Target Translation Manifest Structure
-**version**: `3`
-
-```
-{
-  "generator": {
-    "name":"ts-android",
-    "build":102 -- the apk build number
-  },
-  "package_version": 3, -- the version of the manifest format
-  "target_language": {
-    "direction": "ltr",
-    "id": "aa",
-    "name": "Afaraf"
-  },
-  "project_id": "obs",
-  "source_translations": { -- source translations used in the target translation
-    "obs-en-obs": { -- source translation slug
-      "checking_level": 3, -- resource checking level
-      "date_modified": 20150427, -- resource date modified
-      "version": "2.0.0-beta13" -- resource version
-    },
-    ...
-  },
-  "translators": [ -- translators that have contributed to this translation
-    {
-      "name": "jondoe",
-      "email": "jondoe@example.com",
-      "phone": "555-555-5555" -- optional
-    },
-    ...
-  ],
-  "finished_frames": [ -- frames that are marked as done
-    "01-01", -- use the complex chapter-frame id
-    "01-02",
-    ...
-    "02-01",
-    ...
-  ],
-  "finished_titles": [ -- chapters who's titles are marked as done
-    "01",
-    "02",
-    ...
-  ],
-  "finished_references": [ -- chapters who's references are marked as done
-    "01",
-    "02",
-    ...
-  ],
-}
-```
-
 ##Translator Root Directory Structure
-The translator will store all translation projects (see Translation Project Folder Structure) in a single directory. For example:
+The translator will store all target translations (see [[ts.Translator.TargetTranslation]]) in a single directory. For example:
 ```
 uw-obs-de/
 uw-gen-fr/
