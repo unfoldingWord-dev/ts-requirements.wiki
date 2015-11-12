@@ -147,23 +147,31 @@ Within each chapter directory are files for each frame as well as the chapter re
     },
     ...
   },
-  "finished_frames": { -- frames that are marked as done
+  "translators": [ -- translators that have contributed to this translation
+    {
+      "name": "jondoe",
+      "email": "jondoe@example.com",
+      "phone": "555-555-5555" -- optional
+    },
+    ...
+  ],
+  "finished_frames": [ -- frames that are marked as done
     "01-01", -- use the complex chapter-frame id
     "01-02",
     ...
     "02-01",
     ...
-  },
-  "finished_titles": { -- chapters who's titles are marked as done
+  ],
+  "finished_titles": [ -- chapters who's titles are marked as done
     "01",
     "02",
     ...
-  },
-  "finished_references": { -- chapters who's references are marked as done
+  ],
+  "finished_references": [ -- chapters who's references are marked as done
     "01",
     "02",
     ...
-  },
+  ],
 }
 ```
 
