@@ -141,15 +141,11 @@ Within each chapter directory are files for each frame as well as the chapter re
     "name": "Afaraf"
   },
   "project_id": "obs",
-  "source_languages": { -- languages used in the translation
-    "en": {
-      "date_modified": 20150427,
-      "resources": { -- resources used in the translation
-        "obs": {
-          "date_modified": 20150723
-        },
-        ...
-      }
+  "source_translations": { -- source translations used in the target translation
+    "obs-en-obs": { -- source translation slug
+      "checking_level": 3, -- resource checking level
+      "date_modified": 20150427, -- resource date modified
+      "version": "2.0.0-beta13" -- resource version
     },
     ...
   },
