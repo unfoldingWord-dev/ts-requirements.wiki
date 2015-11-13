@@ -21,6 +21,7 @@ A target translation is stored on the disk as a git repository. These repositori
              |
              |-02/
              ...
+             |-tite.txt
              |-manifest.json
              |-READY
 
