@@ -40,7 +40,9 @@ There are two stages in establishing a connection between peers. The first stage
 
 1. receive the broadcast presence of a peer on the network.
 2. establish a TCP connection with the peer using information found in it's broadcast
-3. exchange encryption keys. TODO: implement Diffie-Hellman key exchange.
+3. exchange encryption keys.
+
+>  NOTE: we could implement the Diffie-Hellman key exchange. This may not be necessary since we are using asymmetric keys
 
 **secure**
 
