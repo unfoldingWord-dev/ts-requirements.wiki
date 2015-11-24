@@ -34,16 +34,16 @@ Network operations are broken up into several different services.
 ##Establishing a Connection
 There are two stages in establishing a connection between peers. The first stage during the initial contact is insecure. The second and last stage during which identities are shared and request are made is secure.
 
---insecure--
+**insecure**
 
 1. received the broadcast presence of a peer on the network.
-1. establish a TCP connection with the peer using information found in it's broadcast
-1. exchange encryption keys. TODO: implement Diffie-Hellman key exchange.
+2. establish a TCP connection with the peer using information found in it's broadcast
+3. exchange encryption keys. TODO: implement Diffie-Hellman key exchange.
 
---secure--
+**secure**
 
-1. exchange identities and device info.
-1. send and receive requests
+4. exchange identities and device info.
+5. send and receive requests
 
 ##Broadcasting Presence
 The presence of a peer is shared with peers on the network by sending a UDP packet to the network broadcast address. This packet is re-sent at scheduled intervals so that new peers joining the network will be able to see the presence of the broadcasting peer.
