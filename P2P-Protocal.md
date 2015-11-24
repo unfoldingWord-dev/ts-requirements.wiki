@@ -115,20 +115,38 @@ It should be specifically stated that both requests and responses to requests ar
 ##Encrypting Messages
 Asymmetric encryption is only designed for encrypting data smaller than it's key size. In order to support transferring larger sets of data we first encrypt the data with a randomly generated AES & HMAC key then encrypt the generated key with the public RSA key we have on record for the receiving peer. The newly encrypted data and key are sent together to the receiving peer who will be able to decrypt the AES & HMAC key using their private key and then decrypt the message contents.
 
-Example:
+####Examples:
+> Note: the keys and encrypted content below are not real and won't match up if you try to duplicate this example.
+
+payload
 ```
-// payload
 {
    "request": "target-translation",
    "uuid": "qk4917vmuod6308w",
    "context": { ...some important context information.. }
 }
+```
 
-// randomly generate AES & HMAC key and encrypt content
+randomly generated AES & HMAC key
+```
+3r0RfCfwsV5N3079b6YS1g==:bJ9hXfmz4pRCnMslYt6PYgJe82AcYKwMAMYcTVc7Rsg=
+```
 
+content is encrypted
+```
+Cox+jDRV0xcBAfTDcKVP+Q==:V90aLrMAa2ew9hRYWAUAbz5rMUXuDBlwLGdOfA3IJqo=:K+XMQLAf5ErpQeYURFGT6l4BPS/U69izlmOvwbslyOeJ38tzHFef8olH67WX5IWD7k7mXvFgthWqQBXtKorS4Ph/qCGRr2JKh55NkEQXeeE=
+```
+
+AES & HMAC key is encrypted using public key
+```
+fJViMafRCl18ImFVio/Tsm6v7C2HogXOUwxnKehy6LguFL9YU7RxVDeqQ3YbDbRgmL94CVfErGbS7XxKemoyNAtqKkqFKhga9LdqNEOPDPKgquSMZP9MmhiIZGCNbx/3/bXaYdpqqCzo+ydX3FASLBN6lBaFFqAb4K/hvlN45kYKNIa2IaCgUarhueHcgfRaz/iknermIS2c3G5SQ57cC/nPiTiMTSWdbrJeRUAujYk6OEtbF4RTKt4WZtneXKWU4veyuxZeCCd3bTr1ZLSAOHwq2K7FG6eAi2wF7bAgtPai0zzx+/GqEEBLjE+OReM60hnPgn+a0tgtl3skwMY0Ow==
+```
+
+encrypted key and content are bundled into newly encrypted payload
+```
 {
-  "key": "q0SolXcd4EdDQndZb96nwVdjyvHJOqt+E5BvVy1BoyP4HTi8g+GuT1ML1a5PZkSb8qFw9n1E1d6Ux4Uk1Bpn/a+uWYNT7Pogoq2DyhKDGUsmiIPa9WAaY5H9d4dumiTkkxyHIrWxqDPFkw8cTqNz0Svarz9+F6oVOv9aJcWdOjQtZzz87hpLLOSGpg2cMkbIG69KjYTiqv4iadyDSh7o64OxlSUJSnZ8J1YNSW81BmE6yFBW0pNSbXnh7aA+Obt/13Nmp2WDPnZTKLHv0fOpVhOYaAXC/K5jHF9NI41TrI5wy3RAJlKjmzqWBp8LaFhdGYo7+OSo/fnb3gYjHkpyjQ==",
-  "body": "f99bace4b6443bef7da7f594ec78b57dc66bc308ce3946fbe34afed6eaac4767"
+  "key": "fJViMafRCl18ImFVio/Tsm6v7C2HogXOUwxnKehy6LguFL9YU7RxVDeqQ3YbDbRgmL94CVfErGbS7XxKemoyNAtqKkqFKhga9LdqNEOPDPKgquSMZP9MmhiIZGCNbx/3/bXaYdpqqCzo+ydX3FASLBN6lBaFFqAb4K/hvlN45kYKNIa2IaCgUarhueHcgfRaz/iknermIS2c3G5SQ57cC/nPiTiMTSWdbrJeRUAujYk6OEtbF4RTKt4WZtneXKWU4veyuxZeCCd3bTr1ZLSAOHwq2K7FG6eAi2wF7bAgtPai0zzx+/GqEEBLjE+OReM60hnPgn+a0tgtl3skwMY0Ow==",
+  "payload": "Cox+jDRV0xcBAfTDcKVP+Q==:V90aLrMAa2ew9hRYWAUAbz5rMUXuDBlwLGdOfA3IJqo=:K+XMQLAf5ErpQeYURFGT6l4BPS/U69izlmOvwbslyOeJ38tzHFef8olH67WX5IWD7k7mXvFgthWqQBXtKorS4Ph/qCGRr2JKh55NkEQXeeE="
 }
 ```
 
