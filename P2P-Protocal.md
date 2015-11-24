@@ -35,6 +35,7 @@ Network operations are broken up into several different services.
 There are two stages in establishing a connection between peers. The first stage during the initial contact is insecure. The second and last stage during which identities are shared and request are made is secure.
 
 --insecure--
+
 1. received the broadcast presence of a peer on the network.
 1. establish a TCP connection with the peer using information found in it's broadcast
 1. exchange encryption keys. TODO: implement Diffie-Hellman key exchange.
