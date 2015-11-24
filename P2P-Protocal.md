@@ -1,3 +1,5 @@
+> This protocol will eventually morph into a mesh network.
+
 This is the protocol for communication between instances (peers) of translationStudio.
 
 
