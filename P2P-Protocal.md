@@ -78,20 +78,20 @@ The generic form of a request is as follows:
 
 ```
 {
-   "request": "target-translation", -- the request id
+   "request": "target-translation", -- the request type
    "uuid": "qk4917vmuod6308w", -- The unique id for this request
    "context": { } -- any optional data necessary to provide sufficient context for the request
 }
 ```
 
-The `request` field contains the id of the request that may be fulfilled by the requestee. The `uuid` is a Universally Unique IDentifier based on [RFC 4122](http://www.ietf.org/rfc/rfc4122.txt). For Android implementations you may reference [java.util.UUID](http://developer.android.com/reference/java/util/UUID.html).
+The `request` field contains the type of request that should be fulfilled by the requestee. The `uuid` is a Universally Unique IDentifier based on [RFC 4122](http://www.ietf.org/rfc/rfc4122.txt). For Android implementations you may reference [java.util.UUID](http://developer.android.com/reference/java/util/UUID.html).
 
 ###Responding
-When responding to a request the peer should always include the request id and `uuid` of the original request.
+When responding to a request the peer should always include the request type and `uuid` of the original request.
 
 ```
 {
-   "request": "target-translation", -- same request id given by the requester
+   "request": "target-translation", -- same request type given by the requester
    "uuid": "qk4917vmuod6308w", -- same uuid given by the requester
    "context": { } -- any optional data necessary to provide sufficient context for the response
 }
