@@ -36,7 +36,7 @@ There are two stages in establishing a connection between peers. The first stage
 
 **insecure**
 
-1. received the broadcast presence of a peer on the network.
+1. receive the broadcast presence of a peer on the network.
 2. establish a TCP connection with the peer using information found in it's broadcast
 3. exchange encryption keys. TODO: implement Diffie-Hellman key exchange.
 
