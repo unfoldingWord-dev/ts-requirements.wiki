@@ -26,7 +26,7 @@ When a peer is active on the network it's presence is hidden to prevent other pe
 * client
 
 ##Services
-Network operations are broken up into several different services. Each service should run in the background on it's on thread.
+We suggest breaking network operations up into several different services. Each service should run in the background on it's on thread.
 
 * broadcaster - displays the peer's presence on the network via UDP.
 * listener - looks for visible peers.
