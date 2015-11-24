@@ -150,3 +150,4 @@ encrypted key and content are bundled into newly encrypted payload
 }
 ```
 
+This may seem like overkill for small messages, but setting this standard allows the easy transmittal of larger data sets without needing to set special conditions.
