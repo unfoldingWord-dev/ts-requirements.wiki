@@ -58,3 +58,5 @@ After a secure connection has been established between two peers their identitie
    "id": "AAEE4A3DEFAF7EEAEC558161184D6287BE72D282BB54D6C0F81290971EB45BAA" -- the SHA-256 hash of the peer's device id
 }
 ```
+
+The `name` and `device` fields are used in the UI when displaying connected peers. The `id` field is used to identify and remember friendly peers (peer's the user has chosen to trust).
