@@ -55,6 +55,19 @@ The presence of a peer is shared with peers on the network by sending a UDP pack
 }
 ```
 
+##Sharing Encryption Keys
+After a connection has been established between peers their public RSA keys should be exchanged so that subsequent communication remains secure.
+
+The exchanged keys should be newly generated and used for that session only.
+
+```
+{
+  "key": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCqGKukO1De7zhZj6+H0qtjTkVxwTCpvKe4eCZ0FPqri0cb2JZfXJ/DgYSF6vUpwmJG8wVQZKjeGcjDOL5UlsuusFncCzWBQ7RKNUSesmQRMSGkVb1/3j+skZ6UtW+5u09lHNsj6tQ51s1SPrCBkedbNf0Tp0GbMJDyR4e9T04ZZwIDAQAB"
+}
+```
+
+Once keys have been exchanged the peers must encrypt all subsequent communication.
+
 ##Sharing Identity
 After a secure connection has been established between two peers their identities are exchanged which provides the information necessary to display the newly connected peer on the users's device (otherwise we'd have to use IP addresses).
 
