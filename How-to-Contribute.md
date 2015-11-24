@@ -14,7 +14,7 @@ Contributing is very easy.
 
 1. Fork the upstream repository. See [Fork a repo] for instructions.
 2. Follow the quick start guide in the upstream README.
-3. Use the [git branching model].
+3. Use the [git branching model]. More specifically create branch for your feature/fix from the develop branch. e.g. `issue123`
 4. Add a feature, fix a bug, or make something awesome.
 5. Push your local branch to your fork.
 6. Create a pull request to the development branch on the upstream repository. See [Creating a pull request](https://help.github.com/articles/creating-a-pull-request/) for instructions.
