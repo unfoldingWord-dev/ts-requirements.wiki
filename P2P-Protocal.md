@@ -137,7 +137,7 @@ content is encrypted
 Cox+jDRV0xcBAfTDcKVP+Q==:V90aLrMAa2ew9hRYWAUAbz5rMUXuDBlwLGdOfA3IJqo=:K+XMQLAf5ErpQeYURFGT6l4BPS/U69izlmOvwbslyOeJ38tzHFef8olH67WX5IWD7k7mXvFgthWqQBXtKorS4Ph/qCGRr2JKh55NkEQXeeE=
 ```
 
-AES & HMAC key is encrypted using public key
+AES & HMAC key is encrypted using public key and encoded as Base64 with no line wraps.
 ```
 fJViMafRCl18ImFVio/Tsm6v7C2HogXOUwxnKehy6LguFL9YU7RxVDeqQ3YbDbRgmL94CVfErGbS7XxKemoyNAtqKkqFKhga9LdqNEOPDPKgquSMZP9MmhiIZGCNbx/3/bXaYdpqqCzo+ydX3FASLBN6lBaFFqAb4K/hvlN45kYKNIa2IaCgUarhueHcgfRaz/iknermIS2c3G5SQ57cC/nPiTiMTSWdbrJeRUAujYk6OEtbF4RTKt4WZtneXKWU4veyuxZeCCd3bTr1ZLSAOHwq2K7FG6eAi2wF7bAgtPai0zzx+/GqEEBLjE+OReM60hnPgn+a0tgtl3skwMY0Ow==
 ```
