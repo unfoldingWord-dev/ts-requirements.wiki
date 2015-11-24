@@ -70,11 +70,31 @@ The `name` and `device` fields are used in the UI when displaying connected peer
 
 ##Requests
 Peers may make requests of one another which may be optionally fulfilled by the requestee.
-The generic form of a request is as follows
+
+All requests should be made on the TCP connection established earlier (see Establishing a Connection).
+
+###Sending
+The generic form of a request is as follows:
 
 ```
 {
    "request": "target-translation", -- the request id
+   "uuid": "qk4917vmuod6308w", -- The unique id for this request
    "context": { } -- any optional data necessary to provide sufficient context for the request
 }
 ```
+
+The `request` field contains the id of the request that may be fulfilled by the requestee. The `uuid` is a Universally Unique IDentifier based on [RFC 4122](http://www.ietf.org/rfc/rfc4122.txt). For Android implementations you may reference [java.util.UUID](http://developer.android.com/reference/java/util/UUID.html).
+
+###Responding
+When responding to a request the peer should always include the request id and `uuid` of the original request.
+
+```
+{
+   "request": "target-translation", -- same request id given by the requester
+   "uuid": "qk4917vmuod6308w", -- same uuid given by the requester
+   "context": { } -- any optional data necessary to provide sufficient context for the response
+}
+```
+
+It should be specifically stated that both requests and responses to requests are structurally and informationally identical except for the `context` field.
