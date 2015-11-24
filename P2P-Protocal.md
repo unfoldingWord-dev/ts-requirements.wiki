@@ -1,5 +1,9 @@
 This is the protocol for communication between instances (peers) of translationStudio.
 
+
+####Version 2
+This protocol uses the JSON format for transferring metadata between peers.
+
 Modes of Operation
 ---
 Peers may control how their presence on the network is shared for increased privacy.
@@ -33,3 +37,24 @@ Network operations are broken up into several different services.
 1. exchange encryption keys. TODO: implement Diffie-Hellman key exchange.
 1. exchange identities and device info.
 1. send and receive requests
+
+##Broadcasting Presence
+The presence of a peer is shared with peers on the network by sending a UDP packet to the network broadcast address. This packet is re-sent at scheduled intervals so that new peers joining the network will be able to see the presence of the broadcasting peer.
+
+```
+{
+  "version":2, -- the P2P protocol version
+  "port":5665 -- the TCP port the client service is listening on.
+}
+```
+
+##Sharing Identity
+After a secure connection has been established between two peers their identities are exchanged which provides the information necessary to display the newly connected peer on the users's device (otherwise we'd have to use IP addresses).
+
+```
+{
+   "name": "Jon Doe" -- the public name/alias chosen by the peer
+   "device": "tablet|phone|desktop", -- the type of device the peer is using
+   "id": "AAEE4A3DEFAF7EEAEC558161184D6287BE72D282BB54D6C0F81290971EB45BAA" -- the SHA-256 hash of the peer's device id
+}
+```
