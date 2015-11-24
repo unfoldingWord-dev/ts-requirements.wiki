@@ -111,3 +111,24 @@ When responding to a request the peer should always include the request type and
 ```
 
 It should be specifically stated that both requests and responses to requests are structurally and informationally identical except for the `context` field.
+
+##Encrypting Messages
+Asymmetric encryption is only designed for encrypting data smaller than it's key size. In order to support transferring larger sets of data we first encrypt the data with a randomly generated AES & HMAC key then encrypt the generated key with the public RSA key we have on record for the receiving peer. The newly encrypted data and key are sent together to the receiving peer who will be able to decrypt the AES & HMAC key using their private key and then decrypt the message contents.
+
+Example:
+```
+// payload
+{
+   "request": "target-translation",
+   "uuid": "qk4917vmuod6308w",
+   "context": { ...some important context information.. }
+}
+
+// randomly generate AES & HMAC key and encrypt content
+
+{
+  "key": "q0SolXcd4EdDQndZb96nwVdjyvHJOqt+E5BvVy1BoyP4HTi8g+GuT1ML1a5PZkSb8qFw9n1E1d6Ux4Uk1Bpn/a+uWYNT7Pogoq2DyhKDGUsmiIPa9WAaY5H9d4dumiTkkxyHIrWxqDPFkw8cTqNz0Svarz9+F6oVOv9aJcWdOjQtZzz87hpLLOSGpg2cMkbIG69KjYTiqv4iadyDSh7o64OxlSUJSnZ8J1YNSW81BmE6yFBW0pNSbXnh7aA+Obt/13Nmp2WDPnZTKLHv0fOpVhOYaAXC/K5jHF9NI41TrI5wy3RAJlKjmzqWBp8LaFhdGYo7+OSo/fnb3gYjHkpyjQ==",
+  "body": "f99bace4b6443bef7da7f594ec78b57dc66bc308ce3946fbe34afed6eaac4767"
+}
+```
+
