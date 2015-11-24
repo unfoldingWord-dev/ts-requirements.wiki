@@ -113,7 +113,7 @@ When responding to a request the peer should always include the request type and
 It should be specifically stated that both requests and responses to requests are structurally and informationally identical except for the `context` field.
 
 ##Encrypting Messages
-Asymmetric encryption is only designed for encrypting data smaller than it's key size. In order to support transferring larger sets of data we first encrypt the data with a randomly generated AES & HMAC key then encrypt the generated key with the public RSA key we have on record for the receiving peer. The newly encrypted data and key are sent together to the receiving peer who will be able to decrypt the AES & HMAC key using their private key and then decrypt the message contents.
+Asymmetric encryption is only designed for encrypting data smaller than it's key size. In order to support transferring larger sets of data we first encrypt the data with a randomly generated AES & HMAC key then encrypt the generated key with the public RSA key we have on record for the receiving peer. The newly encrypted data and key are sent together to the receiving peer who will be able to decrypt the AES & HMAC key using their private key and then decrypt the payload.
 
 ####Examples:
 > Note: the keys and encrypted content below are not real and won't match up if you try to duplicate this example.
