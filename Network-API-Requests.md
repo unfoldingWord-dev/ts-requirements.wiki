@@ -51,7 +51,7 @@ The `uuid` allows peers on the network to maintain state about a request as it t
 ##target-translation
 Used to offer/request a target translation to/from a peer.
 
-###Offering
+####Offering
 ```
 // context
 {
@@ -62,7 +62,7 @@ Used to offer/request a target translation to/from a peer.
 }
 ```
 
-###Requesting
+####Requesting
 ```
 // context
 {
@@ -73,7 +73,7 @@ Used to offer/request a target translation to/from a peer.
 ##target-translation-list
 Used to offer/request a list of target translations from a peer.
 
-###Requesting
+####Requesting
 ```
 // context
 {
