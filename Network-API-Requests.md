@@ -70,6 +70,17 @@ Used to offer/request a target translation to/from a peer.
 }
 ```
 
+####Sending
+```
+// context
+{
+  "target_translation_id": "uw-obs-en",
+  "port": 9999, -- the port where the file can be downloaded
+  "name": "uw-obs-en.tstudio", -- the file name
+  "size": 1234 -- size of the file in bytes
+}
+```
+
 ##target-translation-list
 Used to offer/request a list of target translations from a peer.
 
