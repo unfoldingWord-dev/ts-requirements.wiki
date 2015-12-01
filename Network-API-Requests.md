@@ -4,7 +4,7 @@ These are the types of requests that may be made within the [[Network API]].
 ```
 {
    "request": "target-translation", -- the request type
-   "uuid": "qk4917vmuod6308w", -- the unique id for this request
+   "uuid": "79ecb788-c22c-4991-9788-016eae6d6b2e", -- the unique id for this request
    "context": { } -- any optional data necessary to provide sufficient context for the request
 }
 ```
