@@ -76,7 +76,6 @@ Used to request a target translation from a peer.
 ```
 // context
 {
-  "target_translation_id": "uw-obs-en",
   "port": 9999, -- the port where the file can be downloaded
   "name": "uw-obs-en.tstudio", -- the file name
   "size": 1234 -- size of the file in bytes
