@@ -1,0 +1,81 @@
+These are the types of requests that may be made within the [[Network API]].
+
+##Request Structure
+```
+{
+   "request": "target-translation", -- the request type
+   "uuid": "qk4917vmuod6308w", -- the unique id for this request
+   "context": { } -- any optional data necessary to provide sufficient context for the request
+}
+```
+
+###What is a Request
+A request is uniquely identified by a `request` type and a `uuid`. A request may contain different `context` as it travels between peers. A request is considered complete once the request `uuid` has been discarded by all involved peers. 
+For details on how a request is used on the wire see the [[Network API]].
+
+
+####Version 1
+Unless noted otherwise each request is bi-directional. That is, when a request is sent to a peer the response is made with the same `request` type and `uuid`. Example
+
+```
+// here peer1 is initiating a request for a target translation from peer2
+(request starts)
+peer1 --> target-translation (please give me a target translation uw-xx-xx) --> peer2
+peer1 <-- target-translation (here is the target translation) <-- peer2
+(request ends)
+```
+Requests may be one-way in which we are merely passing on information to a peer and are not expecting a response.
+
+It is also possible for a request to bounce back and forth before finishing. Example
+
+```
+// here peer2 is offering a target translation without peer1 initiating the request
+(request starts)
+peer1 <-- target-translation (would you like the target translation uw-xx-xx?) <-- peer2
+peer1 --> target-translation (please give me a target translation uw-xx-xx) --> peer2
+peer1 <-- target-translation (here is the target translation) <-- peer2
+(request ends)
+
+// or if peer1 did not want the target translation it would be by-directional
+(request starts)
+peer1 <-- target-translation (would you like the target translation uw-xx-xx?) <-- peer2
+peer1 --> target-translation (no thanks) --> peer2
+(request ends)
+```
+
+In each of the above examples there would be a unique `uuid` (as well as an optional `context`) in the request being sent back and forth between the peers. When the requests end their `uuid` has been discarded by all involved peers. Later, a new request may be made for offering/retrieving the same target translation, however this is a brand new request and will contain it's own unique `uuid`.
+
+###Why do we need the UUID?
+The `uuid` allows peers on the network to maintain state about a request as it travels (possibly slowly) through the network. Some requests will be processed automatically by the app and others will require user interaction.
+
+##target-translation
+Used to offer/request a target translation to/from a peer.
+
+###Offering
+```
+// context
+{
+  "target_translation_id": "uw-obs-en",
+  "project_name": "Open Bible Stories",
+  "target_language_name": "English",
+  "progress": 0.45 -- this translation is 45% complete
+}
+```
+
+###Requesting
+// context
+{
+  "target_translation_id": "uw-obs-en",
+}
+```
+
+##target-translation-list
+Used to offer/request a list of target translations from a peer.
+
+###Requesting
+```
+// context
+{
+  "preferred_source_language_ids":[] -- an array of source language id's
+}
+```
