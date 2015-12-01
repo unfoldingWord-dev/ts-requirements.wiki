@@ -37,6 +37,7 @@ We suggest breaking network operations up into several different services. Each 
 There are two stages in establishing a connection between peers. The first stage during the initial contact is insecure. The second and last stage during which identities are shared and request are made is secure.
 
 **insecure**
+> TODO: these insecure communications should be structured in requests instead of defining new data formats.
 
 1. receive the broadcast presence of a peer on the network.
 2. establish a TCP connection with the peer using information found in it's broadcast
