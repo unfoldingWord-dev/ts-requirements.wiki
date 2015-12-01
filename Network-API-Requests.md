@@ -48,10 +48,9 @@ In each of the above examples there would be a unique `uuid` (as well as an opti
 ###Why do we need the UUID?
 The `uuid` allows peers on the network to maintain state about a request as it travels (possibly slowly) through the network. Some requests will be processed automatically by the app and others will require user interaction.
 
-##target-translation
-Used to offer/request a target translation to/from a peer.
+##alert-target-translation
+Used to notify a peer that the target translation is available.
 
-####Offering
 ```
 // context
 {
@@ -61,6 +60,9 @@ Used to offer/request a target translation to/from a peer.
   "progress": 0.45 -- this translation is 45% complete
 }
 ```
+
+##target-translation
+Used to request a target translation from a peer.
 
 ####Requesting
 ```
