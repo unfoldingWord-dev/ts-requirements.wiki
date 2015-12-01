@@ -86,7 +86,7 @@ After a secure connection has been established between two peers their identitie
 The `name` and `device` fields are used in the UI when displaying connected peers. The `id` field is used to identify and remember friendly peers (peer's the user has chosen to trust).
 
 ##Requests
-Peers may make requests of one another which may be optionally fulfilled by the requestee. Read more about requests in [[Network-API-Requests]].
+Peers may make requests of one another which may be optionally fulfilled by the requestee. Read more about requests in [[Network API Requests]].
 
 All requests should be made on the TCP connection established earlier (see Establishing a Connection).
 
