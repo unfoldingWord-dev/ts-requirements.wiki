@@ -9,6 +9,10 @@ These are the types of requests that may be made within the [[Network API]].
 }
 ```
 
+The `request` field contains the type of request that should be fulfilled by the requestee. The `uuid` is a Universally Unique IDentifier based on [RFC 4122](http://www.ietf.org/rfc/rfc4122.txt). For Android implementations you may reference [java.util.UUID](http://developer.android.com/reference/java/util/UUID.html).
+
+When responding to a request the peer should always use the request type and `uuid` of the original request. Only the context may differ when responding to a request.
+
 ###What is a Request
 A request is uniquely identified by a `request` type and a `uuid`. A request may contain different `context` as it travels between peers. A request is considered complete once the request `uuid` has been discarded by all involved peers. 
 For details on how a request is used on the wire see the [[Network API]].
