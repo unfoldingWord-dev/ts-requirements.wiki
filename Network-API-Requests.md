@@ -24,7 +24,7 @@ peer1 --> target-translation (please give me a target translation uw-xx-xx) --> 
 peer1 <-- target-translation (here is the target translation) <-- peer2
 (request ends)
 ```
-Requests may be one-way in which we are merely passing on information to a peer and are not expecting a response.
+Requests may be one-way in which we are merely passing on information to a peer and are not expecting a response. One-way requests are always prefixed with `alert`.
 
 It is also possible for a request to bounce back and forth before finishing. Example
 
