@@ -26,21 +26,21 @@ peer1 <-- target-translation (here is the target translation) <-- peer2
 ```
 Requests may be one-way in which we are merely passing on information to a peer and are not expecting a response. One-way requests are always prefixed with `alert`.
 
-It is also possible for a request to bounce back and forth before finishing. Example
-
 ```
-// here peer2 is offering a target translation without peer1 initiating the request
+// here peer2 notifies peer1 that the target translation is available
 (request starts)
-peer1 <-- target-translation (would you like the target translation uw-xx-xx?) <-- peer2
+peer1 <-- alert-target-translation (would you like the target translation uw-xx-xx?) <-- peer2
+(request ends)
+(request starts)
 peer1 --> target-translation (please give me a target translation uw-xx-xx) --> peer2
 peer1 <-- target-translation (here is the target translation) <-- peer2
 (request ends)
 
-// or if peer1 did not want the target translation it would be by-directional
+// or if peer1 did not want the target translation...
 (request starts)
-peer1 <-- target-translation (would you like the target translation uw-xx-xx?) <-- peer2
-peer1 --> target-translation (no thanks) --> peer2
+peer1 <-- alert-target-translation (would you like the target translation uw-xx-xx?) <-- peer2
 (request ends)
+...peer1 ignores request.
 ```
 
 In each of the above examples there would be a unique `uuid` (as well as an optional `context`) in the request being sent back and forth between the peers. When the requests end their `uuid` has been discarded by all involved peers. Later, a new request may be made for offering/retrieving the same target translation, however this is a brand new request and will contain it's own unique `uuid`.
