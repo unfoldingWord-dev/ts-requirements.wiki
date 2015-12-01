@@ -89,34 +89,6 @@ The `name` and `device` fields are used in the UI when displaying connected peer
 ##Requests
 Peers may make requests of one another which may be optionally fulfilled by the requestee. Read more about requests in [[Network API Requests]].
 
-All requests should be made on the TCP connection established earlier (see Establishing a Connection).
-
-###Sending
-The generic form of a request is as follows:
-
-```
-{
-   "request": "target-translation", -- the request type
-   "uuid": "qk4917vmuod6308w", -- The unique id for this request
-   "context": { } -- any optional data necessary to provide sufficient context for the request
-}
-```
-
-The `request` field contains the type of request that should be fulfilled by the requestee. The `uuid` is a Universally Unique IDentifier based on [RFC 4122](http://www.ietf.org/rfc/rfc4122.txt). For Android implementations you may reference [java.util.UUID](http://developer.android.com/reference/java/util/UUID.html).
-
-###Responding
-When responding to a request the peer should always include the request type and `uuid` of the original request.
-
-```
-{
-   "request": "target-translation", -- same request type given by the requester
-   "uuid": "qk4917vmuod6308w", -- same uuid given by the requester
-   "context": { } -- any optional data necessary to provide sufficient context for the response
-}
-```
-
-It should be specifically stated that both requests and responses to requests are structurally and informationally identical except for the `context` field.
-
 ##Encrypting Messages
 Asymmetric encryption is only designed for encrypting data smaller than it's key size. In order to support transferring larger sets of data we first encrypt the data with a randomly generated AES & HMAC key then encrypt the generated key with the public RSA key we have on record for the receiving peer. The newly encrypted data and key are sent together to the receiving peer who will be able to decrypt the AES & HMAC key using their private key and then decrypt the payload.
 
@@ -127,7 +99,7 @@ payload
 ```
 {
    "request": "target-translation",
-   "uuid": "qk4917vmuod6308w",
+   "uuid": "79ecb788-c22c-4991-9788-016eae6d6b2e",
    "context": { ...some important context information.. }
 }
 ```
