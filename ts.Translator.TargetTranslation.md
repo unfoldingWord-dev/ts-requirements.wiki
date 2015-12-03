@@ -12,16 +12,16 @@ A target translation is stored on the disk as a git repository. These repositori
 
     uw-obs-de/
              |-.git/
-             |-01/
-             |   |-01.txt
+             |-01/ -- chapter directory
+             |   |-01.txt -- frame translation
              |   |-02.txt
              |   ...
-             |   |-reference.txt
-             |   |-title.txt
+             |   |-reference.txt -- chapter reference translation
+             |   |-title.txt -- chapter title translation
              |
              |-02/
              ...
-             |-tite.txt
+             |-title.txt -- project title translation
              |-manifest.json
              |-READY
 
