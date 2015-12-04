@@ -216,3 +216,37 @@ Provides a frame level definition of translationWords.
   ]
 }
 ```
+
+##Translation Academy (tA)
+First we have a list of all the articles
+```
+{
+  "volumes": [
+    {
+      "id": "vol1",
+      "title": "Vol 1",
+      "manuals": [
+        {
+          "id": "translate",
+          "title": "Translation Manual",
+          "articles": [
+            {
+              "id": "translate_unknowns",
+              "title": "Translate Unknowns",
+              "text": "<h2 class=\"sectionedit1\" id=\"translate-unknowns\">\n Translate Unknowns..."
+            },
+            ...
+          ]
+        },
+        ...
+      ]
+    },
+    ...
+  ]
+}
+```
+
+Then we have a menu hierarchy
+```
+todo
+```
