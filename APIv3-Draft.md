@@ -1,5 +1,7 @@
 This page contains a draft of future versions of the [translationStudio API](https://door43.org/en/dev/api/translationstudio).
 
+> NOTE: we will likely migrate to the structure used by the unfoldingWord app.
+
 ###These drafts are proposals and should not be relied upon in development.
 
 > Values not currently defined are indicated by `[TBD]`
