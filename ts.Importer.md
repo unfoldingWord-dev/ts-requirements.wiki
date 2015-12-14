@@ -8,4 +8,4 @@ The importer will be able to import translations in a number of different file f
 * `project importUSFM(string sourcepath)`
 * `project importUSX(string sourcepath)`
 
-When a target translation is imported the `generator` field in it's manifest needs to be updated to match the current app.
+When a target translation is imported the `generator` field in it's manifest needs to be updated to match the current app. The same needs to occur when the app is updated.
