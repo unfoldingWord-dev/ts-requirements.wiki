@@ -7,3 +7,5 @@ The importer will be able to import translations in a number of different file f
 * `project importDokuWiki(string sourcepath)`
 * `project importUSFM(string sourcepath)`
 * `project importUSX(string sourcepath)`
+
+When a target translation is imported the `generator` field in it's manifest needs to be updated to match the current app.
