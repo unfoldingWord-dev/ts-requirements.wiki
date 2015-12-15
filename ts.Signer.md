@@ -1,3 +1,5 @@
+> DEPRECATED Signing will not be featured in translationStudio.
+
 The Signer verifies and creates digital signatures for translations. For an overview of the entire signing process (not just what happens on the app) read the [Signing Overview](https://door43.org/en/dev/signing).
 
 ##Interface
