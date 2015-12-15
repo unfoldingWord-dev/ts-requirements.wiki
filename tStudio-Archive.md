@@ -32,7 +32,7 @@ Below is an example manifest.
 {
   "generator": {
     "name":"ts-android",
-    "build":97 -- the apk build number
+    "build":97 -- the application build number
   },
   "package_version": 2, -- the version of the tstudio archive
   "timestamp": 1443030956780, -- unix timestamp
