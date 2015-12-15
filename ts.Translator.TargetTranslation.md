@@ -10,6 +10,8 @@ On the ui side, translation changes will be saved immediately and committed ever
 ##Folder Structure
 A target translation is stored on the disk as a git repository. These repositories have a specific folder structure that satisfies needs on the server as well as local translation management.
 
+Folders and files should only be created as necessary. In other words, if a frame translation ceases to exist the corresponding file should be removed (including the chapter directory if it becomes empty after removing the frame file).
+
     uw-obs-de/
              |-.git/
              |-01/ -- chapter directory
