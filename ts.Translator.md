@@ -54,7 +54,7 @@ uw-gen-fr/
 ...
 ```
 
-##Exporting
+##Exporting (Human Readable)
 When exporting target translations there are a few guidelines to follow:
 
 * Bible projects are exported as a single `USFM` file
@@ -62,3 +62,7 @@ When exporting target translations there are a few guidelines to follow:
 
 USFM reference can be downloaded as a [PDF](http://paratext.org/system/files/usfmReference2_4.pdf). General information and additional file formats can be found at http://paratext.org/about/usfm.
 
+
+
+##Exporting (Backups)
+For exporting a target translation into a machine readable format see https://github.com/unfoldingWord-dev/ts-requirements/wiki/tStudio-Archive
