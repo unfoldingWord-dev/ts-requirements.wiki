@@ -55,6 +55,6 @@ Below is an example manifest.
     },
     ...
   ],
-  "library_path": "library.sqlite3" -- may be safely excluded if no source translations are included
+  "library_path": "library.sqlite3" -- DEPRECATED: may be safely excluded
 }
 ```
