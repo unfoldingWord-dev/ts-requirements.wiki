@@ -1,3 +1,5 @@
+> UPDATE: we are developing an alternate version of this api at http://www.jsoneditoronline.org/?id=b6377dd0ce7f9a0fd7cffd1babb7deab
+
 This page contains a draft of future versions of the [translationStudio API](https://door43.org/en/dev/api/translationstudio).
 
 > NOTE: we will likely migrate to the structure used by the unfoldingWord app.
