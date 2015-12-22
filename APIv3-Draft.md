@@ -120,47 +120,38 @@ Profiles a frame level definition of checkingQuestions
 > There can be some redundancy with checkingQuestions so we may separate it into two catalogs like we plan to with translationWords.
 
 `https://api.unfoldingword.org/ts/txt/3/obs/en/cq/catalog.json`
+
+You can edit this draft at http://www.jsoneditoronline.org/?id=82a0479ca6107b2946ad9ff56de4b5c4
 ```
 {
-  chapters: [
+  "chapters": [
     {
-      slug: "01"
-      frames: [
+      "slug": "01",
+      "frames": [
         {
-          slug: "01",
-          items: [
+          "slug": "01",
+          "items": [
             {
-              slug:"[TBD]",
-              q: "After the flood, did the people fill the earth as God had commanded?",
-              a: "No. They gathered together and built a city.",
-              ref: [
-                "04-01",
+              "q": "the forth day",
+              "a": "The next in the orderly series of days in which God created.",
+              "ref": [
+                "4:1", 
                 ...
               ]
             },
             {
-              slug: "[TBD]",
-              q: "How many different languages where there in the world at that time?",
-              a: "There was only one language.",
-              ref: [
-                "04-01",
+              "q": "God spoke",
+              "a": "God created the sun, mon, and stars by speaking a command.",
+              "ref": [
+                "4:1-2",
+                "4:1,3",
+                "4:1-2,4",
                 ...
               ]
             },
             ...
           ]
         },
-        {
-          slug: "02",
-          items: [
-             ...
-          ]
-        }
-      ]
-    },
-    {
-      slug: "02",
-      frames: [
         ...
       ]
     },
