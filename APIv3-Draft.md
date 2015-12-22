@@ -81,6 +81,15 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=b6377dd0ce7f9a0fd
 }
 ```
 
+## Source
+Provides the chapter and frame source translations. The frame content should be formatted in either markdown or USFM.
+
+`https://api.unfoldingword.org/ts/txt/3/obs/en/source.json`
+
+
+```
+todo
+```
 ##translationNotes (tN)
 Provides a frame level definition of translationNotes. The notes should be raw text (no markup).
 
