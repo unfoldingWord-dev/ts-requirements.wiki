@@ -214,22 +214,27 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=ed98ac3a45b1b3057
 ```
 
 ##Translation Academy (tA)
-First we have a list of all the articles
+Provides a list of all tA articles.
+
+`https://api.unfoldingword.org/ts/txt/3/obs/en/translation_academy.json`
+
+You can edit this draft at http://www.jsoneditoronline.org/?id=ed98ac3a45b1b305764235815f9967df
 ```
 {
   "volumes": [
     {
-      "id": "vol1",
+      "slug": "vol1",
       "title": "Vol 1",
       "manuals": [
         {
-          "id": "translate",
+          "slug": "translate",
           "title": "Translation Manual",
           "articles": [
             {
-              "id": "translate_unknowns",
+              "slug": "translate-unknowns",
               "title": "Translate Unknowns",
-              "text": "<h2 class=\"sectionedit1\" id=\"translate-unknowns\">\n Translate Unknowns..."
+              "ref": "/en/ta/vol1/translate/translate_unknown",
+              "text": "## Translate Unknowns\n\nThis module answers the question: How do I translate words that I do not know?\n\n"
             },
             ...
           ]
