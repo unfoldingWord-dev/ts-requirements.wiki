@@ -86,7 +86,7 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=b6377dd0ce7f9a0fd
 ##translationNotes (tN)
 Provides a frame level definition of translationNotes
 
-`https://api.unfoldingword.org/ts/txt/3/obs/en/tn/catalog.json`
+`https://api.unfoldingword.org/ts/txt/3/obs/en/notes.json`
 
 You can edit this draft at http://www.jsoneditoronline.org/?id=c78c4900508f31df1f81076c2350c529
 ```
@@ -121,7 +121,7 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=c78c4900508f31df1
 Profiles a frame level definition of checkingQuestions
 > There can be some redundancy with checkingQuestions so we may separate it into two catalogs like we plan to with translationWords.
 
-`https://api.unfoldingword.org/ts/txt/3/obs/en/cq/catalog.json`
+`https://api.unfoldingword.org/ts/txt/3/obs/en/questions.json`
 
 You can edit this draft at http://www.jsoneditoronline.org/?id=82a0479ca6107b2946ad9ff56de4b5c4
 ```
@@ -165,7 +165,7 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=82a0479ca6107b294
 ##translationWords (tW)
 Provides a list translationWord definitions.
 
-`https://api.unfoldingword.org/ts/txt/3/obs/en/tw/catalog.json`
+`https://api.unfoldingword.org/ts/txt/3/obs/en/words.json`
 
 You can edit this draft at http://www.jsoneditoronline.org/?id=e67c4a2a672b0da9a33716974076eae4
 ```
@@ -185,36 +185,26 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=e67c4a2a672b0da9a
 ```
 
 ##translationWord Assignments (tWa)
-Provides a frame level definition of translationWords.
-> Note: the actual definitions are supplied elsewhere due to common reuse of terms across projects. This eliminates redundant definitions.
+Provides the frame level assignment of translationWords.
 
-`https://api.unfoldingword.org/ts/txt/3/obs/en/tw/catalog.json`
+`https://api.unfoldingword.org/ts/txt/3/obs/en/word_assignments.json`
+
+You can edit this draft at http://www.jsoneditoronline.org/?id=ed98ac3a45b1b305764235815f8bf121
 ```
 {
-  chapters: [
+  "chapters": [
     {
-      slug: "01"
-      frames: [
+      "slug": "01",
+      "frames": [
         {
-          slug: "01",
-          items: [
-            {
-              slug:"[TBD]"
-            },
-            ...
+          "slug": "01",
+          "items": [
+            "creation",
+            "god",
+            "heaven",
+            "holyspirit"
           ]
         },
-        {
-          slug: "02",
-          items: [
-             ...
-          ]
-        }
-      ]
-    },
-    {
-      slug: "02",
-      frames: [
         ...
       ]
     },
