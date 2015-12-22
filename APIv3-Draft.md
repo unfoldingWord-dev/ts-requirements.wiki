@@ -82,7 +82,7 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=b6377dd0ce7f9a0fd
 ```
 
 ##translationNotes (tN)
-Provides a frame level definition of translationNotes
+Provides a frame level definition of translationNotes. The notes should be raw text (no markup).
 
 `https://api.unfoldingword.org/ts/txt/3/obs/en/notes.json`
 
@@ -116,7 +116,7 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=c78c4900508f31df1
 ```
 
 ##checkingQuestions (cQ)
-Profiles a frame level definition of checkingQuestions
+Profiles a frame level definition of checkingQuestions. The questions should be raw text (no markup).
 
 `https://api.unfoldingword.org/ts/txt/3/obs/en/questions.json`
 
@@ -160,7 +160,7 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=82a0479ca6107b294
 ```
 
 ##translationWords (tW)
-Provides a list translationWord definitions.
+Provides a list translationWord definitions. The definitions should be formatted in markdown.
 
 `https://api.unfoldingword.org/ts/txt/3/obs/en/words.json`
 
@@ -211,7 +211,7 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=ed98ac3a45b1b3057
 ```
 
 ##Translation Academy (tA)
-Provides a list of all tA articles.
+Provides a list of all tA articles. The articles should be formatted in markdown.
 
 `https://api.unfoldingword.org/ts/txt/3/obs/en/translation_academy.json`
 
