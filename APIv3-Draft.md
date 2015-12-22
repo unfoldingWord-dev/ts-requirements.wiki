@@ -1,3 +1,5 @@
+> NOTE: we need to consider moving to using ints rather than strings for the chapter/frame ids
+
 This page contains a draft of future versions of the [translationStudio API](https://door43.org/en/dev/api/translationstudio).
 
 ###These drafts are proposals and should not be relied upon in development.
