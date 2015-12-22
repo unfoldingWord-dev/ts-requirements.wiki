@@ -86,9 +86,30 @@ Provides the chapter and frame source translations. The frame content should be 
 
 `https://api.unfoldingword.org/ts/txt/3/obs/en/source.json`
 
-
+You can edit this draft at http://www.jsoneditoronline.org/?id=d463356a5d61f8c1058d1917fc832ed3
 ```
-todo
+{
+  "chapters": [
+    {
+      "slug": "01",
+      "title": "1. The Creation",
+      "ref": "A Bible story from: Genesis 1-2",
+      "frames": [
+        {
+          "slug": "01",
+          "img": "https://api.unfoldingword.org/obs/jpg/1/en/360px/obs-en-01-01.jpg",
+          "text": "This is how the beginning of everything happened. God created the universe and everything in it in six days. After God created the earth it was dark and empty, and nothing had been formed in it. But God’s Spirit was there over the water."
+        },
+        ...
+      ]
+    },
+    ...
+  ],
+  "images": {
+    "2160px": "https://api.unfoldingword.org/obs/jpg/1/en/obs-images-2160px.zip",
+    "360px": "https://api.unfoldingword.org/obs/jpg/1/en/obs-images-360px.zip"
+  }
+}
 ```
 ##translationNotes (tN)
 Provides a frame level definition of translationNotes. The notes should be raw text (no markup).
