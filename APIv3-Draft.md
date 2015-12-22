@@ -82,7 +82,7 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=b6377dd0ce7f9a0fd
 ```
 
 ## Source
-Provides the chapter and frame source translations. The frame content should be formatted in either markdown or USFM.
+Provides the chapter and frame source translations. The frame content should be formatted in either [markdown] or [USFM](http://paratext.org/about/usfm).
 
 `https://api.unfoldingword.org/ts/txt/3/obs/en/source.json`
 
@@ -190,7 +190,7 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=82a0479ca6107b294
 ```
 
 ##translationWords (tW)
-Provides a list translationWord definitions. The definitions should be formatted in markdown.
+Provides a list translationWord definitions. The definitions should be formatted in [markdown].
 
 `https://api.unfoldingword.org/ts/txt/3/obs/en/words.json`
 
@@ -241,7 +241,7 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=ed98ac3a45b1b3057
 ```
 
 ##Translation Academy (tA)
-Provides a list of all tA articles. The articles should be formatted in markdown.
+Provides a list of all tA articles. The articles should be formatted in [markdown].
 
 `https://api.unfoldingword.org/ts/txt/3/obs/en/translation_academy.json`
 
@@ -278,5 +278,7 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=ed98ac3a45b1b3057
 Provides a table of contents for Translation Academy.
 
 ```
-TODO: this could potentially be a single markdown file
+TODO: this could potentially be a single [markdown] file
 ```
+
+[markdown]:https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
