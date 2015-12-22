@@ -85,39 +85,28 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=b6377dd0ce7f9a0fd
 Provides a frame level definition of translationNotes
 
 `https://api.unfoldingword.org/ts/txt/3/obs/en/tn/catalog.json`
+
+You can edit this draft at http://www.jsoneditoronline.org/?id=c78c4900508f31df1f81076c2350c529
 ```
 {
-  chapters:[
+  "chapters": [
     {
-      slug:"01"
-      frames:[
+      "slug": "01",
+      "frames": [
         {
-          slug:"01",
-          items:[
+          "slug": "01",
+          "items": [
             {
-              slug:"[TBD]",
-              ref:"the forth day",
-              text: "The next in the orderly series of days in which God created."
+              "ref": "the forth day",
+              "text": "The next in the orderly series of days in which God created."
             },
             {
-              slug:"[TBD]",
-              ref:"God spoke",
-              text: "God created the sun, moon, and stars by speaking a command."
+              "ref": "God spoke",
+              "text": "God created the sun, mon, and stars by speaking a command."
             },
             ...
           ]
         },
-        {
-          slug:"02",
-          items:[
-             ...
-          ]
-        }
-      ]
-    },
-    {
-      slug:"02",
-      frames:[
         ...
       ]
     },
