@@ -278,5 +278,5 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=ed98ac3a45b1b3057
 Provides a table of contents for Translation Academy.
 
 ```
-todo
+TODO: this could potentially be a single markdown file
 ```
