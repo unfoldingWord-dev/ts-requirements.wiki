@@ -244,8 +244,8 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=ed98ac3a45b1b3057
 }
 ```
 
-##translationAcademy TOC
-Provides a table of contents for translationAcademy.
+##Translation Academy TOC
+Provides a table of contents for Translation Academy.
 
 ```
 todo
