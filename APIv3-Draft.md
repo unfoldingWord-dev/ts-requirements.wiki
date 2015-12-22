@@ -1,10 +1,8 @@
 > NOTE: we need to consider moving to using ints rather than strings for the chapter/frame ids
 
-This page contains a draft of future versions of the [translationStudio API](https://door43.org/en/dev/api/translationstudio).
+This page contains a draft of future versions of the [translationStudio API](https://api.unfoldingword.org/README.html#translationstudio-v2).
 
 ###These drafts are proposals and should not be relied upon in development.
-
-> Values not currently defined are indicated by `[TBD]`
 
 ##Catalog
 `https://api.unfoldingword.org/ts/txt/3/catalog.json`
