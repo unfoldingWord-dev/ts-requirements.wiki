@@ -244,7 +244,9 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=ed98ac3a45b1b3057
 }
 ```
 
-Then we have a menu hierarchy
+##translationAcademy TOC
+Provides a table of contents for translationAcademy.
+
 ```
 todo
 ```
