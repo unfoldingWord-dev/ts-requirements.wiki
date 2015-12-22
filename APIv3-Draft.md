@@ -1,84 +1,84 @@
-> UPDATE: we are developing an alternate version of this api at http://www.jsoneditoronline.org/?id=b6377dd0ce7f9a0fd7cffd1babb7deab
-
 This page contains a draft of future versions of the [translationStudio API](https://door43.org/en/dev/api/translationstudio).
-
-> NOTE: we will likely migrate to the structure used by the unfoldingWord app.
 
 ###These drafts are proposals and should not be relied upon in development.
 
 > Values not currently defined are indicated by `[TBD]`
 
-##Projects Catalog
+##Catalog
 `https://api.unfoldingword.org/ts/txt/3/catalog.json`
-```
-[
-  {
-    mod: "20150826",
-    lang_cat: "https://api.unfoldingword.org/ts/txt/3/obs/catalog.json?mod=20150826",
-    category_slugs: [ ],
-    slug: "obs",
-    sort: "01"
-  },
-  {
-    mod: "20150827",
-    lang_cat: "https://api.unfoldingword.org/ts/txt/3/1ch/catalog.json?mod=20150827",
-    category_slugs: [
-      "bible-ot"
-    ],
-    slug: "1ch",
-    sort: "13"
-  },
-  ...
-]
-```
 
-##Source Languages Catalog
-`https://api.unfoldingword.org/ts/txt/3/obs/catalog.json`
+You can edit this draft at http://www.jsoneditoronline.org/?id=b6377dd0ce7f9a0fd7cffd1babb7deab
 ```
-[
-  {
-    mod: "20141208",
-    dir: "ltr",
-    name: "English",
-    slug: "en"
-    proj: {
-      desc: "unfoldingWord | Open Bible Stories",
-      category_names: [ ],
-      name: "Open Bible Stories"
+{
+  "projects": [
+    {
+      "slug": "gen",
+      "sort": 1,
+      "category_slugs": [
+        "bible-ot"
+      ],
+      "languages": [
+        {
+          "name": "English",
+          "dir": "ltr",
+          "slug": "en",
+          "proj_translation": {
+            "name": "Genesis",
+            "desc": "",
+            "category_names": [
+              "Bible: OT"
+            ]
+          },
+          "resources": [
+            {
+              "name": "Unlocked Literal Bible",
+              "slug": "ulb",
+              "status": {
+                "checking_ent": "Wycliffe Associates",
+                "checking_lvl": "3",
+                "comments": "Original source text.",
+                "contributors": "Wycliffe Associates",
+                "pub_date": "2015-12-17",
+                "src_text": "en",
+                "src_ver": "3",
+                "ver": "3"
+              },
+              "catalogs": {
+                "src": {
+                  "mod": 20151222120130,
+                  "link": "https://api.unfoldingword.org/ts/txt/3/gen/en/ulb/source.json"
+                },
+                "tn": {
+                  "mod": 20151222120130,
+                  "link": "https://api.unfoldingword.org/ts/txt/3/gen/en/notes.json"
+                },
+                "cq": {
+                  "mod": 20151222120130,
+                  "link": "https://api.unfoldingword.org/ts/txt/3/gen/en/questions.json"
+                },
+                "tw": {
+                  "mod": 20151222120130,
+                  "link": "https://api.unfoldingword.org/ts/txt/3/bible/en/words.json"
+                },
+                "twa": {
+                  "mod": 20151222120130,
+                  "link": "https://api.unfoldingword.org/ts/txt/3/gen/en/word_assignments.json"
+                },
+                "ta": {
+                  "mod": 20151222120130,
+                  "link": "https://api.unfoldingword.org/ts/txt/3/gen/en/translation_academy.json"
+                }
+              }
+            },
+            ...
+          ]
+        },
+        ...
+      ]
     },
-    res_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/catalog.json?mod=20141208"
-  },
-  ...
-]
-```
-
-##Resources Catalog
-`https://api.unfoldingword.org/ts/txt/3/obs/en/catalog.json`
-```
-[
-  {
-    
-    mod: "20150826",
-    name: "Open Bible Stories",
-    slug: "obs",
-    status: {
-      checking_ent: "Distant Shores Media; Wycliffe Associates",
-      checking_lvl: "3",
-      comments: "Original source text.",
-      contributors: "Distant Shores Media",
-      pub_date: "2015-08-26",
-      src_text: "en",
-      src_ver: "4",
-      ver: "4"
-    },
-    src_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/src/catalog.json?mod=20150826",
-    tn_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/tn/catalog.json?mod=20150723",
-    cq_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/cq/catalog.json?mod=20150506",
-    tw_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/tw/catalog.json?mod=20150409",
-    twa_cat: "https://api.unfoldingword.org/ts/txt/3/obs/en/twa/catalog.json?mod=20150409"
-  },
-  ...
-]
+    ...
+  ]
+}
 ```
 
 ##translationNotes (tN)
