@@ -21,3 +21,7 @@ Again, for poetry stanzas often need to be set off by blank lines. The `\b` USFM
 ## List Items
 
 This correlates to `li#` where # is a digit.
+
+## Footnotes
+
+Translators should be able to add footnotes to arbitrary sections of their text.
