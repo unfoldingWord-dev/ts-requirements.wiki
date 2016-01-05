@@ -1,2 +1,61 @@
 This page provides guidelines for the visual components within the app such as font sizes, colors, dimensions, dialogs, etc.
-> TODO: place images and general design guidelines for tS here.
+
+Default font: Noto
+* The font is available at https://www.google.com/get/noto/
+* The entire fontface is quite large. However you can download just the most necessary subset of languages from their github repo.
+* You can find the noto fontface used in ts-android at https://github.com/unfoldingWord-dev/ts-android/tree/master/app/src/main/assets/fonts (just 197 KB)
+
+Hover/accent color: #EDEDED
+
+
+#####Target translation info dialog
+![Target translation info dialog](https://cloud.githubusercontent.com/assets/166412/11825586/c17f6676-a334-11e5-97ff-dfc900e71118.jpg)
+
+######Delete confirm dialog
+![Delete confirm dialog](https://cloud.githubusercontent.com/assets/166412/11825592/c4e5fc9e-a334-11e5-95cf-b349b6c2aaaf.png)
+
+######Print dialog
+![Print dialog](https://cloud.githubusercontent.com/assets/166412/11825646/2141d3be-a335-11e5-9bcd-758135ca03cb.png)
+
+######Backup dialog
+![Backup dialog](https://cloud.githubusercontent.com/assets/166412/11906383/e57f1244-a580-11e5-8ea1-fd68ea568995.png)
+
+#####Chunk done button (use option 2)
+![Chunk done button](https://cloud.githubusercontent.com/assets/323212/10945919/9113f8e0-8317-11e5-90ba-431952b3ee99.png)
+
+#####Main menu (three dots on Home or Translation screen)
+![Main menu](https://cloud.githubusercontent.com/assets/166412/11823100/fb4017b0-a326-11e5-9b38-397504479a00.jpg)
+
+#####Words index link
+![Words index link](https://cloud.githubusercontent.com/assets/166412/11907667/c0e18250-a58a-11e5-8990-1adb901a535b.jpg)
+
+######Words index
+![Words index](https://cloud.githubusercontent.com/assets/166412/11907669/c4bbdc4a-a58a-11e5-941a-dc220bc3aad7.png)
+
+#####Padding between listed resources, eg:
+![Notes with padding](https://cloud.githubusercontent.com/assets/166412/11907317/cacf0d44-a587-11e5-81a6-15d41dc2a19b.png)
+
+#####Translation card (without target language name)
+![Translation card](https://cloud.githubusercontent.com/assets/166412/11826667/b31f8c80-a33b-11e5-96ec-cf67fd3448ba.jpg)
+
+#####Source, Target & Resource cards
+![Source, Target & Resource cards](https://cloud.githubusercontent.com/assets/323212/11271481/e9666116-8ebd-11e5-8564-b16d13eca111.png)
+
+#####Rounded corners on cards
+![Rounded corners on cards](https://cloud.githubusercontent.com/assets/323212/11271347/2ebb47b4-8ebd-11e5-91cd-2296ec016c8a.png)
+
+#####Add source tab button
+![Add source tab button](https://cloud.githubusercontent.com/assets/323212/11271766/35af9428-8ec0-11e5-927d-fd2cb6e87d39.png)
+
+#####Import dialog
+![Import dialog](https://cloud.githubusercontent.com/assets/323212/10937899/1370862a-82ee-11e5-953a-bb7626d8e077.png)
+
+#####Editable text has ruled paper lines
+![ruled paper lines](https://cloud.githubusercontent.com/assets/323212/10818476/c3fe23bc-7e39-11e5-8843-8512d015f5dc.png) 
+
+#####Modal dialog actions
+![Modal dialog actions](https://cloud.githubusercontent.com/assets/323212/10078383/5b20bc56-62dc-11e5-9ce0-f17fa2066f1c.png)
+
+#####Highlight Active Mode Icon
+![Highlight Active Mode Icon](https://cloud.githubusercontent.com/assets/323212/10077484/5c060346-62d8-11e5-8fdc-a4e1c8e21d53.png)
+
