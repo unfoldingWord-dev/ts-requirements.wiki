@@ -1,0 +1,23 @@
+# Editing Features Required for Translators
+
+This is a list of features that translators need to be able to use when editing their translation.
+
+## Verse Markers
+
+Implemented as drag and drop verse marker bubbles.
+
+## Paragraph Markers
+
+Paragraphs in downstream translations will often be different than their source text.  We need to support adding a paragraph marker, which is `\p` in USFM.  _See the USFM Reference manual for more information on how these should be encoded (http://paratext.org/system/files/usfmReference2_4.pdf)_
+
+## Indentation
+
+In particular, poetry in many languages needs to be indented to various levels.  This is the `\q#` code in USFM, where # represents a digit.
+
+## Blank lines
+
+Again, for poetry stanzas often need to be set off by blank lines. The `\b` USFM code does this.
+
+## List Items
+
+This correlates to `li#` where # is a digit.
