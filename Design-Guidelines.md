@@ -22,7 +22,9 @@ The following colors are in hex. An alpha may be specified with an extra 2 leadi
 * light secondary text: #b2ffffff
 * light disabled text: #4cffffff
 
-##System Colors
+##System UI
+
+###Color
 * primary light: #B2DFD8
 * primary: #009688
 * primary dark: #00796B
@@ -35,26 +37,49 @@ The following colors are in hex. An alpha may be specified with an extra 2 leadi
 * list separator: #42000000
 * success: #01c853
 
+###Modal Dialogs
+![Modal dialog actions](https://cloud.githubusercontent.com/assets/323212/10078383/5b20bc56-62dc-11e5-9ce0-f17fa2066f1c.png)
 
+##Target Translation
 
-##Target translation info dialog
+###Info Dialog
 ![Target translation info dialog](https://cloud.githubusercontent.com/assets/166412/11825586/c17f6676-a334-11e5-97ff-dfc900e71118.jpg)
 
-Also indicate the published status on the target translation info dialog
+On the dialog indicate the following:
+* project title including slug
+* target language including slug
+* progress as whole number %
+* comma delimited translator names
+* published status
+
+Follow these rules when indicating the published status of the target translation:
 * Last published: never - if never published
-* Last published: 12/17/2015 - if published but out of sync
+* Last published: [date last published] - if published but out of sync
 * Last published: up to date - if published and no changes have been made
 
-######Delete confirm dialog
+Controls on the dialog should include the following as icons:
+* delete
+* print
+* publish
+* backup
+
+Display a confirmation when deleting the target translation
+
 ![Delete confirm dialog](https://cloud.githubusercontent.com/assets/166412/11825592/c4e5fc9e-a334-11e5-95cf-b349b6c2aaaf.png)
 
-######Print dialog
+Print options should include print images and print incomplete chunks
+
 ![Print dialog](https://cloud.githubusercontent.com/assets/166412/11825646/2141d3be-a335-11e5-9bcd-758135ca03cb.png)
 
-######Backup dialog
+Backup dialog should provide the following options as appropriate for the platform:
+* SD card (or folder if desktop)
+* friend
+* online
+* to another app
+
 ![Backup dialog](https://cloud.githubusercontent.com/assets/166412/11906383/e57f1244-a580-11e5-8ea1-fd68ea568995.png)
 
-#####Chunk done button (use option 2)
+##Chunk done button (use option 2)
 ![Chunk done button](https://cloud.githubusercontent.com/assets/323212/10945919/9113f8e0-8317-11e5-90ba-431952b3ee99.png)
 
 #####Main menu (three dots on Home or Translation screen)
@@ -87,8 +112,6 @@ Also indicate the published status on the target translation info dialog
 #####Editable text has ruled paper lines
 ![ruled paper lines](https://cloud.githubusercontent.com/assets/323212/10818476/c3fe23bc-7e39-11e5-8843-8512d015f5dc.png) 
 
-#####Modal dialog actions
-![Modal dialog actions](https://cloud.githubusercontent.com/assets/323212/10078383/5b20bc56-62dc-11e5-9ce0-f17fa2066f1c.png)
 
 #####Highlight Active Mode Icon
 ![Highlight Active Mode Icon](https://cloud.githubusercontent.com/assets/323212/10077484/5c060346-62d8-11e5-8fdc-a4e1c8e21d53.png)
