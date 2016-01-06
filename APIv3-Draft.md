@@ -196,19 +196,22 @@ Provides a list translationWord definitions. The definitions should be formatted
 
 You can edit this draft at http://www.jsoneditoronline.org/?id=e67c4a2a672b0da9a33716974076eae4
 ```
-[
-  {
-    "id": "arkofthecovenant",
-    "term": "ark of the covenant, ark of the covenant decrees",
-    "def_title": "Definition",
-    "def": "These terms refer to a special wooden chest, overlaid with gold, that was constructed for the purpose of holding the two stone tablets on which the Ten Commandments were written.\n\n*   The ark of the covenant also contained Aaron's staff and a jar of manna.\n*   These objects were reminders of God's covenant with his people, the Israelites.\n*   The ark of the covenant was located in the most holy place of the tabernacle, and later, of the temple.\n*   When God desired to speak to Israel through Moses in the tabernacle, God's presence would appear over the ark of the covenant.\n*   The high priest was the only one who could go near the ark of the covenant in the most holy place of the temple, once a year on the Day of Atonement.\n*   The term \"ark of the covenant decrees\" is literally \"ark of the testimony.\" The \"testimony\" refers to the Ten Commandments, which bore witness to God's covenant with his people.",
-    "see_also": [
-      "covenant",
-      "testimony"
-    ]
-  },
-  ...
-]
+{
+  "items": [
+    {
+      "id": "arkofthecovenant",
+      "term": "ark of the covenant, ark of the covenant decrees",
+      "def_title": "Definition",
+      "def": "These terms refer to a special wooden chest, overlaid with gold, that was constructed for the purpose of holding the two stone tablets on which the Ten Commandments were written.\n\n*   The ark of the covenant also contained Aaron's staff and a jar of manna.\n*   These objects were reminders of God's covenant with his people, the Israelites.\n*   The ark of the covenant was located in the most holy place of the tabernacle, and later, of the temple.\n*   When God desired to speak to Israel through Moses in the tabernacle, God's presence would appear over the ark of the covenant.\n*   The high priest was the only one who could go near the ark of the covenant in the most holy place of the temple, once a year on the Day of Atonement.\n*   The term \"ark of the covenant decrees\" is literally \"ark of the testimony.\" The \"testimony\" refers to the Ten Commandments, which bore witness to God's covenant with his people.",
+      "see_also": [
+        "covenant",
+        "testimony"
+      ]
+    },
+    ...
+  ],
+  "pseudo_project_id": "bible" -- the id used by the app when starting a target translation
+}
 ```
 
 ##translationWord Assignments (tWa)
