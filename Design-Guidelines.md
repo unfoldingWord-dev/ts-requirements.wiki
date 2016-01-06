@@ -7,9 +7,17 @@ Default font: Noto
 
 Hover/accent color: #EDEDED
 
+[tA display guidelines](https://github.com/unfoldingWord-dev/ts-requirements/wiki/tA-Display)
+
+[Tablet UI](https://projects.invisionapp.com/share/PM3ZH8PTY#/screens/97310863)
 
 #####Target translation info dialog
 ![Target translation info dialog](https://cloud.githubusercontent.com/assets/166412/11825586/c17f6676-a334-11e5-97ff-dfc900e71118.jpg)
+
+Also indicate the published status on the target translation info dialog
+* Last published: never - if never published
+* Last published: 12/17/2015 - if published but out of sync
+* Last published: up to date - if published and no changes have been made
 
 ######Delete confirm dialog
 ![Delete confirm dialog](https://cloud.githubusercontent.com/assets/166412/11825592/c4e5fc9e-a334-11e5-95cf-b349b6c2aaaf.png)
@@ -59,3 +67,33 @@ Hover/accent color: #EDEDED
 #####Highlight Active Mode Icon
 ![Highlight Active Mode Icon](https://cloud.githubusercontent.com/assets/323212/10077484/5c060346-62d8-11e5-8fdc-a4e1c8e21d53.png)
 
+#####PDF generation
+* 1 inch margins
+* 360px image resolution
+
+#####Cards
+* You should be able to scroll in the source pane and in the right hand flyout independently and at the same time (without closing the flyout).
+* Whenever a user re-opens a target translation they should return to the last frame they were looking at before in the same mode (read, chunk, review)
+* The scroll position should be maintained across the different view modes
+* The source card should start on top when opening a target translation
+* Hide any tabs in the resources if they do not contain content (eg: questions tab on Mark 7:14)
+* There shall be a link on the bottom of each tW entry to "tW Index"
+
+#####Publishing
+There shall be an "Add Contributors" option on each project. This should be available in the publishing interface (on the profile page) and also on the information dialog pop-up for each project where "Translators" are currently listed.
+The form needs to have the following fields:
+* Your Name or Pseudonym
+* Your Email Address
+* Your Phone Number
+* This person has agreed to the License Agreement, Statement of Faith, and Translation Guidelines (check box and each of the documents referred to should be links that open a pop up dialog with the text of the document)
+
+On the last page of the publishing process, the unfolding word logo should be center aligned and underneath display the following text:
+```
+Publishing your work through unfoldingWord makes your content available:
+* Online at unfoldingword.org in multiple formats
+* In the unfoldingWord Mobile App
+* In a PDF suitable for printing
+```
+
+#####Welcome screen
+The welcome screen should only be displayed when there are no target translations
