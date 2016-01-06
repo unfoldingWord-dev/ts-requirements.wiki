@@ -4,6 +4,11 @@ This page provides guidelines for the visual components within the app such as f
 
 [Tablet UI](https://projects.invisionapp.com/share/PM3ZH8PTY#/screens/97310863)
 
+[USFM Editing Features](https://github.com/unfoldingWord-dev/ts-requirements/wiki/USFM-Editing-Features)
+
+[tA Translation Requirements](https://github.com/unfoldingWord-dev/ts-requirements/wiki/tA-Translation-Requirements)
+
+
 ##Typography
 
 ###Font
