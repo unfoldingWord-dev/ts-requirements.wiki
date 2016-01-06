@@ -1,17 +1,43 @@
 This page provides guidelines for the visual components within the app such as font sizes, colors, dimensions, dialogs, etc.
 
+[tA display guidelines](https://github.com/unfoldingWord-dev/ts-requirements/wiki/tA-Display)
+
+[Tablet UI](https://projects.invisionapp.com/share/PM3ZH8PTY#/screens/97310863)
+
+##Typography
+
+###Font
 Default font: Noto
 * The font is available at https://www.google.com/get/noto/
 * The entire fontface is quite large. However you can download just the most necessary subset of languages from their github repo.
 * You can find the noto fontface used in ts-android at https://github.com/unfoldingWord-dev/ts-android/tree/master/app/src/main/assets/fonts (just 197 KB)
 
-Hover/accent color: #EDEDED
+###Color
+The following colors are in hex. An alpha may be specified with an extra 2 leading characters.
 
-[tA display guidelines](https://github.com/unfoldingWord-dev/ts-requirements/wiki/tA-Display)
+* dark primary text: #dd000000
+* dark secondary text: #89000000
+* dark disabled text: #42000000
+* light primary text: #ffffff
+* light secondary text: #b2ffffff
+* light disabled text: #4cffffff
 
-[Tablet UI](https://projects.invisionapp.com/share/PM3ZH8PTY#/screens/97310863)
+##System Colors
+* primary light: #B2DFD8
+* primary: #009688
+* primary dark: #00796B
+* accent light: #80D8FF
+* accent: #40C4FF
+* accent dark: #00B0FF
+* shadow light: #F3F3F3
+* shadow: #E8E8E8
+* shadow dark: #D2D2D2
+* list separator: #42000000
+* success: #01c853
 
-#####Target translation info dialog
+
+
+##Target translation info dialog
 ![Target translation info dialog](https://cloud.githubusercontent.com/assets/166412/11825586/c17f6676-a334-11e5-97ff-dfc900e71118.jpg)
 
 Also indicate the published status on the target translation info dialog
