@@ -210,7 +210,7 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=e67c4a2a672b0da9a
     },
     ...
   ],
-  "pseudo_project_slug": "bible" -- the slug used by the app for the project id when starting a target translation
+  "pseudo_project_slug": "bible" -- the slug used by the app for the project slug when starting a target translation
 }
 ```
 
