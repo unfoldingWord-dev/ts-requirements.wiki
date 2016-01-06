@@ -97,3 +97,17 @@ Publishing your work through unfoldingWord makes your content available:
 
 #####Welcome screen
 The welcome screen should only be displayed when there are no target translations
+
+##translationNotes
+There are three levels for tN.
+
+###Book Notes
+Book level notes will be displayed in the read mode as a single card (no stack) at the top of the list.
+
+> NOTE: we may also place book level notes in review mode on the first chapter resources card.
+
+##Chapter Notes
+Chapter level notes will be displayed in the read mode as a single card (no stack) above each corresponding chapter. And in the review mode in the resource cards next to the corresponding chapter title and reference. 
+
+##Frame Notes
+Frame notes will be displayed in the review mode in the resource cards next to the corresponding frame.
