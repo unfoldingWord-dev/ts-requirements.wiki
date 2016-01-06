@@ -1,4 +1,4 @@
-# Editing Features Required for Translators
+# USFM Editing Features
 
 This is a list of features that translators need to be able to use when editing their translation.
 
