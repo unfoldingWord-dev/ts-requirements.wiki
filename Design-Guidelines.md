@@ -4,8 +4,6 @@ This page provides guidelines for the visual components within the app such as f
 
 [Tablet UI](https://projects.invisionapp.com/share/PM3ZH8PTY#/screens/97310863)
 
-[USFM Editing Features](https://github.com/unfoldingWord-dev/ts-requirements/wiki/USFM-Editing-Features)
-
 ##Typography
 
 ###Font
@@ -81,25 +79,33 @@ Backup dialog should provide the following options as appropriate for the platfo
 
 ![Backup dialog](https://cloud.githubusercontent.com/assets/166412/11906383/e57f1244-a580-11e5-8ea1-fd68ea568995.png)
 
-##Chunk done button (use option 2)
-![Chunk done button](https://cloud.githubusercontent.com/assets/323212/10945919/9113f8e0-8317-11e5-90ba-431952b3ee99.png)
+##Translation mode
+There will usually be three different translation modes.
 
-#####Main menu (three dots on Home or Translation screen)
-![Main menu](https://cloud.githubusercontent.com/assets/166412/11823100/fb4017b0-a326-11e5-9b38-397504479a00.jpg)
+###Review mode
+In review mode the user will be presented with three cards side by side.
 
-#####Words index link
+* Source
+* Translation
+* Resources (must swipe out to see)
+
+The translation card displays the reference and target language at the top. An edit button in the top left allows the user to move between verse marker mode and editing mode. The Frame can be marked as complete using a switch at the bottom of the card.
+
+![Chunk done button](https://cloud.githubusercontent.com/assets/166412/12155038/ddf5b8a6-b477-11e5-8122-acfe1ee1c961.png)
+
+##Words index link
 ![Words index link](https://cloud.githubusercontent.com/assets/166412/11907667/c0e18250-a58a-11e5-8990-1adb901a535b.jpg)
 
-######Words index
+##Words index
 ![Words index](https://cloud.githubusercontent.com/assets/166412/11907669/c4bbdc4a-a58a-11e5-941a-dc220bc3aad7.png)
 
-#####Padding between listed resources, eg:
+##Padding between listed resources, eg:
 ![Notes with padding](https://cloud.githubusercontent.com/assets/166412/11907317/cacf0d44-a587-11e5-81a6-15d41dc2a19b.png)
 
-#####Translation card (without target language name)
+##Translation card (without target language name)
 ![Translation card](https://cloud.githubusercontent.com/assets/166412/11826667/b31f8c80-a33b-11e5-96ec-cf67fd3448ba.jpg)
 
-#####Source, Target & Resource cards
+##Source, Target & Resource cards
 ![Source, Target & Resource cards](https://cloud.githubusercontent.com/assets/323212/11271481/e9666116-8ebd-11e5-8564-b16d13eca111.png)
 
 #####Rounded corners on cards
