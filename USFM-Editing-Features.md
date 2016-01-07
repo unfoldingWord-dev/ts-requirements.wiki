@@ -2,9 +2,13 @@
 
 This is a list of features that translators need to be able to use when editing their translation.
 
+## Chapter Markers
+
+Invisible to the user, handled by the app.  Each chapter must start with the correct USFM code, `\c`.
+
 ## Verse Markers
 
-Implemented as drag and drop verse marker bubbles.
+Drag and drop verse marker bubbles, saved in text as USFM, `\v`.
 
 ## Paragraph Markers
 
