@@ -38,7 +38,7 @@ Within each chapter directory are files for each frame as well as the chapter re
     "name":"ts-android",
     "build":102 -- the apk build number
   },
-  "package_version": 3, -- the version of the manifest format
+  "package_version": 3, -- the version of the manifest format and the target translation structure as a whole
   "target_language": {
     "direction": "ltr",
     "id": "aa",
