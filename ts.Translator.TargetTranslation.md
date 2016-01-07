@@ -1,6 +1,4 @@
-##Interface
-
-todo: add public methods
+The specification for target translations changes from time to time to support additional features. When developing applications please be sure to provide migration support for older versions. In order to correctly migrate everything you should perform a one time migration whenever this spec changes to all existing target translations in the app. You should also migrate as necessary when importing new target translations.
 
 ## Save Translation
 The Target Translation must be able to persist changes to the disk. This includes saving the changes to the files in addition to committing the changes to the git repository.
