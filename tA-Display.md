@@ -4,7 +4,7 @@
 
 When translationAcademy articles are loaded in the resources pane the following rules should be used:
 
-* Do not show the "Read these modules first" section at first
+* Italicize the "Read these modules first" section, possibly reduce font size
 * Only show the first 100 words of the article
 * Provide a "View More" link that expands the rest of the article (and includes the "Read these modules first" section)
 
