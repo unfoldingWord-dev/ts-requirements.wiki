@@ -29,3 +29,7 @@ This correlates to `li#` where # is a digit.
 ## Footnotes
 
 Translators should be able to add footnotes to arbitrary sections of their text.
+
+## Section Titles
+
+Translators should be able to add section titles, this is the `\s` code.
