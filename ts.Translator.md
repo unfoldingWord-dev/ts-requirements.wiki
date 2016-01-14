@@ -58,7 +58,7 @@ uw-gen-fr/
 When exporting target translations there are a few guidelines to follow:
 
 * Bible projects are exported as a single `USFM` file.  Example at https://github.com/unfoldingWord/ulb-en/blob/master/65-3JN.usfm.
-* Open Bible Stories is exported as a zipball of `DokuWiki` formated files (one file per chapter)
+* Open Bible Stories is exported as a zipball of `DokuWiki` formated files (one file per chapter).  Although, this needs to move to MarkDown at some point.
 
 USFM reference can be downloaded as a [PDF](http://paratext.org/system/files/usfmReference2_4.pdf). General information and additional file formats can be found at http://paratext.org/about/usfm.
 
