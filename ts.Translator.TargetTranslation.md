@@ -58,6 +58,7 @@ Within each chapter directory are files for each frame as well as the chapter re
     },
     ...
   },
+  "parent_draft_resource_id": "obs", -- the resource id of the draft that is a parent if this target translation
   "translators": [ -- translators that have contributed to this translation
     {
       "name": "jondoe",
