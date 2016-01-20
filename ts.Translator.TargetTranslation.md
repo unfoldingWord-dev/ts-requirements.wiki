@@ -12,6 +12,9 @@ Folders and files should only be created as necessary. In other words, if a fram
 
     uw-obs-de/
              |-.git/
+             |-00/
+             |   |-title.txt -- project title translation
+             |
              |-01/ -- chapter directory
              |   |-01.txt -- frame translation
              |   |-02.txt
@@ -21,7 +24,7 @@ Folders and files should only be created as necessary. In other words, if a fram
              |
              |-02/
              ...
-             |-title.txt -- project title translation
+             |-title.txt -- legacy project title translation
              |-manifest.json
              |-READY
 
@@ -64,18 +67,21 @@ Within each chapter directory are files for each frame as well as the chapter re
     ...
   ],
   "finished_frames": [ -- frames that are marked as done
+    "00-title", -- the project title
     "01-01", -- use the complex chapter-frame id
     "01-02",
+    "01-title", -- the chapter title
+    "01-reference", -- the chapter reference
     ...
     "02-01",
     ...
   ],
-  "finished_titles": [ -- chapters who's titles are marked as done
+  "finished_titles": [ -- *legacy* chapters who's titles are marked as done
     "01",
     "02",
     ...
   ],
-  "finished_references": [ -- chapters who's references are marked as done
+  "finished_references": [ -- *legacy* chapters who's references are marked as done
     "01",
     "02",
     ...
