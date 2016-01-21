@@ -105,10 +105,21 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=d463356a5d61f8c10
     },
     ...
   ],
-  "images": {
-    "2160px": "https://api.unfoldingword.org/obs/jpg/1/en/obs-images-2160px.zip",
-    "360px": "https://api.unfoldingword.org/obs/jpg/1/en/obs-images-360px.zip"
-  }
+  "images": [
+    {
+      "size":37620940, -- the file size in bytes
+      "height": 360, -- the image heights in pixels
+      "width": 640, -- the image widths in pixels
+      "url": "https://api.unfoldingword.org/obs/jpg/1/en/obs-images-360px.zip"
+    },
+    {
+      "size":192983,
+      "height": 1500,
+      "width": 2667,
+      "url": "https://api.unfoldingword.org/obs/jpg/1/en/obs-images-2160px.zip"
+    },
+    ...
+  ]
 }
 ```
 ##translationNotes (tN)
@@ -210,7 +221,8 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=e67c4a2a672b0da9a
     },
     ...
   ],
-  "pseudo_project_slug": "bible" -- the slug used by the app for the project slug when starting a target translation
+  "pseudo_project_slug": "bible", -- the slug used by the app for the project slug when starting a target translation
+  "title": "translationWords" -- the title of this tW catalog. This is primarily used when beginning a tW translation.
 }
 ```
 
