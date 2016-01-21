@@ -33,3 +33,7 @@ Translators should be able to add footnotes to arbitrary sections of their text.
 ## Section Titles
 
 Translators should be able to add section titles, this is the `\s` code.
+
+## Added Text
+
+Both the `\sp` and the `\add` markers need to be supported.
