@@ -47,8 +47,11 @@ Within each chapter directory are files for each frame as well as the chapter re
     "id": "aa",
     "name": "Afaraf"
   },
-  "project_id": "obs",
-  "project_type": "text|tn|tq|tw", -- just choose one
+  "project: {
+    "id": "obs",
+    "name": "Open Bible Stories",
+    "type": "text|tn|tq|tw", -- just choose one
+  },
   "resource_id": "ulb|udb", -- the resource the user chose to translate into. Ignored if this is not a "text" project type
   "source_translations": { -- source translations used in the target translation
     "obs-en-obs": { -- source translation slug
