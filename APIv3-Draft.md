@@ -113,7 +113,7 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=d463356a5d61f8c10
       "url": "https://api.unfoldingword.org/obs/jpg/1/en/obs-images-360px.zip"
     },
     {
-      "size":192983,
+      "size":807010466,
       "height": 1500,
       "width": 2667,
       "url": "https://api.unfoldingword.org/obs/jpg/1/en/obs-images-2160px.zip"
