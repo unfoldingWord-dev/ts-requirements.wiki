@@ -127,6 +127,27 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=d463356a5d61f8c10
       ]
     },
     ...
+    {
+      "slug": "back",
+      "sort": 52,
+      "title": "",
+      "ref": "",
+      "frames": [
+        {
+          "slug": "01",
+          "sort": 1,
+          "img": "",
+          "text": "Get Involved!\nWe want to make this visual mini-Bible available in every language of the world and you can help!..."
+        },
+        {
+          "slug": "02",
+          "sort": 2,
+          "img": "",
+          "text": "Share Freely\nGive as many copies of this book away as you want, without restricton...."
+        },
+        ...
+      ]
+    }
   ],
   "images": [
     {
