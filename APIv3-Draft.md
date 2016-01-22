@@ -92,11 +92,13 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=d463356a5d61f8c10
   "chapters": [
     {
       "slug": "01",
+      "sort": 1,
       "title": "1. The Creation",
       "ref": "A Bible story from: Genesis 1-2",
       "frames": [
         {
           "slug": "01",
+          "sort": 1,
           "img": "https://api.unfoldingword.org/obs/jpg/1/en/360px/obs-en-01-01.jpg",
           "text": "This is how the beginning of everything happened. God created the universe and everything in it in six days. After God created the earth it was dark and empty, and nothing had been formed in it. But God’s Spirit was there over the water."
         },
