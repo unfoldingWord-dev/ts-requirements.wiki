@@ -170,7 +170,7 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=d463356a5d61f8c10
 }
 ```
 
-> NOTE: it would be helpful if the image archives did not hold the images within a root directory. Or at the very least this root directory needs to be standardized to something like `images`.
+> NOTE: it would be helpful if the image archives did not hold the images within a root directory. Or at the very least this root directory needs to be standardized to something like `images` or at least the same name as the archive (sans `zip` extension naturally).
 
 ##translationNotes (tN)
 Provides a frame level definition of translationNotes. The notes should be raw text (no markup).
