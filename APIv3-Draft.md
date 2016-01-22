@@ -107,7 +107,8 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=d463356a5d61f8c10
           "sort": 2,
           "img": "",
           "text": "Checking level 3\nfind out more at https://unfoldingWord.org/quality"
-        }
+        },
+        ...
       ]
     },
     {
