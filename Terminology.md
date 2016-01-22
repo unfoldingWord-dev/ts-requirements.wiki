@@ -27,6 +27,8 @@ This is composed of one each of
 * `Project`
 * `Target Language`
 
+> IMPORTANT! we are changing the definition of a target translation to include a resource. This can be any resource available in the source project.
+
 ##Source Language
 A language in which a translation of a single `Project` exists and has met or exceeded checking level 3.
 
