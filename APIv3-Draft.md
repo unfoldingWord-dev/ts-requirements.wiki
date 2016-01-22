@@ -115,8 +115,8 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=d463356a5d61f8c10
     {
       "slug": "01",
       "sort": 2,
-      "title": "1. The Creation",
-      "ref": "A Bible story from: Genesis 1-2",
+      "title": "1. The Creation", -- raw text (no markup)
+      "ref": "A Bible story from: Genesis 1-2", -- raw text (no markup)
       "format": "markdown",
       "frames": [
         {
