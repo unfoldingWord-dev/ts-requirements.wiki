@@ -91,8 +91,28 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=d463356a5d61f8c10
 {
   "chapters": [
     {
-      "slug": "01",
+      "slug": "front",
       "sort": 1,
+      "title": "",
+      "ref": "",
+      "frames": [
+        {
+          "slug": "01",
+          "sort": 1,
+          "img": "",
+          "text": "unfoldingWord | OPEN BIBLE STOREIS\nan unrestricted visual mini-Bible in any language\nhttp://openbiblestories.com\nOpen Bible Stories, English, v. 3.1\nCreated by Distant Shores Media (http://distantshores.org) and the Door43 world missions community (http://door43.org)."
+        },
+        {
+          "slug": "02",
+          "sort": 2,
+          "img": "",
+          "text": "Checking level 3\nfind out more at https://unfoldingWord.org/quality"
+        }
+      ]
+    },
+    {
+      "slug": "01",
+      "sort": 2,
       "title": "1. The Creation",
       "ref": "A Bible story from: Genesis 1-2",
       "frames": [
