@@ -4,6 +4,10 @@ This page provides guidelines for the visual components within the app such as f
 
 [Tablet UI](https://projects.invisionapp.com/share/PM3ZH8PTY#/screens/97310863)
 
+[Desktop Landscape UI](https://invis.io/8D3T2BJYV)
+
+[Welcome Screen and new project flow](https://invis.io/823Z7UBRQ)
+
 [USFM Editing Features](https://github.com/unfoldingWord-dev/ts-requirements/wiki/USFM-Editing-Features)
 
 [tA Translation Requirements](https://github.com/unfoldingWord-dev/ts-requirements/wiki/tA-Translation-Requirements)
