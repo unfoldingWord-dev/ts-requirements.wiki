@@ -10,27 +10,62 @@ A target translation is stored on the disk as a git repository. These repositori
 
 Folders and files should only be created as necessary. In other words, if a frame translation ceases to exist the corresponding file should be removed (including the chapter directory if it becomes empty after removing the frame file).
 
-    uw-obs-de/
-             |-.git/
-             |-00/
-             |   |-title.txt -- project title translation
-             |
-             |-01/ -- chapter directory
-             |   |-01.txt -- frame translation
-             |   |-02.txt
-             |   ...
-             |   |-reference.txt -- chapter reference translation
-             |   |-title.txt -- chapter title translation
-             |
-             |-02/
-             ...
-             |-title.txt -- legacy project title translation
-             |-manifest.json
-             |-READY
+```
+uw-obs_obs-de/
+         |-.git/
+         |-00/
+         |   |-title.txt -- project title translation
+         |
+         |-01/ -- chapter directory
+         |   |-01.txt -- frame translation
+         |   |-02.txt
+         |   ...
+         |   |-reference.txt -- chapter reference translation
+         |   |-title.txt -- chapter title translation
+         |
+         |-02/
+         ...
+         |-title.txt -- legacy project title translation
+         |-manifest.json
+         |-READY
+```
+Within the project directory is of course the `.git` directory, a `manifest.json` file that keeps track of importa meta data, and a `READY` (depredated) file that indicates the translation is ready to be published once uploaded to the server. The rest of the directories are the chapters.
 
-Within the project directory is of course the `.git` directory, a `manifest.json` file that keeps track of the source language version, and a `READY` file that indicates the translation is ready to be published once uploaded to the server. The rest of the directories are the chapters.
+> NOTE: we are moving towards using git tags to indicate publishable versions of the target translation.
 
 Within each chapter directory are files for each frame as well as the chapter reference and title.
+
+##targetTranslation ID guidelines
+How id's are formatted is currently in flux. We've needed to make some adjustments and may still tweak this.
+
+###Helps IDS
+When creating a target translation of one of the helps (tN, tQ, tW, etc.) use the following guideline.
+
+* `[project id]_[project type]-[language id]`
+* example: `gen_tn-de`
+
+###Standard IDs
+When creating a target translation of a book use the following guideline.
+
+* `[project id]_[resource id]-[language id]`
+* example: `gen_ulb-de`
+
+> NOTE: the `resource_id` is above corresponds to one of the resource id's available in the source project. This indicates which variant of the book you will be translating e.g. ulb or udb for Bible projects and obs for Open Bible Story projects.
+
+###Legacy IDs
+When the app finds a legacy target translation id it should assume this is a standard target translation and default to the `obs` resource if the project is `obs` and to the `ulb` resource otherwise (Bible projects).
+* example: `gen-de` is interpreted as `gen_ulb-de`
+
+###Possible solution long term???
+Many of the problems we are experiencing with the targetTranslation ids could be eliminated if we did not depend on them to identify the nature of the target translation but instead used them only to uniquely identify translations. The manifest already contains details information about what the targetTranslation is.
+ 
+* `[project id]-[type id]-[resource id]-[language id]`
+
+####Examples
+In the below examples you can see it would be impossible to reliably parse the id's to determine the project, type, resource, and language. However, we are ok with that because we have that information in the manifest.
+* `gen-text-ulb-en`
+* `obs-text-obs-en`
+* `mrk-tn-ulb-pt-br`
 
 ##Manifest Structure
 **version**: `3`
