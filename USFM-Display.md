@@ -1,0 +1,1 @@
+This page will demonstrate how each USFM marker should be displayed across our software.
