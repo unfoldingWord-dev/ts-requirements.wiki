@@ -8,6 +8,6 @@ Chapter markers should be X% larger than main text.j
 
 Verse markers should be superscript and grayed.
 
-## Speaker Markers  /sp
+## Speaker Markers  \sp
 
 Regular font - not italics - left align - 25% reduced in size
