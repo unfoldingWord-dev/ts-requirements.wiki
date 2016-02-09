@@ -9,7 +9,7 @@ The following steps should be taken when importing this format:
 
 1. unzip the archive to a temporary location.
 1. process the archive `manifest.json` handling different manifest versions appropriately to retrieve the list of target translations it contains.
-1. perform any necessary migrations on the target translations located in the previous step to bring them to the latest version of the target translation format. See [ts.Translator.TargetTranslation]
+1. perform any necessary migrations on the target translations located in the previous step to bring them to the latest version of the target translation format. See [[ts.Translator.TargetTranslation]]
 1. if a local target translation does not exist then move the entire new target translation directory into place and skip steps 5-7.
 1. commit any outstanding changes to the local target translations (if there are any)
 1. merge the new target translation(s) into the existing ones without fast forward. e.g. `git merge new/master --no-ff`. (retain the original `manifest.json`).
