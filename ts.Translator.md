@@ -67,7 +67,7 @@ USFM reference can be downloaded as a [PDF](http://paratext.org/system/files/usf
 ##Exporting (Backups)
 For exporting a target translation into a machine readable format see https://github.com/unfoldingWord-dev/ts-requirements/wiki/tStudio-Archive
 
-#Deprecated! See [Importing a Target Translation] instead
+#Deprecated! See [[Importing a Target Translation]] instead
 
 ##Importing
 The app will be able to import several different formats. At this level of the code we deal with the known import types. Higher up in the code stack we'll need to determine what import type is appropriate for the received file.
