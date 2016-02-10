@@ -4,7 +4,7 @@ This page contains a draft of future versions of the [translationStudio API](htt
 
 ###These drafts are proposals and should not be relied upon in development... Yet
 
-> All timestamps are in the form `yyyymmddhhmmss`
+> All timestamps are numbers in the form `yyyymmddhhmmss`
 
 ##Catalog
 `https://api.unfoldingword.org/ts/txt/3/catalog.json`
