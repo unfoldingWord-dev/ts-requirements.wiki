@@ -96,8 +96,8 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=d463356a5d61f8c10
     {
       "slug": "front",
       "sort": 1,
-      "title": "",
-      "ref": "",
+      "title": "", -- this could possibly be the project title, which would technically duplicate data but would be convenient
+      "ref": "", -- this could possibly be the project description, which would technically duplicate data but would be convenient
       "format": "markdown", -- the text format of this entire chapter
       "frames": [
         {
