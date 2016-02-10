@@ -15,6 +15,7 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=b6377dd0ce7f9a0fd
   "projects": [
     {
       "slug": "gen",
+      "icon": "https://api.unfoldingword.org/ts/jpg/3/gen/icon.jpg",
       "sort": 1,
       "category_slugs": [
         "bible-ot"
