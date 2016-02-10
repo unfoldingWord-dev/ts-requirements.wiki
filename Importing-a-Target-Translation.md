@@ -23,8 +23,11 @@ The following steps should be taken when importing this format:
 
 If any of the above steps fails for a particular target translation in the archive that target translation should be skipped and any changes to that target translation rolled back.
 
-###DokuWiki Archive
+##USFM File
+A USFM import can consist of a single file or a zipball containing many files. Each file represents a single [[ts.Translator.TargetTranslation]].
+
+##DokuWiki Archive (Deprecated)
 This handles importing the human readable DokuWiki export of a translation.
 
-###DokuWiki File
+##DokuWiki File (Deprecated)
 This handles importing anything it can from a single DokuWiki file. Although not often used it allows translators to easily get existing content into the app.
