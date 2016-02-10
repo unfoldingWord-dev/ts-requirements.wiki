@@ -26,6 +26,13 @@ If any of the above steps fails for a particular target translation in the archi
 ##USFM File
 A USFM import can consist of a single file or a zipball containing many files. Each file represents a single [[ts.Translator.TargetTranslation]].
 
+Files should be parsed as a normal USFM file. If at any point an error occurs due to invalid syntax the import should fail. 
+
+Required information includes
+* target language
+* project
+
+
 ##DokuWiki Archive (Deprecated)
 This handles importing the human readable DokuWiki export of a translation.
 
