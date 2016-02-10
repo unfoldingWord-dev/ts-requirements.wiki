@@ -2,7 +2,9 @@
 
 This page contains a draft of future versions of the [translationStudio API](https://api.unfoldingword.org/README.html#translationstudio-v2).
 
-###These drafts are proposals and should not be relied upon in development.
+###These drafts are proposals and should not be relied upon in development... Yet
+
+> All timestamps are in the form `yyyymmddhhmmss`
 
 ##Catalog
 `https://api.unfoldingword.org/ts/txt/3/catalog.json`
