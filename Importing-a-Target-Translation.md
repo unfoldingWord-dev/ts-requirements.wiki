@@ -24,7 +24,7 @@ The following steps should be taken when importing this format:
 If any of the above steps fails for a particular target translation in the archive that target translation should be skipped and any changes to that target translation rolled back.
 
 ##USFM File
-A USFM import can consist of a single file or a zipball containing many files. Each file represents a single [[ts.Translator.TargetTranslation]].
+A USFM import can consist of a single file or a zipball containing many files. Each file represents a single [[ts.Translator.TargetTranslation]]. USFM documentation can be found at [paratext.org](http://paratext.org/about/usfm#usfmDocumentation)
 
 Files should be parsed as a normal USFM file. If at any point an error occurs due to invalid syntax the import should fail. 
 
