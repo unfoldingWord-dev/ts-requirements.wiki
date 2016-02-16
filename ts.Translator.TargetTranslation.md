@@ -76,7 +76,7 @@ In the below examples you can see it would be impossible to reliably parse the i
     "name":"ts-android",
     "build":102 -- the apk build number
   },
-  "package_version": 3, -- the version of the manifest format and the target translation structure as a whole
+  "package_version": 4, -- the version of the manifest format and the target translation structure as a whole
   "target_language": {
     "direction": "ltr",
     "id": "aa",
@@ -98,11 +98,7 @@ In the below examples you can see it would be impossible to reliably parse the i
   },
   "parent_draft_resource_id": "obs", -- the resource id of the draft that is a parent if this target translation
   "translators": [ -- translators that have contributed to this translation
-    {
-      "name": "jondoe",
-      "email": "jondoe@example.com",
-      "phone": "555-555-5555" -- optional
-    },
+    "jondoe",
     ...
   ],
   "finished_frames": [ -- frames that are marked as done
