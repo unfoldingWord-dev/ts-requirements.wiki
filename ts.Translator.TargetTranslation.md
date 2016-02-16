@@ -68,7 +68,7 @@ In the below examples you can see it would be impossible to reliably parse the i
 * `mrk-tn-ulb-pt-br`
 
 ##Manifest Structure
-**version**: `3`
+**version**: `4`
 
 ```
 {
