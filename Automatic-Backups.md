@@ -5,8 +5,6 @@ Backups should run regularly across all [Target Translations](https://github.com
 * **Backup name**: `<target translation id>.backup.tstudio`
 * **Backup location**: `~/translationStudio/backups` (configurable)
 
-> TODO: The rest needs refinement
-
 ##Backup Constraints
 * Auto backup must operate over **all** target translations
 * A backup should only occur if the target translation has changed since the last backup
