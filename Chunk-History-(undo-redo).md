@@ -1,0 +1,10 @@
+In the review mode of translating a Target Translation there will be an "undo" and "redo" button on each chunk. These buttons will allow a user to navigate forward and backwards in the history of changes they have made in that chunk.
+
+##Constraints
+* The "undo" button will only appear when the file history has more than one commit and the user is not viewing the first commit (bottom of tree)
+* The "redo" button will only appear when the user is not viewing the HEAD commit (e.g. not at the top of tree).
+* When navigating the file history, the translation will be saved to the disk but **not** committed.
+* If the user begins editing the chunk while viewing past history (not HEAD) the chunk should be committed immediately.
+* When a user first begin viewing history (they click the undo button and move away from HEAD) their non-committed changes should be committed. (If the file history was cached it will need to be reloaded).
+* While a user is browsing history the chunk should not be automatically committed by any service such as an auto save/commit service. This will prevent a user accidentally rolling back changes.
+
