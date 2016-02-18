@@ -9,15 +9,28 @@ The following steps should be taken when importing this format:
 
 1. unzip the archive to a temporary location.
 1. process the archive `manifest.json` handling different manifest versions appropriately to retrieve the list of target translations it contains.
-1. perform any necessary migrations on the target translations located in the previous step to bring them to the latest version of the target translation format. See [[ts.Translator.TargetTranslation]]
-1. if a local target translation does not exist then move the entire new target translation directory into place and skip steps 5-7.
-1. commit any outstanding changes to the local target translations (if there are any)
-1. merge the new target translation(s) into the existing ones without fast forward. e.g. `git merge new/master --no-ff`. (retain the original `manifest.json`).
-1. manually merge (not with git) the new `manifest.json` (which we skipped previously) into the existing `manifest.json`. We just want to merge `translators`, `finished_frames`, `finished_titles`, and `finished_references`.
-1. delete all temporary files
-1. update the generator information in each target translation `manifest.json`.
-1. If merge conflicts occurred in step 6 the user must choose which chunk to keep.
-1. Once all merge conflicts have been resolved commit the changes to finish the import.
+1. perform any necessary migrations on the target translations located in the previous step to bring them to the latest version of the target translation format. See [[ts.Translator.TargetTranslation]].
+1. if a local target translation does not exist then move the entire new target translation directory into place and skip steps 5-10.
+1. commit any outstanding changes to the local target translation (if there are any).
+1. add/replace a `new` remote on the local target translation that points to the file path of the target translation that will be imported.
+1. create/replace a `new` branch on the local target translation that starts from `new/master`.
+1. merge the `new` branch into the `master` branch (make sure you have `master` checked out) without fast forward. e.g. `git merge new --no-ff`.
+1. manually merge (not with git) the new `manifest.json` (the version before the merge) into the existing `manifest.json` (the version before the merge). We just want to merge `translators`, `finished_frames`, `finished_titles`, and `finished_references`.
+1. optionally remove the `new` remote and `new` branch from the local target translation repository.
+1. delete all temporary files.
+1. update the generator information in the target translation `manifest.json`.
+
+If a merge conflicts occurred the chunk will contain some merge conflict syntax e.g.
+
+```
+<<<<<<<HEAD
+local changes
+=======
+new changes
+>>>>>>> refs/heads/new
+```
+
+Resolving merge conflicts will be handled elsewhere (in the ui).
 
 > NOTE: users may not continue editing or otherwise change a target translation that has outstanding merge conflicts.
 
