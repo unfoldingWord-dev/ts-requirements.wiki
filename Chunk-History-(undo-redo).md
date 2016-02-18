@@ -1,5 +1,7 @@
 In the review mode of translating a Target Translation there will be an "undo" and "redo" button on each chunk. These buttons will allow a user to navigate forward and backwards in the history of changes they have made in that chunk.
 
+> History mode for a chunk does not check out any commits. It merely retrieves a list of commits made to the file and maintains a cursor that points to the currently viewed commit as the user navigates through history. When needed, the file contents can be read from the commit pointed to by the cursor.
+
 ##Constraints
 * The "undo" button will only appear when the file history has more than one commit and the user is not viewing the first commit (bottom of tree)
 * The "redo" button will only appear when the user is not viewing the HEAD commit (e.g. not at the top of tree).
