@@ -191,7 +191,7 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=c78c4900508f31df1
           "slug": "01",
           "items": [
             {
-              "ref": "the forth day",
+              "ref": "the forth day", -- potentially optional for general notes about the frame
               "text": "The next in the orderly series of days in which God created."
             },
             {
