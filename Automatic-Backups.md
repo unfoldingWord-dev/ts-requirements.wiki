@@ -3,7 +3,7 @@ Backups should run regularly across all [Target Translations](https://github.com
 * **Backup Interval**: 10 minutes
 * **Backup format**: [tstudio](https://github.com/unfoldingWord-dev/ts-requirements/wiki/tStudio-Archive)
 * **Backup name**: `<target translation id>.backup.tstudio`
-* **Backup location**: `~/translationStudio/backups` (configurable)
+* **Backup location**: `~/translationStudio/automatic backups` (configurable)
 
 ##Backup Constraints
 * Auto backup must operate over **all** target translations
