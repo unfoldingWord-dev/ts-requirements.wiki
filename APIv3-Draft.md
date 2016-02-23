@@ -313,6 +313,8 @@ Provides a list of all tA articles. The articles should be formatted in [markdow
 
 `https://api.unfoldingword.org/ts/txt/3/obs/en/translation_academy.json`
 
+> NOTE: the structure of this may change???? we are undecided at this point. Volumes **may** be used more like tags.
+
 You can edit this draft at http://www.jsoneditoronline.org/?id=ed98ac3a45b1b305764235815f9967df
 ```
 {
