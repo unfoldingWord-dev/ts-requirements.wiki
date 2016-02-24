@@ -27,7 +27,7 @@ Key points regarding the structure of wiki styled links and their order of appea
 
 A reference must be either a single integer or two integers separated with a hyphen.
 
-> NOTE: a link nay not need a reference or sub-type(s). For example [[en:obs]] would open to the beginning of OBS.
+> NOTE: a link nay not need a reference or sub-type(s). For example `[[en:obs]]` would open to the beginning of OBS.
 
 ###Markdown - url style
 
