@@ -63,11 +63,14 @@ Many of the problems we are experiencing with the targetTranslation ids could be
 
 > NOTE: the resource id is not used for tN, tW, or tQ Target Translations.
 
+Gateway languages will use the `ulb` and `udb` resource ids. Everything else will use the `reg` (regular) id.
+
 ####Examples
 In the below examples you can see we are now able to reliably parse the language, project, and type. And if the parser correctly understands types it can also parse the resource.
-* `en_gen_text_ulb`
-* `en_obs_text_obs`
-* `pt-br_obs_text_obs`
+* `en_gen_text_ulb` (as a gateway language translation)
+* `en_gen_text_reg`
+* `en_obs_text_reg`
+* `pt-br_obs_text_reg`
 * `en_mrk_tn`
 * `en_bible_tw`
 * `en_mrk_tq`
