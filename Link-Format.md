@@ -19,6 +19,14 @@ This is very similar to the DokuWiki link format except it does not support link
 * `[[en:obs:01-02]]`
 * `[[en:bible:gen:01-02]]`
 
+Key points regarding the structure of wiki styled links:
+* language
+* type
+* sub-type (optional)
+* reference
+
+A reference must be either a single integer or two integers separated with a hyphen.
+
 ###Markdown - url style
 
 Links that are titled should only be used when referencing external content. Internal links can have their title's automatically fetched from the content that is referenced.
