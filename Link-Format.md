@@ -10,20 +10,15 @@ DokuWiki `[[link:here]]` or Markdown `[title here](link/here)` link format is ac
 
 Valid examples of links:
 
-###DokuWiki (deprecated)
+###DokuWiki
 The primary difference between the DokuWiki format and the Markdown format is the organization of data within the link.
 * `[[en:tw:canaan]]`
 * `[[en:tw/canaan]]`
 * `[[en/tw/canaan]]`
-* `[[bible:en:gen:01-02]]`
+* `[[en:obs:01-02]]`
+* `[[en:bible:gen:01-02]]`
 
-###Markdown - wiki form
-* `[[tw:en:jesus]]`
-* `[[obs:en:01-02]]`
-* `[[bible:en:gen:01-02]]`
-* `[[bible/en/gen/01-02]]`
-
-**Titled**
+###Markdown
 
 Links that are titled should only be used when referencing external content. Internal links can have their title's automatically fetched from the content that is referenced.
 * `[Google](http://google.com)`
