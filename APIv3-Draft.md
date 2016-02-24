@@ -16,7 +16,7 @@ For an alternate version see http://jsoneditoronline.org/?id=23c65f3e7f5150fe5d2
       "slug": "gen",
       "icon": "https://api.unfoldingword.org/ts/jpg/3/gen/icon.jpg",
       "sort": 1,
-      "category_slugs": [
+      "categories": [
         "bible-ot"
       ],
       "languages": [
@@ -24,12 +24,12 @@ For an alternate version see http://jsoneditoronline.org/?id=23c65f3e7f5150fe5d2
           "name": "English",
           "dir": "ltr",
           "slug": "en",
-          "proj_translation": {
+          "project_translation": {
             "name": "Genesis",
             "desc": "",
-            "category_names": [
-              "Bible: OT"
-            ]
+            "category_labels": {
+              "bible-ot": "Bible: OT"
+            }
           },
           "resources": [
             {
@@ -62,7 +62,7 @@ For an alternate version see http://jsoneditoronline.org/?id=23c65f3e7f5150fe5d2
                   "mod": 20151222120130,
                   "link": "https://api.unfoldingword.org/ts/txt/3/bible/en/words.json"
                 },
-                "twa": {
+                "tw-a": {
                   "mod": 20151222120130,
                   "link": "https://api.unfoldingword.org/ts/txt/3/gen/en/word_assignments.json"
                 },
