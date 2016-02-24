@@ -61,7 +61,7 @@ Many of the problems we are experiencing with the targetTranslation ids could be
  
 * `[language id]_[project id]_[type id]_[resource id]`
 
-> NOTE: the resource id is not used for tN, tW, or tQ Target Translations. In addition, tW Target Translations 
+> NOTE: the resource id is not used for tN, tW, or tQ Target Translations.
 
 ####Examples
 In the below examples you can see we are now able to reliably parse the language, project, and type. And if the parser correctly understands types it can also parse the resource.
