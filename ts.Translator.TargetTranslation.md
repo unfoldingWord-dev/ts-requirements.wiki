@@ -59,13 +59,17 @@ When the app finds a legacy target translation id it should assume this is a sta
 ###Possible solution long term???
 Many of the problems we are experiencing with the targetTranslation ids could be eliminated if we did not depend on them to identify the nature of the target translation but instead used them only to uniquely identify translations. The manifest already contains details information about what the targetTranslation is.
  
-* `[project id]-[type id]-[resource id]-[language id]`
+* `[language id]-[project id]-[type id]-[resource id]`
+
+> NOTE: the resource id is not used for tN, tW, or tQ Target Translations. In addition, tW Target Translations 
 
 ####Examples
 In the below examples you can see it would be impossible to reliably parse the id's to determine the project, type, resource, and language. However, we are ok with that because we have that information in the manifest.
-* `gen-text-ulb-en`
-* `obs-text-obs-en`
-* `mrk-tn-ulb-pt-br`
+* `en-gen-text-ulb`
+* `en-obs-text-obs`
+* `en-mrk-tn`
+* `en-bible-tw`
+* `en-mrk-tq`
 
 ##Manifest Structure
 **version**: `4`
