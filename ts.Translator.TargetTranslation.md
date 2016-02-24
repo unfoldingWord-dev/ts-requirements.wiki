@@ -56,7 +56,7 @@ When creating a target translation of a book use the following guideline.
 When the app finds a legacy target translation id it should assume this is a standard target translation and default to the `obs` resource if the project is `obs` and to the `ulb` resource otherwise (Bible projects).
 * example: `gen-de` is interpreted as `gen_ulb-de`
 
-###Possible solution long term???
+###Possible long term solution
 Many of the problems we are experiencing with the targetTranslation ids could be eliminated if we did not depend on them to identify the nature of the target translation but instead used them only to uniquely identify translations. The manifest already contains details information about what the targetTranslation is.
  
 * `[language id]-[project id]-[type id]-[resource id]`
