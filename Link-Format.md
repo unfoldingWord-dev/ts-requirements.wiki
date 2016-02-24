@@ -19,15 +19,36 @@ This is very similar to the DokuWiki link format except it does not support link
 * `[[en:obs:01-02]]`
 * `[[en:bible:gen:01-02]]`
 
-Key points regarding the structure of wiki styled links:
-* language
-* type
-* sub-type (optional)
-* reference
+Key points regarding the structure of wiki styled links and their order of appearence:
+* `language` the language of the linked content
+* `type` the data type of the linked content
+* `sub-type(s) (optional)` any number of strings may be inserted with appropriate delimiting
+* `reference (optional)` ends the link and provides the chapter-reference/frame reference
 
 A reference must be either a single integer or two integers separated with a hyphen.
+
+> NOTE: a link nay not need a reference or sub-type(s). For example [[en:obs]] would open to the beginning of OBS.
 
 ###Markdown - url style
 
 Links that are titled should only be used when referencing external content. Internal links can have their title's automatically fetched from the content that is referenced.
 * `[Google](http://google.com)`
+
+##Link Types
+When creating a wiki styled link you must use a valid link type otherwise you link will not work correctly. Below are a list of valid link types and how they should be handled.
+
+###tw
+A translationWord link has a single sub-type and no reference. The sub-type should be the slug of the translationWord you are linking to.
+
+```
+[[en:tw:jesus]]
+```
+
+###bible
+A Bible link has a sub-type and a reference. The sub-type should be the slug of the Bible project and the reference should be the chapter and verse/frame. When parsing the link you should first assume the reference is a `chapter-frame`. If no frame can be identified you should treat it as a `chapter-verse` and identify which frame contains the verse then link to that frame.
+
+```
+[[en:bible:gen:01-02]]
+```
+
+###obs
