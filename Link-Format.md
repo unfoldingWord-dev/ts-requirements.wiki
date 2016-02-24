@@ -52,3 +52,8 @@ A Bible link has a sub-type and a reference. The sub-type should be the slug of 
 ```
 
 ###obs
+An Open Bible Stories link has a reference and no sub-type. The reference should be the chapter and frame.
+
+```
+[[en:obs:01-02]]
+```
