@@ -1,5 +1,3 @@
-> NOTE: we need to consider moving to using ints rather than strings for the chapter/frame ids
-
 This page contains a draft of future versions of the [translationStudio API](https://api.unfoldingword.org/README.html#translationstudio-v2).
 
 ###These drafts are proposals and should not be relied upon in development... Yet
@@ -261,7 +259,7 @@ Provides a list translationWord definitions. The definitions should be formatted
 You can edit this draft at http://www.jsoneditoronline.org/?id=e67c4a2a672b0da9a33716974076eae4
 ```
 {
-  "items": [
+  "words": [
     {
       "id": "arkofthecovenant",
       "term": "ark of the covenant, ark of the covenant decrees",
