@@ -4,7 +4,7 @@ This page specifies the link format that tS accepts and uses.
 
 ## Description
 
-DokuWiki `[[link:here]]` or Markdown `[title here](link/here)` link format is acceptable for the container.  Inside the link, either a colon `:` or forward slash `/` may be used as the path separator. If referencing a book passage the chapter and verse/frame reference needs to be separated by a hyphen `-`.
+Markdown Wiki `[[link:here]]` or Titled `[title here](link/here)` links are acceptable containers.  Inside the link, either a colon `:` or forward slash `/` may be used as the path separator. If referencing a book passage the chapter and verse/frame reference needs to be separated by a hyphen `-`.
 
 ## Examples
 
@@ -19,7 +19,7 @@ This is very similar to the DokuWiki link format except it does not support link
 * `[[en:obs:01-02]]`
 * `[[en:bible:gen:01-02]]`
 
-###Markdown
+###Markdown - url style
 
 Links that are titled should only be used when referencing external content. Internal links can have their title's automatically fetched from the content that is referenced.
 * `[Google](http://google.com)`
