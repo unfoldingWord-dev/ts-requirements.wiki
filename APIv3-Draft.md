@@ -308,7 +308,7 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=ed98ac3a45b1b3057
 ```
 
 ##Translation Academy (tA)
-Provides a list of all tA articles. The articles should be formatted in [markdown].
+Provides a list of all tA modules. The modules should be formatted in [markdown].
 
 `https://api.unfoldingword.org/ts/txt/3/obs/en/translation_academy.json`
 
@@ -323,7 +323,7 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=ed98ac3a45b1b3057
         {
           "slug": "translate",
           "title": "Translation Manual",
-          "articles": [
+          "modules": [
             {
               "slug": "translate-unknowns",
               "title": "Translate Unknowns",
