@@ -7,7 +7,8 @@ This page contains a draft of future versions of the [translationStudio API](htt
 ##Catalog
 `https://api.unfoldingword.org/ts/txt/3/catalog.json`
 
-You can edit this draft at http://www.jsoneditoronline.org/?id=b6377dd0ce7f9a0fd7cffd1babb7deab
+You can edit this draft at http://www.jsoneditoronline.org/?id=b6377dd0ce7f9a0fd7cffd1babb7deab.
+For an alternate version see http://jsoneditoronline.org/?id=23c65f3e7f5150fe5d23171a0dc4f63c.
 ```
 {
   "projects": [
