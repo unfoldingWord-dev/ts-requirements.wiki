@@ -17,7 +17,7 @@ The primary difference between the DokuWiki format and the Markdown format is th
 * `[[en/tw/canaan]]`
 * `[[bible:en:gen:01-02]]`
 
-###Markdown
+###Markdown - wiki form
 * `[[tw:en:jesus]]`
 * `[[obs:en:01-02]]`
 * `[[bible:en:gen:01-02]]`
