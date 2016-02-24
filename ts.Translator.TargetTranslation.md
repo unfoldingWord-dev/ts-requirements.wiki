@@ -67,6 +67,7 @@ Many of the problems we are experiencing with the targetTranslation ids could be
 In the below examples you can see it would be impossible to reliably parse the id's to determine the project, type, resource, and language. However, we are ok with that because we have that information in the manifest.
 * `en-gen-text-ulb`
 * `en-obs-text-obs`
+* `pt-br-obs-text-obs`
 * `en-mrk-tn`
 * `en-bible-tw`
 * `en-mrk-tq`
