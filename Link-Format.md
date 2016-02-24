@@ -17,6 +17,12 @@ Valid examples of links:
 * `[[bible:en:gen:01-02]]`
 
 ###Markdown
+* `[[tw:en:jesus]]`
+* `[[obs:en:01-02]]`
+* `[[bible:en:gen:01-02]]`
+* `[[bible/en/gen/01-02]]`
+
+**Titled**
 * `[Jesus](tw:en:jesus)`
 * `[OBS 1:2](obs:en:01-02)`
 * `[Gen 1:2](bible:en:gen:01-02)`
