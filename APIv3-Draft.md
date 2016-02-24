@@ -313,8 +313,6 @@ Provides a list of all tA articles. The articles should be formatted in [markdow
 
 `https://api.unfoldingword.org/ts/txt/3/obs/en/translation_academy.json`
 
-> NOTE: the structure of this may change???? we are undecided at this point. Volumes **may** be used more like tags.
-
 You can edit this draft at http://www.jsoneditoronline.org/?id=ed98ac3a45b1b305764235815f9967df
 ```
 {
@@ -330,8 +328,11 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=ed98ac3a45b1b3057
             {
               "slug": "translate-unknowns",
               "title": "Translate Unknowns",
-              "ref": "/en/ta/vol1/translate/translate_unknown",
-              "text": "## Translate Unknowns\n\nThis module answers the question: How do I translate words that I do not know?\n\n"
+              "url": "https://door43.org/en/ta/vol1/translate/translate_unknown",
+              "question": "How do I translate words that I do not know?",
+              "recommended": ["translate-names", "translate-transliterate"],
+              "dependencies": [],
+              "text": "### How to Translate Unknowns\n\nThere are times that the source language will use words and ideas that are not familiar."
             },
             ...
           ]
@@ -340,7 +341,12 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=ed98ac3a45b1b3057
       ]
     },
     ...
-  ]
+  ],
+  "labels": {
+    "question": "This page answers the question:",
+    "recommend": "Next we recommend you learn about:",
+    "depends": "In order to understand this topic, it would be good to read:"
+  }
 }
 ```
 
