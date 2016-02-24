@@ -57,7 +57,7 @@ When the app finds a legacy target translation id it should assume this is a sta
 * example: `gen-de` is interpreted as `gen_ulb-de`
 
 ###Possible long term solution
-Many of the problems we are experiencing with the targetTranslation ids could be eliminated if switch to only using `_` as a delimiter since languages are already using `-`. This would also allow us to place the language code on the front of the name.
+Many of the problems we are experiencing with the targetTranslation ids could be eliminated if we switch to only using an underscore `_` as a delimiter since languages are already using hyphens `-`. This would also allow us to place the language code on the front of the name.
  
 * `[language id]_[project id]_[type id]_[resource id]`
 
