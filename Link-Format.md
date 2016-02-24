@@ -24,7 +24,5 @@ The primary difference between the DokuWiki format and the Markdown format is th
 * `[[bible/en/gen/01-02]]`
 
 **Titled**
-* `[Jesus](tw:en:jesus)`
-* `[OBS 1:2](obs:en:01-02)`
-* `[Gen 1:2](bible:en:gen:01-02)`
-* `[Gen 1:2](bible/en/gen/01-02)`
+Links that are titled should only be used when referencing external content. Internal links can have their title's automatically fetched from the content that is referenced.
+* `[Google](http://google.com)`
