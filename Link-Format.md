@@ -4,7 +4,7 @@ This page specifies the link format that tS accepts and uses.
 
 ## Description
 
-DokuWiki `[[link:here]]` or Markdown `[title here](link/here)` link format is acceptable for the container.  Inside the link, either a colon `:` or forward slash `/` may be used as the path separator. The chapter and verse/frame reference needs to be separated by a hyphen `-`.
+DokuWiki `[[link:here]]` or Markdown `[title here](link/here)` link format is acceptable for the container.  Inside the link, either a colon `:` or forward slash `/` may be used as the path separator. If referencing a book passage the chapter and frame reference needs to be separated by a hyphen `-`.
 
 
 ## Examples
