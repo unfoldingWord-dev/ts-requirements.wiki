@@ -21,3 +21,4 @@ Valid examples of links:
 * `[Jesus](tw:en:jesus)`
 * `[OBS 1:2](obs:en:01-02)`
 * `[Gen 1:2](bible:en:gen:01-02)`
+* `[Gen 1:2](bible/en/gen/01-02)`
