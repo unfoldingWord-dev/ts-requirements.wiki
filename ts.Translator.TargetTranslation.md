@@ -57,20 +57,20 @@ When the app finds a legacy target translation id it should assume this is a sta
 * example: `gen-de` is interpreted as `gen_ulb-de`
 
 ###Possible long term solution
-Many of the problems we are experiencing with the targetTranslation ids could be eliminated if we did not depend on them to identify the nature of the target translation but instead used them only to uniquely identify translations. The manifest already contains details information about what the targetTranslation is.
+Many of the problems we are experiencing with the targetTranslation ids could be eliminated if switch to only using `_` as a delimiter since languages are already using `-`. This would also allow us to place the language code on the front of the name.
  
-* `[language id]-[project id]-[type id]-[resource id]`
+* `[language id]_[project id]_[type id]_[resource id]`
 
 > NOTE: the resource id is not used for tN, tW, or tQ Target Translations. In addition, tW Target Translations 
 
 ####Examples
-In the below examples you can see it would be impossible to reliably parse the id's to determine the project, type, resource, and language. However, we are ok with that because we have that information in the manifest.
-* `en-gen-text-ulb`
-* `en-obs-text-obs`
-* `pt-br-obs-text-obs`
-* `en-mrk-tn`
-* `en-bible-tw`
-* `en-mrk-tq`
+In the below examples you can see we are now able to reliably parse the language, project, and type. And if the parser correctly understands types it can also parse the resource.
+* `en_gen_text_ulb`
+* `en_obs_text_obs`
+* `pt-br_obs_text_obs`
+* `en_mrk_tn`
+* `en_bible_tw`
+* `en_mrk_tq`
 
 > NOTE: According to the [[APIv3 draft]] the tW catalog provides a slug that can be used as the project id e.g. `bible`
 
