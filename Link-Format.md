@@ -11,6 +11,7 @@ DokuWiki `[[link:here]]` or Markdown `[title here](link/here)` link format is ac
 Valid examples of links:
 
 ###DokuWiki (deprecated)
+The primary difference between the DokuWiki format and the Markdown format is the organization of data within the link.
 * `[[en:tw:canaan]]`
 * `[[en:tw/canaan]]`
 * `[[en/tw/canaan]]`
