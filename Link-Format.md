@@ -44,6 +44,8 @@ A translationWord link has a single sub-type and no reference. The sub-type shou
 [[en:tw:jesus]]
 ```
 
+The title should be rendered as `Jesus`. You can programmatically look up the title of the jesus translationWord.
+
 ###bible
 A Bible link has a sub-type and a reference. The sub-type should be the slug of the Bible project and the reference should be the chapter and verse/frame. When parsing the link you should first assume the reference is a `chapter-frame`. If no frame can be identified you should treat it as a `chapter-verse` and identify which frame contains the verse then link to that frame.
 
@@ -51,9 +53,13 @@ A Bible link has a sub-type and a reference. The sub-type should be the slug of 
 [[en:bible:gen:01-02]]
 ```
 
+The title should be rendered as `Genesis 1:2`. You can programmatically look up the title of the gen bible project.
+
 ###obs
 An Open Bible Stories link has a reference and no sub-type. The reference should be the chapter and frame.
 
 ```
 [[en:obs:01-02]]
 ```
+
+The title should be rendered as `Open Bible Stories 1:2`. You can programmatically look up the title of the obs project.
