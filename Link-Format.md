@@ -12,10 +12,10 @@ DokuWiki `[[link:here]]` or Markdown `[title here](link/here)` link format is ac
 Valid examples of links:
 
 ###DokuWiki (deprecated)
-* [[en:tw:canaan]]
-* [[en:tw/canaan]]
-* [[en/tw/canaan]]
-* [[bible:en:gen:01-02]]
+* `[[en:tw:canaan]]`
+* `[[en:tw/canaan]]`
+* `[[en/tw/canaan]]`
+* `[[bible:en:gen:01-02]]`
 
 ###Markdown
 * `[Jesus](tw:en:jesus)`
