@@ -71,6 +71,8 @@ In the below examples you can see it would be impossible to reliably parse the i
 * `en-bible-tw`
 * `en-mrk-tq`
 
+> NOTE: According to the [[APIv3 draft]] the tW catalog provides a slug that can be used as the project id e.g. `bible`
+
 ##Manifest Structure
 **version**: `4`
 
