@@ -65,7 +65,6 @@ Many of the problems we are experiencing with the targetTranslation ids could be
 
 ####Examples
 In the below examples you can see we are now able to reliably parse the language, project, and type. And if the parser correctly understands types it can also parse the resource.
-* `en-x-ulb_gen_text`
 * `en_gen_text_ulb`
 * `en_obs_text_obs`
 * `pt-br_obs_text_obs`
