@@ -351,10 +351,10 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=ed98ac3a45b1b3057
 ```
 
 ##Translation Academy TOC
-Provides a table of contents for Translation Academy.
+Provides a table of contents for Translation Academy. Text should be formatted in [markdown].
 
 ```
-TODO: this could potentially be a single [markdown] file
+TODO: this will be a json file
 ```
 
 [markdown]:https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
