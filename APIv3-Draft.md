@@ -352,8 +352,11 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=ed98ac3a45b1b3057
 ##Translation Academy TOC
 Provides a table of contents for Translation Academy. Text should be formatted in [markdown].
 
+You can edit this draft at http://jsoneditoronline.org/?id=57b19cc2f8f8d5cfd862e18813263c36
 ```
-TODO: this will be a json file
+{
+
+}
 ```
 
 [markdown]:https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
