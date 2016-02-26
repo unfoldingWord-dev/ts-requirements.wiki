@@ -11,5 +11,7 @@ Backups should run regularly across all [Target Translations](https://github.com
 * New backups must replace the previous backup if the commits share a common ancestor
 * A prior backup that does not share a common ancestor with the new backup should be renamed to `<target translation id>.yyyy-mm-dd-HH-mm.tstudio`
 
+> Optionally display a non-intrusive notice to users when a backup is occurring.
+
 ##Tips
 The [tstudio](https://github.com/unfoldingWord-dev/ts-requirements/wiki/tStudio-Archive) format includes the commit hash in the manifest. The backup process could peek at this when determining if a backup is needed.
