@@ -29,7 +29,7 @@ uw-obs_obs-de/
          |-manifest.json
          |-READY
 ```
-Within the project directory is of course the `.git` directory, a `manifest.json` file that keeps track of importa meta data, and a `READY` (depredated) file that indicates the translation is ready to be published once uploaded to the server. The rest of the directories are the chapters.
+Within the project directory is of course the `.git` directory, a `manifest.json` file that keeps track of importa meta data, and a `READY` (deprecated) file that indicates the translation is ready to be published once uploaded to the server. The rest of the directories are the chapters.
 
 > NOTE: we are moving towards using git tags to indicate publishable versions of the target translation.
 
