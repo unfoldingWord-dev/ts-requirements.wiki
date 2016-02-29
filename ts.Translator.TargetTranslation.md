@@ -97,6 +97,7 @@ In the below examples you can see we are now able to reliably parse the language
     "name": "Open Bible Stories",
     "type": "text|tn|tq|tw", -- just choose one
   },
+  "format": "usfm|markdown", -- just choose one
   "resource_id": "ulb|udb", -- the resource the user chose to translate into. Ignored if this is not a "text" project type
   "source_translations": { -- source translations used in the target translation
     "obs-en-obs": { -- source translation slug
