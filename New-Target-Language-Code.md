@@ -1,7 +1,5 @@
 ******This page is under construction******
 
-# API
-
 The questionnaire itself should be stored in translationDatabase (tD) and should be accessed by via the end point
 
 `http://td.unfoldingword.org/api/new-language-questions/`
