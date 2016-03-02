@@ -83,15 +83,15 @@ In the below examples you can see we are now able to reliably parse the language
 ```
 {
   "package_version": 5, -- the version of the manifest format and the target translation structure as a whole
-  "format": "usfm|markdown", -- just choose one
+  "format": "usfm|markdown", -- text format of the target translation
   "generator": {
-    "name":"ts-android|ts-desktop",
+    "name":"ts-android|ts-desktop", -- the platform that generated this target translation
     "build":102 -- the app build number
   },
   "project: {
     "id": "obs",
     "name": "Open Bible Stories",
-    "type": "text|tn|tq|tw", -- just choose one
+    "type": "text|tn|tq|tw", -- the project type
   },  
   "target_language": {
     "direction": "ltr",
