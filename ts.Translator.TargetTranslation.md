@@ -98,7 +98,6 @@ In the below examples you can see we are now able to reliably parse the language
     "id": "aa",
     "name": "Afaraf"
   },
-  "parent_draft_resource_id": "obs", -- (why do we need this?) the resource id of the draft that is a parent of this target translation
   "resource": { -- the resource the user chose to translate into. Ignored if this is not a "text" project type
      "id": "ulb|udb",
      "name": "Unlocked Literal Bible" -- the name of the resource
@@ -113,6 +112,16 @@ In the below examples you can see we are now able to reliably parse the language
     },
     ...
   ],
+  "parent_draft": { -- details about the draft this target translation was populated from. Can be ignored if not from a draft.
+    "checking_entity": "translation team",
+    "checking_level": "1",
+    "comments": "",
+    "contributors": "Jon Doe",
+    "publish_date": "2015-08-26",
+    "source_text": "en",
+    "source_text_version": "3.2",
+    "version": "4.1"
+  },
   "translators": [ -- translators that have contributed to this translation
     "jondoe",
     ...
