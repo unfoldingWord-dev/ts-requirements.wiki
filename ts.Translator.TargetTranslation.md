@@ -112,7 +112,7 @@ In the below examples you can see we are now able to reliably parse the language
     },
     ...
   ],
-  "parent_draft": { -- details about the draft this target translation was populated from. Can be ignored if not from a draft.
+  "parent_draft_status": { -- details about the draft this target translation was populated from. Can be ignored if not from a draft.
     "checking_entity": "translation team",
     "checking_level": "1",
     "comments": "",
