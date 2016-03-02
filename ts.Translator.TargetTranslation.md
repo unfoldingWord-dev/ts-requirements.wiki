@@ -78,41 +78,46 @@ In the below examples you can see we are now able to reliably parse the language
 > NOTE: According to the [[APIv3 draft]] the tW catalog provides a slug that can be used as the project id e.g. `bible`
 
 ##Manifest Structure
-**version**: `4`
+**version**: `5`
 
 ```
 {
+  "package_version": 5, -- the version of the manifest format and the target translation structure as a whole
+  "format": "usfm|markdown", -- just choose one
   "generator": {
-    "name":"ts-android",
-    "build":102 -- the apk build number
-  },
-  "package_version": 4, -- the version of the manifest format and the target translation structure as a whole
-  "target_language": {
-    "direction": "ltr",
-    "id": "aa",
-    "name": "Afaraf"
+    "name":"ts-android|ts-desktop",
+    "build":102 -- the app build number
   },
   "project: {
     "id": "obs",
     "name": "Open Bible Stories",
     "type": "text|tn|tq|tw", -- just choose one
+  },  
+  "target_language": {
+    "direction": "ltr",
+    "id": "aa",
+    "name": "Afaraf"
   },
-  "format": "usfm|markdown", -- just choose one
-  "resource_id": "ulb|udb", -- the resource the user chose to translate into. Ignored if this is not a "text" project type
-  "source_translations": { -- source translations used in the target translation
-    "obs-en-obs": { -- source translation slug
+  "parent_draft_resource_id": "obs", -- (why do we need this?) the resource id of the draft that is a parent of this target translation
+  "resource": { -- the resource the user chose to translate into. Ignored if this is not a "text" project type
+     "id": "ulb|udb",
+     "name": "Unlocked Literal Bible" -- the name of the resource
+  },
+  "source_translations": [ -- source translations used in the target translation
+    {
+      "language_id": "en",
+      "resource_id": "obs",
       "checking_level": 3, -- resource checking level
       "date_modified": 20150427, -- resource date modified
       "version": "2.0.0-beta13" -- resource version
     },
     ...
-  },
-  "parent_draft_resource_id": "obs", -- the resource id of the draft that is a parent if this target translation
+  ],
   "translators": [ -- translators that have contributed to this translation
     "jondoe",
     ...
   ],
-  "finished_frames": [ -- frames that are marked as done
+  "finished_chunks": [ -- chunks that are marked as done
     "00-title", -- the project title
     "01-01", -- use the complex chapter-frame id
     "01-02",
@@ -121,16 +126,6 @@ In the below examples you can see we are now able to reliably parse the language
     ...
     "02-01",
     ...
-  ],
-  "finished_titles": [ -- *legacy* chapters who's titles are marked as done
-    "01",
-    "02",
-    ...
-  ],
-  "finished_references": [ -- *legacy* chapters who's references are marked as done
-    "01",
-    "02",
-    ...
-  ],
+  ]
 }
 ```
