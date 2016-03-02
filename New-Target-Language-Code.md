@@ -4,9 +4,8 @@ The questionnaire itself should be stored in translationDatabase (tD) and should
 
 `http://td.unfoldingword.org/api/new-language-questions/`
 
-Hitting the above end point should return ...
+Hitting the above end point should return JSON data with the following structure:
 
-## questions.json
 ```
 {
     "meta": {
