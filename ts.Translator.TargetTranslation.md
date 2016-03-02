@@ -80,6 +80,7 @@ In the below examples you can see we are now able to reliably parse the language
 ##Manifest Structure
 **version**: `5`
 
+
 > NOTE: the manifest json should be saved in pretty format e.g. appropriate white space to make it readable.
 
 ```
