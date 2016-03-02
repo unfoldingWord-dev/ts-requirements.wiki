@@ -10,6 +10,7 @@ Backups should run regularly across all [Target Translations](https://github.com
 * A backup should only occur if the target translation has changed since the last backup
 * New backups must replace the previous backup if the commits share a common ancestor
 * A prior backup that does not share a common ancestor with the new backup should be renamed to `<target translation id>.yyyy-mm-dd-HH-mm.tstudio`
+* Backups must remain even if the target translation is deleted.
 
 > Optionally display a non-intrusive notice to users when a backup is occurring.
 
