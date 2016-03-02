@@ -1,8 +1,14 @@
 ******This page is under construction******
 
-The questionnaire itself will be stored in translationDatabase (tD). It can be retrieved by accessing an endpoint that will return a JSON data with the following structure:
+# API
 
-### questions.json
+The questionnaire itself should be stored in translationDatabase (tD) and should be accessed by via the end point
+
+`http://td.unfoldingword.org/api/new-language-questions/`
+
+Hitting the above end point should return ...
+
+## questions.json
 ```
 {
     "meta": {
