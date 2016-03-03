@@ -15,9 +15,9 @@ https://docs.google.com/document/d/139IdvveCE2-zjal9smsJAt4GUA1HhavFfZRJ32u5IE4/
 {
     "meta": {
         "order": [
-           { "questions": [1, 2, 4, 3] },
-           { "questions: [5, 10, 12, 8] },
-           ...
+            [1, 2, 3],
+            [4, 6, 12],
+            ...
         ]
     },
     "data": [
@@ -36,8 +36,7 @@ https://docs.google.com/document/d/139IdvveCE2-zjal9smsJAt4GUA1HhavFfZRJ32u5IE4/
 ## Field Description
 
 - `meta` - non-data info
-   - `order` - sorted list of question groups
-      - `questions` - sorted list of questions `id`
+   - `order` - question `id`s sorted in the way it should be displayed
 - `data` - collection of questions to be displayed
    - `id` - DB primary key according to translationDatabase
    - `question` - Question string
