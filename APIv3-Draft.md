@@ -318,6 +318,7 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=ed98ac3a45b1b3057
   "volumes": [
     {
       "slug": "vol1",
+      "target_project_slug": "vol1", -- the slug used by the app for the project slug when starting a target translation
       "title": "Vol 1",
       "manuals": [
         {
