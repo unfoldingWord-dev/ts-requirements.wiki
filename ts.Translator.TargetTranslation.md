@@ -38,7 +38,7 @@ Within each chapter directory are files for each frame as well as the chapter re
 ##Publishing
 When a Target Translation is ready to be published a new tag should be added to the repo titled in the following format:
 ```
-Published=yyyy-mm-dd_HH.mm.ss
+Published=yyyy-MM-dd_HH.mm.ss
 ```
 
 ##targetTranslation ID guidelines
