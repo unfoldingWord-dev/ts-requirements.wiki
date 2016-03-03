@@ -35,6 +35,12 @@ Within the project directory is of course the `.git` directory, a `manifest.json
 
 Within each chapter directory are files for each frame as well as the chapter reference and title.
 
+##Publishing
+When a Target Translation is ready to be published a new tag should be added to the repo titled in the following format:
+```
+Published=yyyy-mm-dd_HH.mm.ss
+```
+
 ##targetTranslation ID guidelines
 How id's are formatted is currently in flux. We've needed to make some adjustments and may still tweak this.
 
