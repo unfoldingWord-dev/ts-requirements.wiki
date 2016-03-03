@@ -273,7 +273,7 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=e67c4a2a672b0da9a
     },
     ...
   ],
-  "pseudo_project_slug": "bible", -- the slug used by the app for the project slug when starting a target translation
+  "target_project_slug": "bible", -- the slug used by the app for the project slug when starting a target translation
   "title": "translationWords" -- the title of this tW catalog. This is primarily used when beginning a tW translation.
 }
 ```
