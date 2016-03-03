@@ -93,7 +93,7 @@ In the below examples you can see we are now able to reliably parse the language
   },
   "project: {
     "id": "obs",
-    "name": "Open Bible Stories",
+    "name": "Open Bible Stories", -- (optional) the name of the project
     "type": "text|tn|tq|tw", -- the project type
   },  
   "target_language": {
@@ -102,8 +102,8 @@ In the below examples you can see we are now able to reliably parse the language
     "name": "Afaraf"
   },
   "resource": { -- the resource the user chose to translate into. Ignored if this is not a "text" project type
-     "id": "ulb|udb",
-     "name": "Unlocked Literal Bible" -- the name of the resource
+     "id": "ulb|udb|reg", -- gateway languages use `ulb` and `udb`. All others use `reg`.
+     "name": "Unlocked Literal Bible" -- (optional) the name of the resource
   },
   "source_translations": [ -- source translations used in the target translation
     {
@@ -116,14 +116,14 @@ In the below examples you can see we are now able to reliably parse the language
     ...
   ],
   "parent_draft_status": { -- details about the draft this target translation was populated from. Can be ignored if not from a draft.
-    "checking_entity": "translation team",
+    "version": "4.1",
     "checking_level": "1",
-    "comments": "",
-    "contributors": "Jon Doe",
-    "publish_date": "2015-08-26",
-    "source_text": "en",
-    "source_text_version": "3.2",
-    "version": "4.1"
+    "checking_entity": "translation team", -- (optional)
+    "comments": "", -- (optional)
+    "contributors": "Jon Doe", -- (optional)
+    "publish_date": "2015-08-26", -- (optional)
+    "source_text": "en", -- (optional)
+    "source_text_version": "3.2" -- (optional)
   },
   "translators": [ -- translators that have contributed to this translation
     "jondoe",
