@@ -1,11 +1,16 @@
 ******This page is under construction******
 
-The questionnaire itself should be stored in translationDatabase (tD) and should be accessed by via the end point
+# Big Picture
 
-`http://td.unfoldingword.org/api/new-language-questions/`
+https://docs.google.com/document/d/139IdvveCE2-zjal9smsJAt4GUA1HhavFfZRJ32u5IE4/edit
 
-Hitting the above end point should return JSON data with the following structure:
+# API
 
+## Endpoint
+
+`http://td.unfoldingword.org/api/new-language-questions/` returns ...
+
+## Data
 ```
 {
     "meta": {
@@ -21,8 +26,22 @@ Hitting the above end point should return JSON data with the following structure
             "question": "What do you call your language?",
             "helpText": "",
             "input": "str",
-            "required": true
+            "required": true,
+            "query": ""
         },
         ...
     ]
 ```
+
+## Field Description
+
+- `meta` - non-data info
+   - `order` - sorted list of question groups
+      - `questions` - sorted list of questions `id`
+- `data` - collection of questions to be displayed
+   - `id` - DB primary key according to translationDatabase
+   - `question` - Question string
+   - `helpText` - Info that may be helpful to user (optional)
+   - `input` - Type of user input interface
+   - `required` - Indicate whether user can skip this question
+   - `query` - DB command to execute based on user's answer (optional)
