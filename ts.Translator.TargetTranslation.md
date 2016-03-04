@@ -97,16 +97,19 @@ In the below examples you can see we are now able to reliably parse the language
   "generator": {
     "name":"ts-android|ts-desktop", -- the platform that generated this target translation
     "build":102 -- the app build number
-  },
-  "project: {
-    "id": "obs",
-    "name": "Open Bible Stories", -- (optional) the name of the project
-    "type": "text|tn|tq|tw", -- the project type
   },  
   "target_language": {
     "direction": "ltr",
     "id": "aa",
     "name": "Afaraf"
+  },
+  "project: {
+    "id": "obs",
+    "name": "Open Bible Stories" -- (optional) the name of the project
+  },
+  "type": {
+    "text|tn|tq|tw", -- the translation type
+    "name": "Text" -- (optional) the name of the translation type
   },
   "resource": { -- the resource the user chose to translate into. Ignored if this is not a "text" project type
      "id": "ulb|udb|reg", -- gateway languages use `ulb` and `udb`. All others use `reg`.
