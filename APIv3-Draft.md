@@ -79,7 +79,8 @@ For an alternate version see http://jsoneditoronline.org/?id=23c65f3e7f5150fe5d2
       ]
     },
     ...
-  ]
+  ],
+  "language_catalog": "http://td.unfoldingword.org/exports/langnames.json"
 }
 ```
 
