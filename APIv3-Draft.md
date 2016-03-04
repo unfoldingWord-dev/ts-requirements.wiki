@@ -45,32 +45,38 @@ For an alternate version see http://jsoneditoronline.org/?id=23c65f3e7f5150fe5d2
                 "src_ver": "3",
                 "ver": "3"
               },
-              "catalogs": {
-                "src": {
+              "catalogs": [
+                {
+                  "slug": "src",
                   "mod": 20151222120130,
                   "link": "https://api.unfoldingword.org/ts/txt/3/gen/en/ulb/source.json"
                 },
-                "tn": {
+                {
+                  "slug": "tn",
                   "mod": 20151222120130,
                   "link": "https://api.unfoldingword.org/ts/txt/3/gen/en/notes.json"
                 },
-                "cq": {
+               {
+                  "slug": "cq",
                   "mod": 20151222120130,
                   "link": "https://api.unfoldingword.org/ts/txt/3/gen/en/questions.json"
                 },
-                "tw": {
+                {
+                  "slug": "tw",
                   "mod": 20151222120130,
                   "link": "https://api.unfoldingword.org/ts/txt/3/bible/en/words.json"
                 },
-                "tw-a": {
+                {
+                  "slug": "tw-map",
                   "mod": 20151222120130,
-                  "link": "https://api.unfoldingword.org/ts/txt/3/gen/en/word_assignments.json"
+                  "link": "https://api.unfoldingword.org/ts/txt/3/gen/en/words_map.json"
                 },
-                "ta": {
+                {
+                  "slug": "ta",
                   "mod": 20151222120130,
                   "link": "https://api.unfoldingword.org/ts/txt/3/gen/en/translation_academy.json"
                 }
-              }
+              ]
             },
             ...
           ]
@@ -80,7 +86,13 @@ For an alternate version see http://jsoneditoronline.org/?id=23c65f3e7f5150fe5d2
     },
     ...
   ],
-  "language_catalog": "http://td.unfoldingword.org/exports/langnames.json"
+  "catalogs": [ -- a list of global catalogs
+    {
+      "slug": "langnames",
+      "mod": 20151222120130,
+      "link": "http://td.unfoldingword.org/exports/langnames.json"
+    }
+  ]
 }
 ```
 
