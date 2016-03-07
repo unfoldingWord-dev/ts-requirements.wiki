@@ -366,10 +366,111 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=ed98ac3a45b1b3057
 ##Translation Academy TOC
 Provides a table of contents for Translation Academy. Text should be formatted in [markdown].
 
+> NOTE: The toc may be a element in the ta catalog rather than placing it in it's own catalog.
+
+The TOC is structured using simple building blocks called `sections` as shown below:
+```
+{
+  "title": "",
+  "sub-title": "",
+  "link": "",
+  "sections": []
+}
+```
+A section does not need to be completely filled out, but should provide a value for at least one attribute. In this manner the elements of the TOC can be organized in any way desired. Numbering of links and size of titles will be generated automatically according to occurrence and depth in tree.
+
 You can edit this draft at http://jsoneditoronline.org/?id=57b19cc2f8f8d5cfd862e18813263c36
 ```
 {
-
+  "toc": {
+    "title": "translationAcademy Table of Contents",
+    "sub-title": "",
+    "link": "",
+    "sections": [
+      {
+        "title": "Introduction to translationAcademy",
+        "sub-title": "This page answers the question: What is in the Introduction?",
+        "link": "",
+        "sections": [
+          {
+            "title": "Introduction",
+            "sub-title": "",
+            "link": "",
+            "sections": [
+              {
+                "title": "",
+                "sub-title": "",
+                "link": "en:ta:vol1:intro:ta_intro",
+                "sections": []
+              },
+              {
+                "title": "",
+                "sub-title": "",
+                "link": "en:ta:vol1:intro:uw_intro",
+                "sections": []
+              },
+              ...
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Table Of Contents - Process Manual Vol 1",
+        "sub-title": "This page answers the question: What is in the process manual volume 1?",
+        "sections": [
+          {
+            "title": "Process Manual Volume 1",
+            "sub-title": "",
+            "link": "",
+            "sections": [
+              {
+                "title": "1. Getting Started",
+                "sub-title": "",
+                "link": "",
+                "sections": [
+                  {
+                    "title": "",
+                    "sub-title": "",
+                    "link": "en:ta:vol1:process:process_manual",
+                    "sections": []
+                  },
+                  {
+                    "title": "",
+                    "sub-title": "",
+                    "link": "en:ta:vol1:process:getting_started",
+                    "sections": []
+                  }
+                ]
+              },
+              {
+                "title": "2. Setting Up a Translation Team",
+                "sub-title": "",
+                "link": "",
+                "sections": [
+                  {
+                    "title": "",
+                    "sub-title": "",
+                    "link": "en:ta:vol1:process:setup_team",
+                    "sections": []
+                  },
+                ]
+              },
+              ...
+            ]
+          },
+          ...
+        ]
+      },
+      {
+        "title": "Table Of Contents - Translation Manual Volume 1",
+        "sub-title": "This page answers the question: What is in Volume 1 of the translation manual?",
+        "sections": [
+          ...
+        ]
+      },
+      ...
+    ]
+  }
 }
 ```
 
