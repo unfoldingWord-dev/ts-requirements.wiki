@@ -379,6 +379,8 @@ The TOC is structured using simple building blocks called `sections` as shown be
 ```
 A section does not need to be completely filled out, but should provide a value for at least one attribute. In this manner the elements of the TOC can be organized in any way desired. Numbering of links and size of titles will be generated automatically according to occurrence and depth in tree.
 
+See the [actual toc](https://door43.org/en/ta/toc) on door43 for reference.
+
 You can edit this draft at http://jsoneditoronline.org/?id=57b19cc2f8f8d5cfd862e18813263c36
 ```
 {
