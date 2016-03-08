@@ -76,3 +76,59 @@ $ "qaa-x-47eaa8"
 One constraint of new target language codes is they must be unique. In order to provide sufficiently unique codes we must use 6 characters in the private portion of the IETF code. Without going into the math, a 6 character code has less than 0.1% chance of encountering duplicate language codes. A 5 character code has greater than 1% chance. And a 4 character code has a 30% chance of encountering duplicates.
 
 Using a 6 character code will allow the generation of statistically unique target language codes.
+
+## Recording Questionnaires
+Once a questionnaire has been completed the following information should be collected and stored on the device within a single json file:
+
+* the answers to the questions
+* the questionnaire id
+* the generated target language code
+* a new UUID that will identify this particular request for a new target language code. e.g. the *completed* questionnaire and related information
+
+```
+{
+  "request_id": "0d41289b-736b-44d1-823e-37878026a876",
+  "temp_code":"qaa-x-47eaa8",
+  "questionnaire_id": 1, -- the id of the questionnaire that was used
+  "answers": [
+    {
+      "question_id": 1,
+      "answer": "some answer"
+    },
+    ...
+  ]
+}
+```
+
+## Storing Questionnaires
+Users may fill out the questionnaire multiple times. Therefore it is important that the device can hold several questionnaire results at a time.
+
+Storing questionnaires has two parts:
+
+1. A target translation that uses a new target language code must include the related questionnaire results in it's repository. That is to say, a copy will be placed into the target translation directory.
+2. Due to the previous condition questionnaire results must also be stored independent of target translations so that they can be copied into new target translations as needed at a later date.
+
+In the first case the questionnaire results must be copied into the target translation directory as a file named `new_language.json`. A target translation can only *ever* have  a single `new_language.json`.
+
+In the second case the questionnaire results must be saved to the data path (as appropriate by platform) in a folder named `new_languages` and as a file named with whatever language code was generated.
+
+Example:
+```
+/my/data/path/new_languages/qaa-x-47eaa8.json
+```
+
+## Submitting Questionnaires
+The questionnaire results are saved in related target translations to ensure the appropriate information follows the translation wherever it may go, no matter who shares it, or who received it.
+
+Questionnaire results are finally submitted to the server as an extra step during the publishing of the target translation. An api endpoint will receive the new language information at which point administrators on the server will be able to verify the information.
+
+### Endpoint
+
+```
+TBD
+```
+
+## Cleaning up Questionnaire Results
+When will the results be removed??? 
+
+TBD.
