@@ -103,7 +103,7 @@ In the below examples you can see we are now able to reliably parse the language
     "id": "aa",
     "name": "Afaraf"
   },
-  "project: {
+  "project": {
     "id": "obs",
     "name": "Open Bible Stories" -- (optional) the name of the project
   },
