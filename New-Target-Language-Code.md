@@ -8,7 +8,7 @@ When a new target language code is required users must first complete a question
 * avoid needlessly creating new target language codes by suggesting to the user existing language codes
 * collect the information necessary for correctly identifying the represented target language.
 
-The questionnaire itself will be available on the server via an api.
+The questionnaire itself will be available on the server via an api. However, the latest version will commonly exist in data bundled in the app.
 
 ###Endpoint
 `http://td.unfoldingword.org/api/new-language-questions/`
