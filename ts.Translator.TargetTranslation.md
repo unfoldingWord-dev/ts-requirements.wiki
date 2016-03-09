@@ -126,6 +126,7 @@ In the below examples you can see we are now able to reliably parse the language
     ...
   ],
   "parent_draft_status": { -- details about the draft this target translation was populated from. Can be ignored if not from a draft.
+    "resource_id: "obs",
     "version": "4.1",
     "checking_level": "1",
     "checking_entity": "translation team", -- (optional)
