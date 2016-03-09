@@ -16,6 +16,7 @@ For an alternate version see http://jsoneditoronline.org/?id=23c65f3e7f5150fe5d2
   "projects": [
     {
       "slug": "gen",
+      "desc": "",
       "icon": "https://api.unfoldingword.org/ts/jpg/3/gen/icon.jpg",
       "sort": 1,
       "format": "usfm",
