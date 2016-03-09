@@ -76,8 +76,8 @@ Bible projects translated into a gateway language will use the `ulb` and `udb` r
 In the below examples you can see we are now able to reliably parse the language, project, and type. And if the parser correctly understands types it can also parse the resource.
 * `en_gen_text_ulb` (as a gateway language translation)
 * `en_gen_text_reg`
-* `en_obs_text_reg`
-* `pt-br_obs_text_reg`
+* `en_obs_text_obs`
+* `pt-br_obs_text_obs`
 * `en_mrk_tn`
 * `en_bible_tw`
 * `en_mrk_tq`
@@ -112,7 +112,7 @@ In the below examples you can see we are now able to reliably parse the language
     "name": "Text" -- (optional) the name of the translation type
   },
   "resource": { -- the resource the user chose to translate into. Ignored if this is not a "text" project type
-     "id": "ulb|udb|reg", -- gateway languages use `ulb` and `udb`. All others use `reg`.
+     "id": "ulb|udb|obs|reg", -- Bible gateway languages use `ulb` and `udb`, OBS gateway languages use `obs`. All others use `reg`.
      "name": "Unlocked Literal Bible" -- (optional) the name of the resource
   },
   "source_translations": [ -- source translations used in the target translation
