@@ -94,6 +94,11 @@ For an alternate version see http://jsoneditoronline.org/?id=23c65f3e7f5150fe5d2
       "slug": "langnames",
       "mod": 20151222120130,
       "link": "http://td.unfoldingword.org/exports/langnames.json"
+    },
+    {
+      "slug": "new-language-questions",
+      "mod": 20151222120130,
+      "link": "http://td.unfoldingword.org/api/new-language-questions"
     }
   ]
 }
