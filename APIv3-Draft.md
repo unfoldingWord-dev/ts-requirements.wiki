@@ -7,6 +7,8 @@ This page contains a draft of future versions of the [translationStudio API](htt
 ##Catalog
 `https://api.unfoldingword.org/ts/txt/3/catalog.json`
 
+The project indicates in what format the source translation exists: [markdown] or [USFM](http://paratext.org/about/usfm).
+
 You can edit this draft at http://www.jsoneditoronline.org/?id=b6377dd0ce7f9a0fd7cffd1babb7deab.
 For an alternate version see http://jsoneditoronline.org/?id=23c65f3e7f5150fe5d23171a0dc4f63c.
 ```
@@ -16,6 +18,7 @@ For an alternate version see http://jsoneditoronline.org/?id=23c65f3e7f5150fe5d2
       "slug": "gen",
       "icon": "https://api.unfoldingword.org/ts/jpg/3/gen/icon.jpg",
       "sort": 1,
+      "format": "usfm",
       "categories": [
         "bible-ot"
       ],
@@ -97,7 +100,7 @@ For an alternate version see http://jsoneditoronline.org/?id=23c65f3e7f5150fe5d2
 ```
 
 ## Source
-Provides the chapter and frame source translations. The frame content should be formatted in either [markdown] or [USFM](http://paratext.org/about/usfm).
+Provides the chapter and frame source translations. The frame content should be formatted as indicated by the project in the catalog.
 
 `https://api.unfoldingword.org/ts/txt/3/obs/en/source.json`
 
@@ -110,7 +113,6 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=d463356a5d61f8c10
       "sort": 1,
       "title": "", -- this could possibly be the project title, which would technically duplicate data but would be convenient
       "ref": "", -- this could possibly be the project description, which would technically duplicate data but would be convenient
-      "format": "markdown", -- the text format of this entire chapter
       "frames": [
         {
           "slug": "01",
@@ -132,7 +134,6 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=d463356a5d61f8c10
       "sort": 2,
       "title": "1. The Creation", -- raw text (no markup)
       "ref": "A Bible story from: Genesis 1-2", -- raw text (no markup)
-      "format": "markdown",
       "frames": [
         {
           "slug": "01",
@@ -149,7 +150,6 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=d463356a5d61f8c10
       "sort": 52,
       "title": "",
       "ref": "",
-      "format": "markdown",
       "frames": [
         {
           "slug": "01",
