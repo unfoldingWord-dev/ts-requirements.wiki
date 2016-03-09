@@ -157,3 +157,8 @@ In the below examples you can see we are now able to reliably parse the language
 ####format
 The format of the target translation is always inherited from the source translation with one exception. Older versions of the source used the formats `usx` and `default`. When encountering these old format types they should be converted to `usfm` and `markdown` respectively. This won't be an issue once all the source in the api has been updated appropriately.
 
+####generator
+This indicates the platform and version of the app last used create/modify this target translation. The information here can be helpful in tracking down erroneous target translations.
+
+####parent_draft_status
+Used in `text` translation types to provide version information about the draft used to seed this target translation. 
