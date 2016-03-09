@@ -125,7 +125,7 @@ In the below examples you can see we are now able to reliably parse the language
     },
     ...
   ],
-  "parent_draft_status": { -- details about the draft this target translation was populated from. Can be ignored if not from a draft.
+  "parent_draft": { -- details about the draft this target translation was populated from. Can be ignored if not from a draft.
     "resource_id: "obs",
     "version": "4.1",
     "checking_level": "1",
@@ -161,5 +161,7 @@ The format of the target translation is always inherited from the source transla
 ####generator
 This indicates the platform and version of the app last used create/modify this target translation. The information here can be helpful in tracking down erroneous target translations.
 
-####parent_draft_status
+####parent_draft
 Used in `text` translation types to provide version information about the draft used to seed this target translation. 
+
+> Note: There may be multiple drafts (in the form of multiple resource ids) available to seed a target translation, however we only keep track of the one most recently merged.
