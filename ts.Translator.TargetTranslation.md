@@ -112,7 +112,7 @@ In the below examples you can see we are now able to reliably parse the language
     "name": "Text" -- (optional) the name of the translation type
   },
   "resource": { -- the resource the user chose to translate into. Ignored if this is not a "text" project type
-     "id": "ulb|udb|obs|reg", -- Bible gateway languages use `ulb` and `udb`, OBS gateway languages use `obs`. All others use `reg`.
+     "id": "ulb|udb|obs|reg", -- Bible gateway languages use `ulb` and `udb`, OBS uses `obs`. All others use `reg`.
      "name": "Unlocked Literal Bible" -- (optional) the name of the resource
   },
   "source_translations": [ -- source translations used in the target translation
