@@ -41,7 +41,9 @@ If any of the above steps fails for a particular target translation in the archi
 ##USFM File
 A USFM import can consist of a single file or a zipball containing many files. Each file represents a single [[ts.Translator.TargetTranslation]]. USFM documentation can be found at [paratext.org](http://paratext.org/about/usfm#usfmDocumentation)
 
-Files should be parsed as a normal USFM file. If at any point an error occurs due to invalid syntax the import should fail. 
+Files should be parsed as a normal USFM file. If at any point an error occurs due to invalid syntax the import should fail.
+
+When they are imported, the verses should be chunked via the `chunks.json` files at https://api.unfoldingword.org/bible/txt/1/ for each book.
 
 Required information includes
 * target language
