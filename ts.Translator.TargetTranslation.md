@@ -6,12 +6,12 @@ The Target Translation must be able to persist changes to the disk. This include
 On the ui side, translation changes will be saved immediately and committed every 2 minutes.
 
 ##Folder Structure
-A target translation is stored on the disk as a git repository. These repositories have a specific folder structure that satisfies needs on the server as well as local translation management.
+A target translation is stored on the disk as a git repository. These repositories have a specific folder structure that satisfies needs of the server as well as local translation management.
 
 Folders and files should only be created as necessary. In other words, if a frame translation ceases to exist the corresponding file should be removed (including the chapter directory if it becomes empty after removing the frame file).
 
 ```
-uw-obs_obs-de/
+en-obs-text-obs/
          |-.git/
          |-00/
          |   |-title.txt -- project title translation
@@ -25,74 +25,84 @@ uw-obs_obs-de/
          |
          |-02/
          ...
-         |-title.txt -- legacy project title translation
          |-manifest.json
-         |-READY
 ```
-Within the project directory is of course the `.git` directory, a `manifest.json` file that keeps track of importa meta data, and a `READY` (deprecated) file that indicates the translation is ready to be published once uploaded to the server. The rest of the directories are the chapters.
+Within the translation directory is a `.git` directory, a `manifest.json` file that keeps track of meta data, and chapter directories.
 
-> NOTE: we are moving towards using git tags to indicate publishable versions of the target translation.
-
-Within each chapter directory are files for each frame as well as the chapter reference and title.
+Within each chapter directory are files for each chunk of translated text.
 
 ##Publishing
 When a Target Translation is ready to be published a new tag should be added to the repo titled in the following format:
 ```
-Published=yyyy-MM-dd_HH.mm.ss
+R2P=yyyy-MM-dd_HH.mm.ss
 ```
 The tag above should be added during the publishing process and before being pushed to the server. If `HEAD` has already been tagged as published do not create a new tag.
 
 ##targetTranslation ID guidelines
-How id's are formatted is currently in flux. We've needed to make some adjustments and may still tweak this.
+The Target Translation ID's are primarily used to create unique folder names for translations on the disk. This is also the name of the online repository for that translation.
 
-###Helps IDS
-When creating a target translation of one of the helps (tN, tQ, tW, etc.) use the following guideline.
+An ID *must* have three components delimited by underscores `_` in the given order:
+* source language code
+* project slug
+* translation type
 
-* `[project id]_[project type]-[language id]`
-* example: `gen_tn-de`
+Example:
+```
+[language code]_[project slug]_[type]
+```
 
-###Standard IDs
-When creating a target translation of a book use the following guideline.
+Some `type`s may require the inclusion of additional information which should be included after the type using the delimiter. For instance, translations of type `text` include a resource slug
 
-* `[project id]_[resource id]-[language id]`
-* example: `gen_ulb-de`
+Example:
+```
+[language code]_[project slug]_[type]_[resource_slug]
+```
 
-> NOTE: the `resource_id` is above corresponds to one of the resource id's available in the source project. This indicates which variant of the book you will be translating e.g. ulb or udb for Bible projects and obs for Open Bible Story projects.
+###Types
+* `text` - A book translation.  *Requires the addition of a resource slug*. See notes below regarding resource slugs.
+* `tn` - A translationNote translation.
+* `tw` - A translationWord translation.
+* `tq` - A translationQuestion translation.
+* `ta` - A translationAcademy translation.
 
-###Legacy IDs
-When the app finds a legacy target translation id it should assume this is a standard target translation and default to the `obs` resource if the project is `obs` and to the `ulb` resource otherwise (Bible projects).
-* example: `gen-de` is interpreted as `gen_ulb-de`
+####Project Slug for `tw` translations
+Since tW's are translated independent from a traditional project each tW catalog provides a project slug that is used instead.
 
-###Long Term Solution (Will roll out soon)
-Many of the problems we are experiencing with the targetTranslation ids could be eliminated if we switch to only using an underscore `_` as a delimiter since languages are already using hyphens `-`. This would also allow us to place the language code on the front of the name.
- 
-* `[language id]_[project id]_[type id]_[resource id]`
+####Project Slug for `ta` translations
+Since tA's are translated independent from a traditional project the volume slug from the chosen tA is used instead.
 
-> NOTE: the resource id is not used for tN, tW, or tQ Target Translations.
+####Resource Slug for `text` translations
+Unless otherwise stated the resource slug to be used corresponds to the resource slug of the available source translation. If more than one source translation is available (thus more than one resource slug) the user must choose, at the time of creation, which resource slug is represented in this target translation.
 
-Bible projects translated into a gateway language will use the `ulb` and `udb` resource ids. Everything else will use the `reg` (regular) id.
+#####Exception for Bible translations
+Bible projects contain an exception to the rules of selecting a resource slug.
+
+* If the user is translating in "Gateway Language mode" the rules previously described apply without modification.
+* If the user is translating in "Normal mode" the resource slug is always `reg`.
 
 ####Examples
-In the below examples you can see we are now able to reliably parse the language, project, and type. And if the parser correctly understands types it can also parse the resource.
-* `en_gen_text_ulb` (as a gateway language translation)
-* `en_gen_text_reg`
+
+Below are examples of different Target Translation IDs including those created in different translation modes.
+
+* `en_gen_text_ulb` - started in Gateway Language mode, chose ulb resource
+* `de_gen_text_udb` - started in Gateway Language mode, chose udb resource
+* `en_gen_text_reg` - started in Normal mode
 * `en_obs_text_obs`
 * `pt-br_obs_text_obs`
 * `en_mrk_tn`
-* `en_bible_tw`
+* `en_bible_tw` - note: the project slug is derived from the tw catalog
 * `en_mrk_tq`
-
-> NOTE: According to the [[APIv3 draft]] the tW catalog provides a slug that can be used as the project id e.g. `bible`
+* `en_vol1_ta` - note: the project slug is derived from the volume slug
 
 ##Manifest Structure
-**version**: `5`
+**version**: `6`
 
 
 > NOTE: the manifest json should be saved in pretty format e.g. appropriate white spaces (2 spaces/tab) to make it readable.
 
 ```
 {
-  "package_version": 5, -- the version of the manifest format and the target translation structure as a whole
+  "package_version": 6, -- the version of the manifest format and the target translation structure as a whole
   "format": "usfm|markdown", -- text format of the target translation
   "generator": {
     "name":"ts-android|ts-desktop", -- the platform that generated this target translation
@@ -108,11 +118,11 @@ In the below examples you can see we are now able to reliably parse the language
     "name": "Open Bible Stories" -- (optional) the name of the project
   },
   "type": {
-    "id": "text|tn|tq|tw", -- the translation type
+    "id": "text|tn|tq|tw|ta",
     "name": "Text" -- (optional) the name of the translation type
   },
-  "resource": { -- the resource the user chose to translate into. Ignored if this is not a "text" project type
-     "id": "ulb|udb|obs|reg", -- Bible gateway languages use `ulb` and `udb`, OBS uses `obs`. All others use `reg`.
+  "resource": { -- the resource the user chose to translate into. Ignored if this is not a "text" translation
+     "id": "ulb|udb|obs|reg",
      "name": "Unlocked Literal Bible" -- (optional) the name of the resource
   },
   "source_translations": [ -- source translations used in the target translation
