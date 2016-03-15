@@ -1,3 +1,10 @@
+#Version 6
+
+> **Changes in this version** : 
+> 
+> Finalized the new targetTranslation ID convention. This affects how folders and online repositories are named.
+> We also completely removed the `READY` file in favor of indicating Requests to Publish by a tag on the repository.
+
 The specification for target translations changes from time to time to support additional features. When developing applications please be sure to provide migration support for older versions. In order to correctly migrate everything you should perform a one time migration whenever this spec changes to all existing target translations in the app. You should also migrate as necessary when importing new target translations.
 
 ## Save Translation
@@ -95,10 +102,7 @@ Below are examples of different Target Translation IDs including those created i
 * `en_vol1_ta` - note: the project slug is derived from the volume slug
 
 ##Manifest Structure
-**version**: `6`
-
-
-> NOTE: the manifest json should be saved in pretty format e.g. appropriate white spaces (2 spaces/tab) to make it readable.
+The manifest json should be saved in pretty format e.g. appropriate white spaces (2 spaces/tab) to make it readable.
 
 ```
 {
