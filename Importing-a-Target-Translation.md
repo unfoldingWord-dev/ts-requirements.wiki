@@ -24,6 +24,7 @@ The following steps should be taken when importing this format:
 
 If any of the above steps fails for a particular target translation in the archive that target translation should be skipped and any changes to that target translation rolled back.
 
+###Merge Conflicts
 If a merge conflicts occurred the chunk will contain some merge conflict syntax e.g.
 
 ```
