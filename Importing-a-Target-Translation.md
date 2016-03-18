@@ -39,6 +39,8 @@ Resolving merge conflicts will be handled elsewhere (in the ui).
 
 > NOTE: users may not continue editing or otherwise change a target translation that has outstanding merge conflicts. (this only applies once the ui has been updated to render conflicts in nice way. Until then users need to resolve conflicts by manually removing the conflict and necessary text.)
 
+For reverting to a previous commit see [[Chunk History]].
+
 ##USFM File
 A USFM import can consist of a single file or a zipball containing many files. Each file represents a single [[ts.Translator.TargetTranslation]]. USFM documentation can be found at [paratext.org](http://paratext.org/about/usfm#usfmDocumentation)
 
