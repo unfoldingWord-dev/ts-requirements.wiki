@@ -22,6 +22,8 @@ The following steps should be taken when importing this format:
 11. delete all temporary files.
 12. update the generator information in the target translation `manifest.json`.
 
+If any of the above steps fails for a particular target translation in the archive that target translation should be skipped and any changes to that target translation rolled back.
+
 If a merge conflicts occurred the chunk will contain some merge conflict syntax e.g.
 
 ```
@@ -34,9 +36,7 @@ new changes
 
 Resolving merge conflicts will be handled elsewhere (in the ui).
 
-> NOTE: users may not continue editing or otherwise change a target translation that has outstanding merge conflicts.
-
-If any of the above steps fails for a particular target translation in the archive that target translation should be skipped and any changes to that target translation rolled back.
+> NOTE: users may not continue editing or otherwise change a target translation that has outstanding merge conflicts. (this only applies once the ui has been updated to render conflicts in nice way. Until then users need to resolve conflicts by manually removing the conflict and necessary text.)
 
 ##USFM File
 A USFM import can consist of a single file or a zipball containing many files. Each file represents a single [[ts.Translator.TargetTranslation]]. USFM documentation can be found at [paratext.org](http://paratext.org/about/usfm#usfmDocumentation)
