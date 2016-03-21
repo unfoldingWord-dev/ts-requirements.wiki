@@ -81,10 +81,10 @@ Since tW's are translated independent from a traditional project each tW catalog
 Since tA's are translated independent from a traditional project the volume slug from the chosen tA is used instead.
 
 ####Resource Slug for `text` translations
-Unless otherwise stated the resource slug to be used corresponds to the resource slug of the available source translation. If more than one source translation is available (thus more than one resource slug) the user must choose, at the time of creation, which resource slug is represented in this target translation.
+Unless otherwise stated the resource slug to be used corresponds to the resource slug of the available source translation. If more than one source translation is available (thus more than one resource slug) the user must choose--at the time of creation--which resource slug is represented in this target translation.
 
-#####Exception for Bible translations
-Bible projects contain an exception to the rules of selecting a resource slug.
+#####Exception for projects with more than one resource
+Projects with more than one available resource (such as Bible projects) have an exception to the rules of selecting a resource slug.
 
 * If the user is translating in "Gateway Language mode" the rules previously described apply without modification.
 * If the user is translating in "Normal mode" the resource slug is always `reg`.
