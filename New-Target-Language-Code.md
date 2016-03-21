@@ -118,6 +118,8 @@ Example:
 /my/data/path/new_languages/qaa-x-47eaa8.json
 ```
 
+> NOTE: in the future users may be allowed to change the target language of a translation. In this case the questionnaire results will be  removed from that target translation. They will **not** however be removed from the data path since other future translations may still use it.
+
 ## Submitting Questionnaires
 The questionnaire results are saved in related target translations to ensure the appropriate information follows the translation wherever it may go, no matter who shares it, or who received it.
 
@@ -130,6 +132,8 @@ TBD
 ```
 
 ## Cleaning up Questionnaire Results
-When will the results be removed??? 
+A new catalog will be introduced to the API that will dynamically map temporary languages codes to the real ones. When an update comes down from the api the following operations will be performed:
 
-TBD.
+* all newly mapped questionnaire results will be removed from the device data path.
+* all target translations using the old temporary language codes will be updated to use the new code
+* all questionnaire results will be removed from the target translations mentioned in the previous step
