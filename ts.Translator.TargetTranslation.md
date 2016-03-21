@@ -48,6 +48,8 @@ The tag above should be added during the publishing process and before being pus
 ##targetTranslation ID guidelines
 The Target Translation ID's are primarily used to create unique folder names for translations on the disk. This is also the name of the online repository for that translation.
 
+> NOTE: All id's are lowercase.
+
 An ID *must* have three components delimited by underscores `_` in the given order:
 * source language code
 * project slug
