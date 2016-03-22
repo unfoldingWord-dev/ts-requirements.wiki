@@ -15,3 +15,22 @@ Example:
 \v 2 may mercy to you and peace and love be multiplied.
 ```
 
+### Positioning of chunk markers
+
+Case 1: Chunk markers should not be placed immediately after a paragraph marker. At least one verse marker must come between a paragraph marker and a chunk marker, or the chunk marker must be placed immediately before the paragraph marker. The paragraph marker must be included in the same chunk as the first verse following it.
+
+Incorrect: In this example the paragraph marker belongs to the previous chunk.
+```
+\p
+\zc
+\v 7 Then Herod secretly called the learned men to ask them exactly what time the star had appeared.
+\v 8 He sent them to Bethlehem, saying, "Go and search carefully for the young child. When you have found him, bring me word, so that I also may come and worship him."
+```
+
+Correct:
+```
+\zc
+\p
+\v 7 Then Herod secretly called the learned men to ask them exactly what time the star had appeared.
+\v 8 He sent them to Bethlehem, saying, "Go and search carefully for the young child. When you have found him, bring me word, so that I also may come and worship him."
+```
