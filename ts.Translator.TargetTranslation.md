@@ -14,7 +14,7 @@ You should also update how target translations are created so that new target tr
 
 * Bump the target translation package version in the code to match the latest supported version.
 * Update target translation creation to properly follow the current spec
-* Update usage of target translations in the app to new/changed fields or file structure.
+* Update usage of target translations in the app to use the new/changed fields or file structure.
 
 ## Save Translation
 The Target Translation must be able to persist changes to the disk. This includes saving the changes to the files in addition to committing the changes to the git repository.
