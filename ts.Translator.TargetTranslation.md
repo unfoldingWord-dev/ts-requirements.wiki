@@ -10,6 +10,12 @@ The specification for target translations changes from time to time to support a
 * A one time migration to all existing target translations in the app.
 * An on demand migration when importing new target translations.
 
+You should also update how target translations are created so that new target translations use the latest version:
+
+* Bump the target translation package version in the code to match the latest supported version.
+* Update target translation creation to properly follow the current spec
+* Update usage of target translations in the app to new/changed fields or file structure.
+
 ## Save Translation
 The Target Translation must be able to persist changes to the disk. This includes saving the changes to the files in addition to committing the changes to the git repository.
 
