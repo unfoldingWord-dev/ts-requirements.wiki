@@ -17,7 +17,7 @@ Example:
 
 ### Positioning of chunk markers
 
-Case 1: Chunk markers should not be placed immediately after a paragraph marker. At least one verse marker must come between a paragraph marker and a chunk marker, or the chunk marker must be placed immediately before the paragraph marker. The paragraph marker must be included in the same chunk as the first verse following it.
+**Case 1**: Chunk markers should not be placed immediately after a paragraph marker. At least one verse marker must come between a paragraph marker and a chunk marker, or the chunk marker must be placed immediately before the paragraph marker. The paragraph marker must be included in the same chunk as the first verse following it.
 
 Incorrect: In this example the paragraph marker belongs to the previous chunk.
 ```
