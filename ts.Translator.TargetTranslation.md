@@ -5,6 +5,8 @@
 > Finalized the new targetTranslation ID convention. This affects how folders and online repositories are named.
 > We also completely removed the `READY` file in favor of indicating Requests to Publish by a tag on the repository.
 
+##Updating from one version to the next
+
 The specification for target translations changes from time to time to support additional features. When developing applications please be sure to provide migration support for older versions. In order to correctly migrate everything you should perform the following operations:
 
 * A one time migration to all existing target translations in the app.
