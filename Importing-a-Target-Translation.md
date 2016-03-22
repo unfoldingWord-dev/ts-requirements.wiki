@@ -11,7 +11,7 @@ Follow the steps below to perform an import:
 2. If a local target translation does not exist then move the entire new target translation directory into place. Otherwise continue to follow the steps in merging two Target Translations
 
 ##Restoring
-When restoring a Target Translation we do not perform a merge, but completely replace any existing Target Translation with the restored one. This allows users to completely throw away a translation and go back to a stable state.
+When restoring a Target Translation we do *not* perform a merge, but completely replace any existing Target Translation with the restored one. This allows users to completely throw away a translation and go back to a stable state.
 
 When performing a restore it is important to warn users that there data will be replaced and lost forever. It might be appropriate in some cases to suggest performing an *import* instead so that the two translations are merged and no information is lost.
 
