@@ -18,6 +18,7 @@ When performing a restore it is important to warn users that there data will be 
 Follow the steps below to perform a restore:
 
 1. Perform any necessary migrations on the target translations to bring them to the latest version of the target translation format. See [[Target Translation]].
+2. If a local Target Translation already exists create an [Orphaned Backup](Automatic Backups) of it.
 2. Remove the local Target Translation if one already exists
 3. Move the restored Target Translation into the appropriate location on the disk
 
