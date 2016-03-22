@@ -1,4 +1,4 @@
-The process of importing a Target Translation occurs when a user is restoring a backup, or importing an external Target Translation.
+The process of importing/restoring a Target Translation occurs when a user is restoring a local/online backup, importing a local/online Target Translation, or importing USFM.
 
 > Apps should support older versions of the Target Translation and tStudio Archive spec by performing appropriate migrations when importing Target Translations. 
 
