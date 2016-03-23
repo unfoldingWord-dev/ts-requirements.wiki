@@ -1,9 +1,13 @@
-> This protocol will eventually morph into a mesh network.
+#Version 2
+> **Changes in this version** : 
+> 
+> This is basically the first official version.
+
+
+> Note: This protocol will eventually morph into a mesh network.
 
 This is the protocol for communication between instances (peers) of translationStudio.
 
-
-####Version 2
 This protocol uses the JSON format for transferring metadata between peers.
 
 Modes of Operation
