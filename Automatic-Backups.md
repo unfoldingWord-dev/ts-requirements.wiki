@@ -19,7 +19,7 @@ In certain situations a backup may become orphaned. When this happens it should 
 
 To properly orphan a backup simply place a timestamp on the end of the file name just before the extension:
 ```
-<target translation id>.yyyy-MM-dd-HH-mm.tstudio
+<target translation id>.yyyy-MM-dd-HH-mm-ss.tstudio
 ```
 
 ##Tips
