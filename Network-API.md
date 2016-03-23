@@ -1,7 +1,7 @@
-#Version 2
+#Version 3
 > **Changes in this version** : 
 > 
-> This is basically the first official version.
+> Updated the `alert-target-translation` request to include the target translation package version. This will allow devices to correctly respond to incompatible versions of target translations.
 
 
 > Note: This protocol will eventually morph into a mesh network.
