@@ -1,4 +1,4 @@
-These are the types of requests that may be made within the [[Network API]].
+These are the types of requests that may be made within the [[Network API]]. If you are looking for what version this api is at see [[Network API]].
 
 ##Request Structure
 ```
