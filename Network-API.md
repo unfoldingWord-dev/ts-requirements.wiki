@@ -6,9 +6,8 @@
 
 > Note: This protocol will eventually morph into a mesh network.
 
-This is the protocol for communication between instances (peers) of translationStudio.
-
-This protocol uses the JSON format for transferring metadata between peers.
+This is the protocol for communication between instances (peers) of translationStudio. This page provides an overview of the communication model and how information flows between devices.
+If you are looking for types of requests see [[Network API Requests]].
 
 Modes of Operation
 ---
