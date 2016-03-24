@@ -10,7 +10,7 @@ Each release has major and minor version number.  The major number is incremente
 
 ## Sprints
 
-Sprints are weekly, ending on each Thursday.  The last sprint of the month is reserved for non-feature issues.  This means that the release issuing from the prior sprint (usually sprint 3 in that month) is the basis for the public release on the last Thursday.
+Sprints are weekly, from Thursday to Wednesday.  The last sprint of the month is reserved for non-feature issues.  This means that the release issuing from the prior sprint (usually sprint 3 in that month) is the basis for the public release on the last Thursday.
 
 ## Builds
 
