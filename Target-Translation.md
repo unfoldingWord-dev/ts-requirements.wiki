@@ -3,7 +3,10 @@
 > **Changes in this version** : 
 > 
 > Finalized the new targetTranslation ID convention. This affects how folders and online repositories are named.
-> We also completely removed the `READY` file in favor of indicating Requests to Publish by a tag on the repository.
+> 
+> Removed the `READY` file in favor of indicating Requests to Publish by a tag on the repository.
+> 
+> Added a `LICENSE.md` file.
 
 ##Updating from one version to the next
 
