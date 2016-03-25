@@ -43,9 +43,10 @@ en-obs-text-obs/
          |
          |-02/
          ...
+         |-LICENSE.md
          |-manifest.json
 ```
-Within the translation directory is a `.git` directory, a `manifest.json` file that keeps track of meta data, and chapter directories.
+Within the Target Translation directory is a `.git` directory, a `manifest.json` file that keeps track of meta data, a [LICENSE.md](https://github.com/unfoldingWord-dev/ts-requirements/blob/master/documents/LICENSE.md) file, and chapter directories.
 
 Within each chapter directory are files for each chunk of translated text.
 
