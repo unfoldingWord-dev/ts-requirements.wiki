@@ -16,25 +16,28 @@ The questionnaire itself will be available on the server via an api. However, th
 Sample data:
 ```
 {
-    "id": 1,
-    "meta": {
-        "order": [
-            [1, 2, 3],
-            [4, 6, 12],
+  "languages":[
+      {
+        "name":"English",
+        "dir": "ltr",
+        "slug": "en",
+        "questions": [
+            {
+              "id": 2,
+              "text": "some question", - the question
+              "help": "this is some help text", -- additional information to elaborate on the question
+              "required": true, -- indicates if this question must be answered
+              "input_type": "string|boolean|date", -- the type of input the answer is given as
+              "sort": 2, -- order of appearance
+              "requires": 1, -- the question that requires a response before this question is answerable
+              "group": 1 -- the group this question belongs to. One group is displayed at a time
+            },
             ...
-        ]
-    },
-    "data": [
-        {
-            "id": 1,
-            "question": "What do you call your language?",
-            "helpText": "",
-            "input": "str",
-            "required": true,
-            "query": ""
-        },
-        ...
+          ]
+      },
+      ...
     ]
+}
 ```
 
 ### Field descriptions
