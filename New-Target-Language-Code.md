@@ -83,7 +83,6 @@ Using a 6 character code will allow the generation of statistically unique targe
 Once a questionnaire has been completed the following information should be collected and stored on the device within a single json file:
 
 * the answers to the questions
-* the questionnaire id
 * the generated target language code
 * a new UUID that will identify this particular request for a new target language code. e.g. the *completed* questionnaire and related information
 
@@ -91,7 +90,6 @@ Once a questionnaire has been completed the following information should be coll
 {
   "request_id": "0d41289b-736b-44d1-823e-37878026a876",
   "temp_code":"qaa-x-47eaa8",
-  "questionnaire_id": 1, -- the id of the questionnaire that was used
   "answers": [
     {
       "question_id": 1,
