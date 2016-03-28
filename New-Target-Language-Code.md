@@ -30,7 +30,7 @@ Sample data:
               "input_type": "string|boolean|date", -- the type of input the answer is given as
               "sort": 2, -- order of appearance
               "depends_on": 1, -- the question that requires a response before this question is answerable
-              "group": 1 -- the group this question belongs to. One group is displayed at a time
+              "page": 1 -- the page this question will be displayed on
             },
             ...
           ]
