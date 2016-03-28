@@ -26,13 +26,12 @@ Sample data:
         "questions": [
             {
               "id": 2,
-              "text": "some question", - the question
-              "help": "this is some help text", -- additional information to elaborate on the question
-              "required": true, -- indicates if this question must be answered
-              "input_type": "string|boolean|date", -- the type of input the answer is given as
-              "sort": 2, -- order of appearance
-              "depends_on": 1, -- the question that requires a response before this question is answerable
-              "page": 1 -- the page this question will be displayed on
+              "text": "some question",
+              "help": "this is some help text",
+              "required": true,
+              "input_type": "string|boolean|date",
+              "sort": 2,
+              "depends_on": 1
             },
             ...
           ]
@@ -43,16 +42,13 @@ Sample data:
 ```
 
 ### Field descriptions
-
-- `meta` - non-data info
-   - `order` - question `id`s sorted in the way it should be displayed
-- `data` - collection of questions to be displayed
-   - `id` - DB primary key according to translationDatabase
-   - `question` - Question string
-   - `helpText` - Info that may be helpful to user (optional)
-   - `input` - Type of user input interface
-   - `required` - Indicate whether user can skip this question
-   - `query` - DB command to execute based on user's answer (optional)
+- `id` - DB primary key according to translationDatabase
+- `text` - Question string
+- `help` - Info that may be helpful to user (optional)
+- `input_type` - Type of user input interface
+- `required` - Indicate whether user can skip this question
+- `sort` - The order in which the question appears
+- `depends_on` - Id of the question that must be answered before this one
 
 ## Language Code Generation
 If a user completes the questionnaire without identifying the target language then a new *temporary* target language code will be generated for them. These language codes will use the `qaa` prefix followed by the private use code `x` e.g. `qaa-x-`. After the `x` we will add the unique code to represent the target language.
