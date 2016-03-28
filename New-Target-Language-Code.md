@@ -140,3 +140,10 @@ A new catalog will be introduced to the API that will dynamically map temporary 
 * all newly mapped questionnaire results will be removed from the device data path.
 * all target translations using the old temporary language codes will be updated to use the new code
 * all questionnaire results will be removed from the target translations mentioned in the previous step
+
+## Presenting Questionnaire to Users
+
+* Users will be presented with one question at a time. The only exception is that questions which depend on another question will be displayed on the same page.
+* Questions that depend on another question will be disabled until the dependency has been answered
+* Each time a page of questions have been answered the app will attempt to identify and suggest which language the user is looking for.
+* If at any time the user accepts a suggested language the questionnaire will abort and the chosen language will be used.
