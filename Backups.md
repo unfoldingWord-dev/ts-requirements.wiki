@@ -37,6 +37,16 @@ Users may also manually perform backups on one or more [[Target Translation]]s.
 In certain situations a backup may become orphaned. When this happens it should be renamed to avoid losing valuable translation information.
 
 To properly orphan a backup simply place a timestamp on the end of the file name just before the extension:
+
 ```
 <target translation id>.yyyy-MM-dd_HH.mm.ss.tstudio
+```
+
+##Conflicting Backups
+In certain situations the application may need to generate a backup that would conflict with either existing or future backups. In such cases a "conflicting backup" should be created.
+
+To properly create a conflicting backup insert a timestamp and  `conflict` between the file name and the file extension:
+
+```
+<target translation id>.yyyy-MM-dd_HH.mm.ss.conflict.tstudio
 ```
