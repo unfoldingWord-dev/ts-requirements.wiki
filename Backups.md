@@ -1,3 +1,4 @@
+#Automatic Backups
 Backups should run regularly across all [Target Translations](https://github.com/unfoldingWord-dev/ts-requirements/wiki/ts.Translator.TargetTranslation) no matter where the user is at in the app in order to ensure user data is safe.
 
 * **Backup Interval**: 10 minutes
