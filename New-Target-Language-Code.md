@@ -97,7 +97,7 @@ Once a questionnaire has been completed the following information should be coll
   "answers": [
     {
       "question_id": 1,
-      "answer": "some answer"
+      "text": "some answer"
     },
     ...
   ]
