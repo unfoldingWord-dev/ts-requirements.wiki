@@ -1,5 +1,7 @@
 This page contains a draft of future versions of the [translationStudio API](https://api.unfoldingword.org/README.html#translationstudio-v2).
 
+> TODO: the catalog needs to be updated to use json-ld.
+
 ###These drafts are proposals and should not be relied upon in development... Yet
 
 > All timestamps are numbers in the form `yyyymmddhhmmss`
