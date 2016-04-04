@@ -18,7 +18,6 @@ For an alternate version see http://jsoneditoronline.org/?id=23c65f3e7f5150fe5d2
   "projects": [
     {
       "slug": "gen",
-      "desc": "",
       "icon": "https://api.unfoldingword.org/ts/jpg/3/gen/icon.jpg",
       "sort": 1,
       "format": "usfm",
@@ -81,6 +80,11 @@ For an alternate version see http://jsoneditoronline.org/?id=23c65f3e7f5150fe5d2
                   "slug": "ta",
                   "mod": 20151222120130,
                   "link": "https://api.unfoldingword.org/ts/txt/3/gen/en/translation_academy.json"
+                },
+                {
+                  "slug": "chunks",
+                  "mod": 20151222120130,
+                  "link": "https://api.unfoldingword.org/bible/txt/1/gen/chunks.json"
                 }
               ]
             },
