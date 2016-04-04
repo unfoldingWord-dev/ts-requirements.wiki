@@ -1,5 +1,3 @@
-******This page is under construction******
-
 This page describes the processes around creating a new target language code in translationStudio. For an overview of the entire process please see the [Google Doc](https://docs.google.com/document/d/139IdvveCE2-zjal9smsJAt4GUA1HhavFfZRJ32u5IE4).
 
 ## Questionnaire API
