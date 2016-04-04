@@ -119,18 +119,22 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=d463356a5d61f8c10
     {
       "slug": "front",
       "sort": 1,
-      "title": "", -- this could possibly be the project title, which would technically duplicate data but would be convenient
-      "ref": "", -- this could possibly be the project description, which would technically duplicate data but would be convenient
       "frames": [
         {
-          "slug": "01",
+          "slug": "title",
           "sort": 1,
+          "img": "",
+          "text": "Open Bible Stories"
+        },
+        {
+          "slug": "01",
+          "sort": 2,
           "img": "",
           "text": "unfoldingWord | OPEN BIBLE STOREIS\nan unrestricted visual mini-Bible in any language\nhttp://openbiblestories.com\nOpen Bible Stories, English, v. 3.1\nCreated by Distant Shores Media (http://distantshores.org) and the Door43 world missions community (http://door43.org)."
         },
         {
           "slug": "02",
-          "sort": 2,
+          "sort": 3,
           "img": "",
           "text": "Checking level 3\nfind out more at https://unfoldingWord.org/quality"
         },
@@ -140,12 +144,22 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=d463356a5d61f8c10
     {
       "slug": "01",
       "sort": 2,
-      "title": "1. The Creation", -- raw text (no markup)
-      "ref": "A Bible story from: Genesis 1-2", -- raw text (no markup)
       "frames": [
         {
-          "slug": "01",
+          "slug": "title",
           "sort": 1,
+          "img": "",
+          "text": "1. The Creation"
+        },
+        {
+          "slug": "reference",
+          "sort": 2,
+          "img": "",
+          "text": "A Bible story from: Genesis 1-2"
+        },
+        {
+          "slug": "01",
+          "sort": 3,
           "img": "https://api.unfoldingword.org/obs/jpg/1/en/360px/obs-en-01-01.jpg",
           "text": "This is how the beginning of everything happened. God created the universe and everything in it in six days. After God created the earth it was dark and empty, and nothing had been formed in it. But God’s Spirit was there over the water."
         },
@@ -156,8 +170,6 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=d463356a5d61f8c10
     {
       "slug": "back",
       "sort": 52,
-      "title": "",
-      "ref": "",
       "frames": [
         {
           "slug": "01",
