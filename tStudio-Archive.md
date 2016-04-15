@@ -19,7 +19,7 @@ This archive format is used to transfer target translations and (optionally) sou
    |-library.sqlite3
 ```
 
-Each of the target translation directories in the structure above follow the structure defined in [[ts.Translator#translation-project-folder-structure]]. These directories can be copied directly into the archive without any change.
+Each of the target translation directories in the structure above follow the structure defined in [[Target Translation#folder-structure]]. These directories can be copied directly into the archive without any change.
 
 The `libary.sqlite3` file is exported from [[ts.Library]].
 
