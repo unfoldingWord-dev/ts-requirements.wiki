@@ -54,11 +54,7 @@ Within the Target Translation directory is a `.git` directory, a `manifest.json`
 Within each chapter directory are files for each chunk of translated text.
 
 ##Publishing
-When a Target Translation is ready to be published a new tag should be added to the repo titled in the following format:
-```
-R2P=yyyy-MM-dd_HH.mm.ss
-```
-The tag above should be added during the publishing process and before being pushed to the server. If `HEAD` has already been tagged as published do not create a new tag. The date should be set using the `UTC` time zone.
+For details about publishing please see [[Publishing]].
 
 ##targetTranslation ID guidelines
 The Target Translation ID's are primarily used to create unique folder names for translations on the disk. This is also the name of the online repository for that translation.
