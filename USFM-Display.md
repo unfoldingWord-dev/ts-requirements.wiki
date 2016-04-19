@@ -1,10 +1,5 @@
 This page will demonstrate how each USFM marker should be displayed across our software.
 
-
-## Speaker Markers  \sp
-
-Regular font - not italics - left align - 25% reduced in size
-
 ## file identification name  \id
 (\id JOB Unlocked Literal Bible)
 
@@ -49,6 +44,7 @@ Regular font - not italics - left align - 25% reduced in size
 
 ##  speaker  \sp
 (\sp Bildad the Shuhite speaks)
+Regular font - not italics - left align - 25% reduced in size
 
 ## chunk divider  \s5
 (\s5)
