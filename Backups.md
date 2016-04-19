@@ -52,4 +52,4 @@ To properly create a conflicting backup insert a timestamp and  `conflict` betwe
 ```
 
 ##Online Backups
-Online backups operate very similarly to [[Publishing]]. The only difference is the lack of tagging and the user does not have to a stepped workflow before backing up.
+Online backups operate almost exactly as in [[Publishing]]. The only difference is the lack of tagging and the user does not go through a stepped workflow before backing up.
