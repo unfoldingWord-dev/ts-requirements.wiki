@@ -50,3 +50,6 @@ To properly create a conflicting backup insert a timestamp and  `conflict` betwe
 ```
 <target translation id>.yyyy-MM-dd_HH.mm.ss.conflict.tstudio
 ```
+
+##Online Backups
+Online backups operate very similarly to [[Publishing]]. The only difference is the lack of tagging and the user does not have to a stepped workflow before backing up.
