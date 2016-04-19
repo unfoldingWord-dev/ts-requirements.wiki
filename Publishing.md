@@ -42,3 +42,5 @@ The tag above should be added before being pushed to the server. If `HEAD` has a
 
 > NOTE: you must manually push the tags to the server separate from pushing the code. e.g. `git push origin --tags` 
 
+## Online Backups
+For details about backups see [[Backups]].
