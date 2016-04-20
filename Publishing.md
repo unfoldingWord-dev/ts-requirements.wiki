@@ -20,7 +20,8 @@ In this step the user will have the option to upload their Target Translation to
 
 Uploading is a little more tricky because it is possible there are changes on the server that are not present on the user's device. The app must be able to handle merge conflicts found by pulling down changes from the server and allow the user to handle them appropriately before continuing to upload. Follow the below steps in order when performing an upload
 
-1. Pull down changes from the server. This will also indicate if we are not authenticated or the repository does not exist
+1. Create a new branch `backup-master` (replace if it already exists)
+2. Pull down changes from the server into `master`. This will also indicate if we are not authenticated or the repository does not exist
 2. Register SSH keys if authentication failed
 3. Create repository if it does not exist
 4. If there were *no* merge conflicts then tag the Target Translation and push to the server
@@ -29,10 +30,20 @@ Uploading is a little more tricky because it is possible there are changes on th
 ### Merge Conflicts
 When a merge conflict occurs after pulling down changes from the server the user should be presented with the following options:
 
-* **Review Conflicts** - this abort the entire publishing workflow and take them back to the review mode where they can view the merge conflicts
-* **Keep Server Changes** - this will favor the changes on the server and handle the merge conflcits automatically before continuing to tag and push to the server
+* **Review Conflicts** - this aborts the entire publishing workflow and take them back to the review mode where they can view the merge conflicts
+* **Keep Server Changes** - this will favor the changes on the server and handle the merge conflicts automatically before continuing to tag and push to the server
 * **Keep Local Changes** - this will favor the user's local changes and handle the merge conflicts automatically before continuing to tag and push to the server
 * **Cancel** - this will roll back the merge that resulted from the pull request and return them to the publishing step (they may still want to use one of the other publishing methods).
+
+In every option above except for "Review Conflicts" the `master` branch will need a hard reset from the `backup-master` branch. This rolls back the changes made during the pull request.
+
+```
+git reset --hard backup-master
+```
+
+If the chosen option provides a merge strategy we will restart the publish starting with creating the backup branch as shown above in the **Publish** section. However, this time we will provide the pull request with the selected merge strategy so that git knows who's changes to keep: theirs (the server), or ours (local changes).
+
+The manifest.json will need to be merged manually according to rules outlined in [[Importing a Target Translation]] for merging two target translations. You'll need a version of the manifest from the server as well as locally.
 
 ### Tagging Target Translations
 When a Target Translation is ready to be uploaded a new tag should be added to the repo titled in the following format:
