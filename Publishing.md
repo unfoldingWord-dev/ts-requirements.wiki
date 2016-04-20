@@ -30,7 +30,8 @@ Uploading is a little more tricky because it is possible there are changes on th
 When a merge conflict occurs after pulling down changes from the server the user should be presented with the following options:
 
 * **Review Conflicts** - this abort the entire publishing workflow and take them back to the review mode where they can view the merge conflicts
-* **Prefer Local Changes** - this will favor the user's local changes and handle the merge conflicts automatically before continuing to tag and push to the server
+* **Keep Server Changes** - this will favor the changes on the server and handle the merge conflcits automatically before continuing to tag and push to the server
+* **Keep Local Changes** - this will favor the user's local changes and handle the merge conflicts automatically before continuing to tag and push to the server
 * **Cancel** - this will roll back the merge that resulted from the pull request and return them to the publishing step (they may still want to use one of the other publishing methods).
 
 ### Tagging Target Translations
