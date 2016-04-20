@@ -61,6 +61,8 @@ The Target Translation ID's are primarily used to create unique folder names for
 
 > NOTE: All id's are lowercase.
 
+> TODO: We are no longer certain if all id's are lowercase. Some language codes may have uppercase characters.
+
 An ID *must* have three components delimited by underscores `_` in the given order:
 * source language code
 * project slug
