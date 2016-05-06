@@ -9,6 +9,8 @@ Users are not required to complete all chunks in order to proceed with publishin
 ### Merge Conflicts
 Users are required to resolve all merge conflicts before proceeding with publishing. If the app detects that a chunk contains a merge conflict (it will contain the merge conflict code added by git) that chunk will be flagged as containing a conflict and the user will not be allowed to proceed to the next step even if they scroll all the way down to click on the "next" button.
 
+For more details about merge conflicts see [[Importing a Target Translation#merge-conflicts]].
+
 ## Add Contributors
 In this step the user will have the opportunity to add additional contributors to the Target Translation. The `full_name` of the current profile will be automatically added as a contributor to the Target Translation. Contributors may be added, edited, or removed during this step.
 
