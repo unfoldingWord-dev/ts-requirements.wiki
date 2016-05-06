@@ -49,6 +49,10 @@ Resolving merge conflicts will be handled in the ui. Therefore, merge conflicts 
 
 > NOTE: users should not be allowed to continue editing a chunk in a target translation if that chunk has outstanding merge conflicts. This only applies once the ui has been updated to render conflicts in nice way. Until then users need to resolve conflicts by manually removing the conflict code and necessary text.
 
+It is important to retain the merge conflict code as shown above for several reasons:
+* it provides a way for the app to programatically identify and render merge conflicts
+* it keeps the merge conflict information within the source so that it will not be lost when sending the translation to another device.
+
 For reverting to a previous commit see [[Chunk History]].
 
 ##tStudio Archive
