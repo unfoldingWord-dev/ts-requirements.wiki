@@ -22,7 +22,7 @@ This is very similar to the DokuWiki link format except it does not support link
 Key points regarding the structure of wiki styled links and their order of appearence:
 * `language` the language of the linked content
 * `type` the data type of the linked content
-* `sub-type(s) (optional)` any number of strings may be inserted with appropriate delimiting
+* `sub-type(s) (optional)` any number of strings may be inserted with appropriate delimiting.
 * `reference (optional)` ends the link and provides the chapter-reference/frame reference
 
 A reference must be either a single integer or two integers separated with a hyphen.
@@ -36,6 +36,8 @@ Links that are titled should only be used when referencing external content. Int
 
 ##Link Types
 When creating a wiki styled link you must use a valid link type otherwise you link will not work correctly. Below are a list of valid link types and how they should be handled.
+
+> THOUGHT: it might be nice to unify this with the types we specify in [[Target Translation#types]]
 
 ###tw
 A translationWord link has a single sub-type and no reference. The sub-type should be the slug of the translationWord you are linking to.
