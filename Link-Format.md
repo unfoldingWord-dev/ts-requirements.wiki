@@ -37,7 +37,7 @@ Links that are titled should only be used when referencing external content. Int
 ##Link Types
 When creating a wiki styled link you must use a valid link type otherwise you link will not work correctly. Below are a list of valid link types and how they should be handled.
 
-> THOUGHT: it might be nice to unify this with the types we specify in [[Target Translation#types]]. This would make it a lot easier to manage links since the types defined for target translations are more generic than what is defined below.
+> THOUGHT: it might be nice to unify this with the types we specify in [[Target Translation#types]]. This would make it a lot easier to manage links since the types defined for target translations are more generic than what is defined below. It would also keep linking consistent with how we identify resources.
 
 ###tw
 A translationWord link has a single sub-type and no reference. The sub-type should be the slug of the translationWord you are linking to.
