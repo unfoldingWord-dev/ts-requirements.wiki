@@ -11,103 +11,285 @@ This page contains a draft of future versions of the [translationStudio API](htt
 
 The project indicates in what format the source translation exists: [markdown] or [USFM](http://paratext.org/about/usfm).
 
-You can edit this draft at http://www.jsoneditoronline.org/?id=b6377dd0ce7f9a0fd7cffd1babb7deab.
-For an alternate version see http://jsoneditoronline.org/?id=23c65f3e7f5150fe5d23171a0dc4f63c.
+The old draft is at http://www.jsoneditoronline.org/?id=b6377dd0ce7f9a0fd7cffd1babb7deab.
+The current draft is at  http://jsoneditoronline.org/?id=23c65f3e7f5150fe5d23171a0dc4f63c.
 ```
 {
-  "projects": [
+  "languages": [
     {
-      "slug": "gen",
-      "icon": "https://api.unfoldingword.org/ts/jpg/3/gen/icon.jpg",
-      "sort": 1,
-      "format": "usfm",
-      "categories": [
-        "bible-ot"
-      ],
-      "catalogs": [
+      "slug": "en",
+      "name": "English",
+      "dir": "ltr",
+      "projects": [
         {
-           "slug": "chunks",
-           "mod": 20151222120130,
-           "link": "https://api.unfoldingword.org/bible/txt/1/gen/chunks.json"
-         }
-      ],
-      "languages": [
-        {
-          "name": "English",
-          "dir": "ltr",
-          "slug": "en",
-          "project_translation": {
-            "name": "Genesis",
-            "desc": "",
-            "category_labels": {
-              "bible-ot": "Bible: OT"
-            }
-          },
+          "name": "Genesis",
+          "desc": "",
+          "slug": "gen",
+          "icon": "https://api.unfoldingword.org/ts/jpg/3/gen/icon.jpg",
+          "sort": 1,
+          "categories": [
+            "bible-ot"
+          ],
           "resources": [
             {
               "name": "Unlocked Literal Bible",
               "slug": "ulb",
+              "type": "text",
               "status": {
-                "checking_ent": "Wycliffe Associates",
-                "checking_lvl": "3",
-                "comments": "Original source text.",
-                "contributors": "Wycliffe Associates",
+                "is_translatable": true,
+                "checking_entity": [
+                  "Wycliffe Associates"
+                ],
+                "checking_level": "3",
+                "comments": "",
+                "contributors": [
+                  "Wycliffe Associates"
+                ],
                 "pub_date": "2015-12-17",
-                "src_text": "en",
+                "license": "CC BY-SA",
+                "checks_performed": [
+                  "keyword",
+                  "metaphor",
+                  "etc..."
+                ],
+                "src_lang": "en",
                 "src_ver": "3",
                 "ver": "3"
               },
-              "catalogs": [
-                {
-                  "slug": "src",
+              "formats": {
+                "usfm": {
                   "mod": 20151222120130,
-                  "link": "https://api.unfoldingword.org/ts/txt/3/gen/en/ulb/source.json"
+                  "url": "https://api.unfoldingword.org/ts/txt/3/gen/en/ulb/text.usfm"
                 },
-                {
-                  "slug": "tn",
+                "osis": {
                   "mod": 20151222120130,
-                  "link": "https://api.unfoldingword.org/ts/txt/3/gen/en/notes.json"
+                  "url": "some link"
                 },
-               {
-                  "slug": "cq",
+                "pdf": {
                   "mod": 20151222120130,
-                  "link": "https://api.unfoldingword.org/ts/txt/3/gen/en/questions.json"
+                  "url": "some link"
                 },
-                {
-                  "slug": "tw",
+                "etc...": {
                   "mod": 20151222120130,
-                  "link": "https://api.unfoldingword.org/ts/txt/3/bible/en/words.json"
-                },
-                {
-                  "slug": "tw-map",
-                  "mod": 20151222120130,
-                  "link": "https://api.unfoldingword.org/ts/txt/3/gen/en/words_map.json"
-                },
-                {
-                  "slug": "ta",
-                  "mod": 20151222120130,
-                  "link": "https://api.unfoldingword.org/ts/txt/3/gen/en/translation_academy.json"
+                  "url": "some link"
                 }
-              ]
+              }
             },
-            ...
+            {
+              "name": "Unlocked Dynamic Bible",
+              "slug": "udb",
+              "type": "text",
+              "status": {
+                "is_translatable": false,
+                "checking_entity": [
+                  "Wycliffe Associates"
+                ],
+                "checking_level": "3",
+                "comments": "",
+                "contributors": [
+                  "Wycliffe Associates"
+                ],
+                "pub_date": "2015-12-17",
+                "license": "CC BY-SA",
+                "checks_performed": [
+                  "keyword",
+                  "metaphor",
+                  "etc..."
+                ],
+                "src_lang": "en",
+                "src_ver": "3",
+                "ver": "3"
+              },
+              "formats": {
+                "usfm": {
+                  "mod": 20151222120130,
+                  "url": "https://api.unfoldingword.org/ts/txt/3/gen/en/udb/text.usfm"
+                },
+                "osis": {
+                  "mod": 20151222120130,
+                  "url": "some link"
+                },
+                "pdf": {
+                  "mod": 20151222120130,
+                  "url": "some link"
+                },
+                "etc...": {
+                  "mod": 20151222120130,
+                  "url": "some link"
+                }
+              }
+            },
+            {
+              "name": "translationNotes",
+              "slug": "tn",
+              "type": "tn",
+              "status": {
+                "is_translatable": false,
+                "checking_entity": [
+                  "Wycliffe Associates"
+                ],
+                "checking_level": "3",
+                "comments": "",
+                "contributors": [
+                  "Wycliffe Associates"
+                ],
+                "pub_date": "2015-12-17",
+                "license": "CC BY-SA",
+                "checks_performed": [
+                  "keyword",
+                  "metaphor",
+                  "etc..."
+                ],
+                "src_lang": "en",
+                "src_ver": "3",
+                "ver": "3"
+              },
+              "formats": {
+                "json": {
+                  "mod": 20151222120130,
+                  "url": "https://api.unfoldingword.org/ts/txt/3/gen/en/notes.json"
+                }
+              }
+            },
+            {
+              "name": "translationQuestions",
+              "slug": "tq",
+              "type": "tq",
+              "status": {
+                "is_translatable": false,
+                "checking_entity": [
+                  "Wycliffe Associates"
+                ],
+                "checking_level": "3",
+                "comments": "",
+                "contributors": [
+                  "Wycliffe Associates"
+                ],
+                "pub_date": "2015-12-17",
+                "license": "CC BY-SA",
+                "checks_performed": [
+                  "keyword",
+                  "metaphor",
+                  "etc..."
+                ],
+                "src_lang": "en",
+                "src_ver": "3",
+                "ver": "3"
+              },
+              "formats": {
+                "json": {
+                  "mod": 20151222120130,
+                  "url": "https://api.unfoldingword.org/ts/txt/3/gen/en/questions.json"
+                }
+              }
+            },
+            {
+              "name": "translationWords",
+              "slug": "tw",
+              "type": "tw",
+              "status": {
+                "is_translatable": false,
+                "checking_entity": [
+                  "Wycliffe Associates"
+                ],
+                "checking_level": "3",
+                "comments": "",
+                "contributors": [
+                  "Wycliffe Associates"
+                ],
+                "pub_date": "2015-12-17",
+                "license": "CC BY-SA",
+                "checks_performed": [
+                  "keyword",
+                  "metaphor",
+                  "etc..."
+                ],
+                "src_lang": "en",
+                "src_ver": "3",
+                "ver": "3"
+              },
+              "formats": {
+                "json": {
+                  "mod": 20151222120130,
+                  "url": "https://api.unfoldingword.org/ts/txt/3/bible/en/words.json"
+                }
+              }
+            },
+            {
+              "name": "translationWords Map",
+              "slug": "tw-map",
+              "type": "tw-map",
+              "status": {
+                "is_translatable": false,
+                "checking_entity": [
+                  "Wycliffe Associates"
+                ],
+                "checking_level": "3",
+                "comments": "",
+                "contributors": [
+                  "Wycliffe Associates"
+                ],
+                "pub_date": "2015-12-17",
+                "license": "CC BY-SA",
+                "checks_performed": [
+                  "keyword",
+                  "metaphor",
+                  "etc..."
+                ],
+                "src_lang": "en",
+                "src_ver": "3",
+                "ver": "3"
+              },
+              "formats": {
+                "json": {
+                  "mod": 20151222120130,
+                  "url": "https://api.unfoldingword.org/ts/txt/3/gen/en/words_map.json"
+                }
+              }
+            },
+            {
+              "name": "translationAcademy",
+              "slug": "ta",
+              "type": "ta",
+              "status": {
+                "is_translatable": false,
+                "checking_entity": [
+                  "Wycliffe Associates"
+                ],
+                "checking_level": "3",
+                "comments": "",
+                "contributors": [
+                  "Wycliffe Associates"
+                ],
+                "pub_date": "2015-12-17",
+                "license": "CC BY-SA",
+                "checks_performed": [
+                  "keyword",
+                  "metaphor",
+                  "etc..."
+                ],
+                "src_lang": "en",
+                "src_ver": "3",
+                "ver": "3"
+              },
+              "formats": {
+                "json": {
+                  "mod": 20151222120130,
+                  "url": "https://api.unfoldingword.org/ts/txt/3/gen/en/translation_academy.json"
+                }
+              }
+            }
           ]
-        },
-        ...
-      ]
-    },
-    ...
-  ],
-  "catalogs": [ -- a list of global catalogs
-    {
-      "slug": "langnames",
-      "mod": 20151222120130,
-      "link": "http://td.unfoldingword.org/exports/langnames.json"
-    },
-    { -- this should probably be moved into the language so we can localize them
-      "slug": "new-language-questions",
-      "mod": 20151222120130,
-      "link": "http://td.unfoldingword.org/api/new-language-questions"
+        }
+      ],
+      "check_labels": {
+        "keyword": "Keyword",
+        "metaphor": "Metaphor"
+      },
+      "category_labels": {
+        "bible-ot": "Bible: OT",
+        "bible-nt": "Bible: NT"
+      }
     }
   ]
 }
