@@ -87,6 +87,8 @@ Example:
 * `tq` - A translationQuestion translation.
 * `ta` - A translationAcademy translation.
 
+> NOTE: we may need to change the above types. Technically tn, tw, tq, and ta are slugs. Types should probably refer to how the content is structured rather than what it actually is. This will help in the api v3 spec as well since we have type and slug fields in a resource. 
+
 ####Project Slug for `tw` translations
 Since tW's are translated independent from a traditional project each tW catalog provides a project slug that is used instead.
 
