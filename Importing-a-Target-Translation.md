@@ -70,14 +70,14 @@ The following steps should be taken when importing this format:
 ##USFM
 USFM can be imported or restored according to the user's preference.
 
-A USFM import consists of a single `.usfm` file representing a single book. USFM documentation can be found at [paratext.org](http://paratext.org/about/usfm#usfmDocumentation)
+The input must be a single `.usfm` file representing a single book or section of a single book. USFM documentation can be found at [paratext.org](http://paratext.org/about/usfm#usfmDocumentation)
 
-Files should be parsed as USFM. If at any point an error occurs due to invalid syntax the import should fail.
+If at any point an error occurs due to invalid syntax the import/restore should fail.
 
-When files are imported, the verses should be chunked according to the `chunks.json` files at https://api.unfoldingword.org/bible/txt/1/ for each book.
+The input should be split (chunked) at the appropriate verses according to the `chunks.json` file at `https://api.unfoldingword.org/bible/txt/1/[book]/chunks.json`. Chunks will be stored in files named after the first verse in that chunk and these files will be grouped into folders named after each chapter. See [[Target Translation]] for additional details about how to correctly structure the new Target Translation.
 
 ###Importing/Restoring
-By definition importing performs a git merge between two Target Translations (see Importing section above). Also, restoring requires a proper Target Translation. Therefore it is necessary to first prepare a new Target Translation from the USFM files in a temporary location before import/restore can occur.
+By definition importing performs a git merge between two Target Translations (see Importing section above). Also, restoring requires a proper Target Translation. Therefore **it is necessary to first prepare a new Target Translation from the USFM files in a temporary location before import/restore can occur**.
 
 ###Required Information
 The USFM file must contain the following information for a successful import
