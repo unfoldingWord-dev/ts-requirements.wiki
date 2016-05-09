@@ -68,18 +68,22 @@ The following steps should be taken when importing this format:
 4. If this is an *import* follow the steps to import a Target Translation, otherwise if this is a *restore* follow the steps to restore a target translation.
 
 ##USFM
-USFM can only be *imported* **not** *restored*.
+USFM can only be imported restored or restored according to the user's preference.
 
-A USFM import can consist of a single file or a zipball containing many files each representing a single book. USFM documentation can be found at [paratext.org](http://paratext.org/about/usfm#usfmDocumentation)
+A USFM import consists of a single `.usfm` file representing a single book. USFM documentation can be found at [paratext.org](http://paratext.org/about/usfm#usfmDocumentation)
 
-Files should be parsed as a normal USFM file. If at any point an error occurs due to invalid syntax the import should fail.
+Files should be parsed as USFM. If at any point an error occurs due to invalid syntax the import should fail.
 
 When files are imported, the verses should be chunked according to the `chunks.json` files at https://api.unfoldingword.org/bible/txt/1/ for each book.
 
+###Importing/Restoring
+By definition importing performs a git merge between two Target Translations (see Importing section above). Also, restoring requires a proper Target Translation. Therefore it is necessary to first prepare a new Target Translation from the USFM files in a temporary location before import/restore can occur.
+
 ###Required Information
-The USFM file must contian the following information for a successful import
+The USFM file must contain the following information for a successful import
 
 * The target language name or code
 * the project name or code
 
-Currently only `text` translations are supported for USFM imports (see [[Target Translation]] for details about translation types). When building a Target Translation from USFM the translation type should be assumed `text` and the resource slug should be `reg`.
+Currently only `text` translations are supported for USFM imports (see [[Target Translation]] for details about translation types). When building a Target Translation from USFM the translation type should be assumed `text` and the resource slug should be `reg` if a Bible project or `obs` if an Open Bible Stories project.
+
