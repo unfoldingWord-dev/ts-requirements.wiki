@@ -68,6 +68,8 @@ The following steps should be taken when importing this format:
 4. If this is an *import* follow the steps to import a Target Translation, otherwise if this is a *restore* follow the steps to restore a target translation.
 
 ##USFM
+> CAUTION: this section needs some review
+
 USFM can be imported or restored according to the user's preference.
 
 The input must be a single `.usfm` file representing a single book or section of a single book. USFM documentation can be found at [paratext.org](http://paratext.org/about/usfm#usfmDocumentation)
