@@ -27,7 +27,9 @@ Uploading is a little more tricky because it is possible there are changes on th
 2. Register SSH keys if authentication failed
 3. Create repository if it does not exist
 4. If there were *no* merge conflicts then tag the Target Translation and push to the server
-5. If there *were* merge conflicts then request user intervention
+5. If there *were* merge conflicts then:
+ 1. revert any conflicts that may have occurred in manifest.json
+ 2. request user intervention
 
 ### Merge Conflicts
 When a merge conflict occurs after pulling down changes from the server the user should be presented with the following options:
