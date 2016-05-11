@@ -31,6 +31,8 @@ Uploading is a little more tricky because it is possible there are changes on th
  1. revert any conflicts that may have occurred in manifest.json
  2. request user intervention
 
+> NOTE: we revert conflicts in the manifest to avoid corruption if the publish is aborted in an unusual manner. The correct version of the manifest.json will be retrieved during user intervention.
+
 ### Merge Conflicts
 When a merge conflict occurs after pulling down changes from the server the user should be presented with the following options:
 
