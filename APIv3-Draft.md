@@ -36,7 +36,7 @@ The current draft is at  http://jsoneditoronline.org/?id=23c65f3e7f5150fe5d23171
               "slug": "ulb",
               "type": "text",
               "status": {
-                "is_translatable": true,
+                "translate_mode": "all",
                 "checking_entity": [
                   "Wycliffe Associates"
                 ],
@@ -80,7 +80,7 @@ The current draft is at  http://jsoneditoronline.org/?id=23c65f3e7f5150fe5d23171
               "slug": "udb",
               "type": "text",
               "status": {
-                "is_translatable": false,
+                "translate_mode": "gl",
                 "checking_entity": [
                   "Wycliffe Associates"
                 ],
@@ -122,9 +122,9 @@ The current draft is at  http://jsoneditoronline.org/?id=23c65f3e7f5150fe5d23171
             {
               "name": "translationNotes",
               "slug": "tn",
-              "type": "tn",
+              "type": "help",
               "status": {
-                "is_translatable": false,
+                "translate_mode": "gl",
                 "checking_entity": [
                   "Wycliffe Associates"
                 ],
@@ -154,9 +154,9 @@ The current draft is at  http://jsoneditoronline.org/?id=23c65f3e7f5150fe5d23171
             {
               "name": "translationQuestions",
               "slug": "tq",
-              "type": "tq",
+              "type": "help",
               "status": {
-                "is_translatable": false,
+                "translate_mode": "gl",
                 "checking_entity": [
                   "Wycliffe Associates"
                 ],
@@ -186,9 +186,9 @@ The current draft is at  http://jsoneditoronline.org/?id=23c65f3e7f5150fe5d23171
             {
               "name": "translationWords",
               "slug": "tw",
-              "type": "tw",
+              "type": "dict",
               "status": {
-                "is_translatable": false,
+                "translate_mode": "gl",
                 "checking_entity": [
                   "Wycliffe Associates"
                 ],
@@ -218,9 +218,9 @@ The current draft is at  http://jsoneditoronline.org/?id=23c65f3e7f5150fe5d23171
             {
               "name": "translationWords Map",
               "slug": "tw-map",
-              "type": "tw-map",
+              "type": "ref",
               "status": {
-                "is_translatable": false,
+                "translate_mode": "gl",
                 "checking_entity": [
                   "Wycliffe Associates"
                 ],
@@ -252,7 +252,7 @@ The current draft is at  http://jsoneditoronline.org/?id=23c65f3e7f5150fe5d23171
               "slug": "ta",
               "type": "ta",
               "status": {
-                "is_translatable": false,
+                "translate_mode": "none",
                 "checking_entity": [
                   "Wycliffe Associates"
                 ],
