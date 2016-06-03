@@ -121,15 +121,26 @@ Example:
 
 > NOTE: in the future users may be allowed to change the target language of a translation. In this case the questionnaire results will be  removed from that target translation. They will **not** however be removed from the data path since other future translations may still use it.
 
+## Receiving Questionnaire Responses From Imported Target Translations
+If an imported target translation contains a `new_language.json` file that file should be copied into the data path and named with the temporary language code found inside the response. The temporary language should also be added to the index so the user can use it in other translations as well. In this way the new language requests may propagate to other devices for submission.
+ 
 ## Submitting Questionnaires
-The questionnaire results are saved in related target translations to ensure the appropriate information follows the translation wherever it may go, no matter who shares it, or who received it.
+Questionnaire results that are located in the data path should be submitted at a minimum in the following cases:
 
-Questionnaire results are finally submitted to the server as an extra step during the publishing of the target translation. An api endpoint will receive the new language information at which point administrators on the server will be able to verify the information.
+* When submitting a request to publish.
+* When backing up a target translation.
+* When checking for updates to the library.
+
+It is allowed to also submit questionnaire results while performing another action that requires the network, or to initiate a manual submission of results.
+
+The API endpoint will receive the new language information at which point administrators on the server will be able to verify the information.
+
+When a questionnaire has been successfully submitted to the server it should be updated to indicate that is has been submitted. Any target translation that uses that temporary language code should also have it's `new_language.json` updated in the same way. Also, any target translation that is imported and uses the language code should be updated.
 
 ### Endpoint
 
 ```
-TBD
+http://td.unfoldingword.org/api/questionnaire
 ```
 
 ## Cleaning up Questionnaire Results
