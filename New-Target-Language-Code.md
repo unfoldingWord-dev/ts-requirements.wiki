@@ -84,7 +84,8 @@ Once a questionnaire has been completed the following information should be coll
 * the answers to the questions
 * the generated target language code
 * a new UUID that will identify this particular request for a new target language code. e.g. the *completed* questionnaire and related information
-* the time when the results were submitted. Once submitted the results do not need to be submitted again.
+
+`submitted_on` indicates the time when the results were submitted. Once submitted the results do not need to be submitted again. This value should only be set after the results have been successfully submitted to the server.
 
 ```
 {
