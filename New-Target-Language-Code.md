@@ -84,6 +84,7 @@ Once a questionnaire has been completed the following information should be coll
 * the answers to the questions
 * the generated target language code
 * a new UUID that will identify this particular request for a new target language code. e.g. the *completed* questionnaire and related information
+* the time when the results were submitted. Once submitted the results do not need to be submitted again.
 
 ```
 {
@@ -92,6 +93,7 @@ Once a questionnaire has been completed the following information should be coll
   "questionnaire_id": 1,
   "app": "ts-android|ts-desktop|tr|td",
   "requester": "", -- name of the translator who completed the questionnaire
+  "submitted_on": yyyymmddhhmmss,
   "answers": [
     {
       "question_id": 1,
