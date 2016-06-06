@@ -138,7 +138,9 @@ It is allowed to also submit questionnaire results while performing another acti
 
 The API endpoint will receive the new language information at which point administrators on the server will be able to verify the information.
 
-When a questionnaire has been successfully submitted to the server it should be updated to indicate that is has been submitted. Any target translation that uses that temporary language code should also have it's `new_language.json` updated in the same way. Also, any target translation that is imported and uses the language code should be updated.
+When a questionnaire has been successfully submitted to the server it should be updated to indicate that is has been submitted by setting the value of `submitted_at` in the stored questionnaire response. Any target translation that uses that temporary language code should also have it's `new_language.json` updated in the same way. 
+
+If, at any time in the future, a target translation is imported who's language code matches one of the stored language codes it's `new_language.json` must also be updated as described above.
 
 ### Endpoint
 
