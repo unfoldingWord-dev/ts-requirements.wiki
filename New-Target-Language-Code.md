@@ -145,7 +145,7 @@ If, at any time in the future, a target translation is imported who's language c
 ### Endpoint
 
 ```
-http://td.unfoldingword.org/api/questionnaire
+http://td.unfoldingword.org/api/questionnaire/
 ```
 
 ## Cleaning up Questionnaire Results
