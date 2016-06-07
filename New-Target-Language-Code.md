@@ -127,7 +127,9 @@ Example:
 > NOTE: in the future users may be allowed to change the target language of a translation. In this case the questionnaire results will be  removed from that target translation. They will **not** however be removed from the data path since other future translations may still use it.
 
 ## Receiving Questionnaire Responses From Imported Target Translations
-If an imported target translation contains a `new_language.json` file that file should be copied into the data path and named with the temporary language code found inside the response. The temporary language should also be added to the index so the user can use it in other translations as well. In this way the new language requests may propagate to other devices for submission.
+If an imported target translation contains a `new_language.json` file that file should be copied into the data path and named with the temporary language code found inside the response. The temporary language should also be added to the db so the user can use it in other translations as well. In this way the new language requests may propagate to other devices for submission.
+
+> NOTE: the exception to this is if the temp language has been mapped to a real language. See Cleaning up Questionnaire Results
  
 ## Submitting Questionnaires
 Questionnaire results that are located in the data path should be submitted at a minimum in the following cases:
