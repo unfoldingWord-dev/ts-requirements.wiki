@@ -105,6 +105,8 @@ Once a questionnaire has been completed the following information should be coll
 }
 ```
 
+The temp language code will also be inserted into the `temp_target_language` table so the user can find it in the list of available languages next time they create a target translation.
+
 ## Storing Questionnaires
 Users may fill out the questionnaire multiple times. Therefore it is important that the device can hold several questionnaire results at a time.
 
