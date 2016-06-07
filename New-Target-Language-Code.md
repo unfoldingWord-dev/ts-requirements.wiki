@@ -9,7 +9,7 @@ When a new target language code is required users must first complete a question
 The questionnaire itself will be available on the server via an api. However, the latest version will commonly exist in data bundled in the app.
 
 ###Endpoint
-`http://td.unfoldingword.org/api/questionnaire`
+`http://td.unfoldingword.org/api/questionnaire/`
 
 You can edit this draft at http://www.jsoneditoronline.org/?id=27ff9243200aaee0552729c5ee05df5f.
 
