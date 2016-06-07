@@ -142,18 +142,20 @@ When a questionnaire has been successfully submitted to the server it should be 
 
 If, at any time in the future, a target translation is imported who's language code matches one of the stored language codes it's `new_language.json` must also be updated as described above.
 
-### Endpoint
+#### Endpoint
 
 ```
 http://td.unfoldingword.org/api/questionnaire/
 ```
 
 ## Cleaning up Questionnaire Results
-A new catalog will be introduced to the API that will dynamically map temporary languages codes to the real ones. When an update comes down from the api the following operations will be performed:
+A new catalog `http://td.unfoldingword.org/api/templanguages/assignment/changed/` will be introduced to the API that will dynamically map temporary language codes to the real ones. When an update comes down from the api the following operations will be performed:
 
 * all newly mapped questionnaire results will be removed from the device data path.
 * all target translations using the old temporary language codes will be updated to use the new code
 * all questionnaire results will be removed from the target translations mentioned in the previous step
+
+In addition, the last two operations should be performed whenever a target translation is imported in the future.
 
 ## Presenting Questionnaire to Users
 
