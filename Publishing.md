@@ -52,10 +52,16 @@ If the chosen option provides a merge strategy we will restart the publish start
 The manifest.json will need to be merged manually according to rules outlined in [[Importing a Target Translation]] for merging two target translations. You'll need a version of the manifest from the server as well as locally.
 
 ### Tagging Target Translations
-When a Target Translation is ready to be uploaded a new tag should be added to the repo titled in the following format:
+When a Target Translation is ready to be uploaded a new annotated tag should be added to the repo titled in the following format:
 ```
 R2P/yyyy-MM-dd/HH.mm.ss
 ```
+
+With the annotation:
+```
+Request to publish: [target translation id] by [gogs user name]
+```
+
 The tag above should be added before being pushed to the server. If `HEAD` has already been tagged as published do not create a new tag. The date should be set using the `UTC` time zone. 
 
 > NOTE: you must manually push the tags to the server separate from pushing the code. e.g. `git push origin --tags` 
