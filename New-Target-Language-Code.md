@@ -58,7 +58,7 @@ Sample data:
 - `sort` - The order in which the question appears
 - `depends_on` - Id of the question that must be answered before this one
 
-The `data_field` indicate certain properties that may be defined in the answer to a question. For example `ln` (language name) can be determined from the answer of question `0`,
+The `data_field` indicates certain properties that may be defined in the answer to a question. For example `ln` (language name) can be determined from the answer of question `0`,
 
 ## Language Code Generation
 If a user completes the questionnaire without identifying the target language then a new *temporary* target language code will be generated for them. These language codes will use the `qaa` prefix followed by the private use code `x` e.g. `qaa-x-`. After the `x` we will add the unique code to represent the target language.
