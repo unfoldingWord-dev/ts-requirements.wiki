@@ -18,28 +18,34 @@ You can edit this draft at http://www.jsoneditoronline.org/?id=27ff9243200aaee05
 Sample data:
 ```
 {
-  "languages":[
-      {
-        "name":"English",
-        "dir": "ltr",
-        "slug": "en",
-        "questionnaire_id": 1,
-        "data_fields":
-        "questions": [
-            {
-              "id": 2,
-              "text": "some question",
-              "help": "this is some help text",
-              "required": true,
-              "input_type": "string|boolean|date",
-              "sort": 2,
-              "depends_on": 1
-            },
-            ...
-          ]
+  "languages": [
+    {
+      "name": "English",
+      "dir": "ltr",
+      "slug": "en",
+      "questionnaire_id": 1,
+      "data_fields": {
+        "ln": 0,
+        "cc": 4,
+        "ld": 3
       },
-      ...
-    ]
+      "language_data": {
+        "ln": 0,
+        "ld": 3
+      },
+      "questions": [
+        {
+          "id": 2,
+          "text": "some question",
+          "help": "this is some help text",
+          "required": true,
+          "input_type": "string|boolean|date",
+          "sort": 2,
+          "depends_on": 1
+        }
+      ]
+    }
+  ]
 }
 ```
 
@@ -51,6 +57,8 @@ Sample data:
 - `required` - Indicate whether user can skip this question
 - `sort` - The order in which the question appears
 - `depends_on` - Id of the question that must be answered before this one
+
+The `data_field` indicate certain properties that may be defined in the answer to a question. For example `ln` (language name) can be determined from the answer of question `0`,
 
 ## Language Code Generation
 If a user completes the questionnaire without identifying the target language then a new *temporary* target language code will be generated for them. These language codes will use the `qaa` prefix followed by the private use code `x` e.g. `qaa-x-`. After the `x` we will add the unique code to represent the target language.
