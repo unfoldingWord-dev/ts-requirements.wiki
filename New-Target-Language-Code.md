@@ -1,3 +1,5 @@
+> NOTE: for the most part the questionnaire used to collect information about a new language is generic enough to be used for other things with little change to the implementation. This is by design in order to be as forward compatible as possible.
+
 This page describes the processes around creating a new target language code in translationStudio. For an overview of the entire process please see the [Google Doc](https://docs.google.com/document/d/139IdvveCE2-zjal9smsJAt4GUA1HhavFfZRJ32u5IE4).
 
 ## Questionnaire API
@@ -22,6 +24,7 @@ Sample data:
         "dir": "ltr",
         "slug": "en",
         "questionnaire_id": 1,
+        "data_fields":
         "questions": [
             {
               "id": 2,
@@ -91,6 +94,9 @@ Once a questionnaire has been completed the following information should be coll
 {
   "request_id": "0d41289b-736b-44d1-823e-37878026a876",
   "temp_code":"qaa-x-47eaa8",
+  "ln": "language name",
+  "ld": "ltr", -- language direction
+  "lr": "language region",
   "questionnaire_id": 1,
   "app": "ts-android|ts-desktop|tr|td",
   "requester": "", -- name of the translator who completed the questionnaire
