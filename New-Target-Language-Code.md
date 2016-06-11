@@ -95,6 +95,7 @@ Once a questionnaire has been completed the following information should be coll
 * the answers to the questions
 * the generated target language code
 * a new UUID that will identify this particular request for a new target language code. e.g. the *completed* questionnaire and related information
+* the data_fields from the questionnaire so other devices can infer properties of the language from the answers.
 
 `submitted_at` indicates the time when the results were submitted. Once submitted the results do not need to be submitted again. This value should only be set after the results have been successfully submitted to the server.
 
@@ -102,9 +103,11 @@ Once a questionnaire has been completed the following information should be coll
 {
   "request_id": "0d41289b-736b-44d1-823e-37878026a876",
   "temp_code":"qaa-x-47eaa8",
-  "ln": "language name",
-  "ld": "ltr", -- language direction
-  "lr": "language region",
+  "data_fields": {
+    "ln": 0,
+    "cc": 4,
+    "ld": 3
+  },
   "questionnaire_id": 1,
   "app": "ts-android|ts-desktop|tr|td",
   "requester": "", -- name of the translator who completed the questionnaire
