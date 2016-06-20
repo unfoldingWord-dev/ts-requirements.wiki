@@ -97,7 +97,7 @@ Once a questionnaire has been completed the following information should be coll
 * a new UUID that will identify this particular request for a new target language code. e.g. the *completed* questionnaire and related information
 * the data_fields from the questionnaire so other devices can infer properties of the language from the answers.
 
-`submitted_at` indicates the time when the results were submitted. Once submitted the results do not need to be submitted again. This value should only be set after the results have been successfully submitted to the server.
+`submitted_at` indicates the time when the request was submitted. Once submitted the request does not need to be submitted again. This value should only be set after the request has been successfully submitted to the server.
 
 ```
 {
@@ -125,32 +125,32 @@ Once a questionnaire has been completed the following information should be coll
 The temp language code will also be inserted into the `temp_target_language` table so the user can find it in the list of available languages next time they create a target translation.
 
 ## Storing Questionnaires
-Users may fill out the questionnaire multiple times. Therefore it is important that the device can hold several questionnaire results at a time.
+Users may fill out the questionnaire multiple times. Therefore it is important that the device can hold several questionnaire results (language requests) at a time.
 
-Storing questionnaires has two parts:
+Storing language requests has two parts:
 
-1. A target translation that uses a new target language code must include the related questionnaire results in it's repository. That is to say, a copy will be placed into the target translation directory.
-2. Due to the previous condition questionnaire results must also be stored independent of target translations so that they can be copied into new target translations as needed at a later date.
+1. A target translation that uses a new target language code must include the related language request in it's repository. That is to say, a copy will be placed into the target translation directory.
+2. Due to the previous condition language requests must also be stored independent of target translations so that they can be copied into new target translations as needed at a later date.
 
-In the first case the questionnaire results must be copied into the target translation directory as a file named `new_language.json`. A target translation can only *ever* have  a single `new_language.json`.
+In the first case the language requests must be copied into the target translation directory as a file named `new_language.json`. A target translation can only *ever* have  a single `new_language.json`.
 
-In the second case the questionnaire results must be saved to the data path (as appropriate by platform) in a folder named `new_languages` and as a file named with whatever language code was generated.
+In the second case the language requests must be saved to the data path (as appropriate by platform) in a folder named `new_languages` and as a file named with whatever language code was generated.
 
 Example:
 ```
 /my/data/path/new_languages/qaa-x-47eaa8.json
 ```
 
-> NOTE: in the future users may be allowed to change the target language of a translation. In this case the questionnaire results will be  removed from that target translation. They will **not** however be removed from the data path since other future translations may still use it.
+> NOTE: in the future users may be allowed to change the target language of a translation. In this case the language requests will be removed from that target translation. They will **not** however be removed from the data path since other future translations may still use it.
  
-## Submitting Questionnaires
-Questionnaire results that are located in the data path should be submitted at a minimum in the following cases:
+## Submitting Language Requests
+Language requests that are located in the data path should be submitted at a minimum in the following cases:
 
 * When submitting a request to publish.
 * When backing up a target translation.
 * When checking for updates to the library.
 
-It is allowed to also submit questionnaire results while performing another action that requires the network, or to initiate a manual submission of results.
+It is allowed to also submit language requests while performing another action that requires the network, or to initiate a manual submission of requests.
 
 The API endpoint will receive the new language information at which point administrators on the server will be able to verify the information.
 
@@ -164,14 +164,12 @@ If, at any time in the future, a target translation is imported who's language c
 http://td.unfoldingword.org/api/questionnaire/
 ```
 
-## Cleaning up Questionnaire Results
+## Cleaning up Language Requests
 A new catalog `http://td.unfoldingword.org/api/templanguages/assignment/changed/` will be introduced to the API that will dynamically map temporary language codes to the real ones. When an update comes down from the api the following operations will be performed:
 
-* all newly mapped questionnaire results will be removed from the device data path.
+* all newly mapped language requests will be removed from the device data path.
 * all target translations using the old temporary language codes will be updated to use the new code
-* all questionnaire results will be removed from the target translations mentioned in the previous step
-
-In addition, the last two operations should be performed whenever a target translation is imported in the future.
+* all language requests will be removed from the target translations mentioned in the previous step
 
 ## Presenting Questionnaire to Users
 
@@ -197,6 +195,6 @@ If a target translation contains a `new_language.json` file a few checks need to
  * YES - mark the language request in the target translation as submitted and we are done.
  * NO - continue below
 * Has the language request in the target translation been submitted while the stored one has not?
- * YES - mark the stored language request as submitted and we are done. Note: we should probably also update every target translation on the device that uses the stored language request as well.
+ * YES - mark the stored language request as submitted. Also update every target translation on the device that uses the stored language request. We are done.
 
 When storing the language request in the data path the file should be copied into the data path and named with the temporary language code found inside the request. The temporary language should also be added to the db so the user can use it in other translations as well. In this way the new language requests may propagate to other devices for submission.
