@@ -142,11 +142,6 @@ Example:
 ```
 
 > NOTE: in the future users may be allowed to change the target language of a translation. In this case the questionnaire results will be  removed from that target translation. They will **not** however be removed from the data path since other future translations may still use it.
-
-## Receiving Questionnaire Responses From Imported Target Translations
-If an imported target translation contains a `new_language.json` file that file should be copied into the data path and named with the temporary language code found inside the response. The temporary language should also be added to the db so the user can use it in other translations as well. In this way the new language requests may propagate to other devices for submission.
-
-> NOTE: the exception to this is if the temp language has been mapped to a real language. See Cleaning up Questionnaire Results
  
 ## Submitting Questionnaires
 Questionnaire results that are located in the data path should be submitted at a minimum in the following cases:
@@ -184,3 +179,24 @@ In addition, the last two operations should be performed whenever a target trans
 * Questions that depend on another question will be disabled until the dependency has been answered
 * Each time a page of questions have been answered the app will attempt to identify and suggest which language the user is looking for.
 * If at any time the user accepts a suggested language the questionnaire will abort and the chosen language will be used.
+
+##Importing Language Requests
+Language requests may be added to the device by importing a target translation from online, locally, or from a peer on the network. In all cases we'll need to check if the target translation contains a language request.
+
+It is required that target translations undergo proper migration before an import occurs. Therefore language requests should be checked for at the end of the migration task.
+
+If a target translation contains a `new_language.json` file a few checks need to be made:
+
+* has the language request already been approved?
+ * YES - Migrate the target translation to the approved language code and we are done.
+ * NO - continue below
+* does the app already contain that language request in the data path?
+ * NO - store the language request in the data path and we are done.
+ * YES - continue below
+* Has the stored language request been submitted while the one in the target translation has not?
+ * YES - mark the language request in the target translation as submitted and we are done.
+ * NO - continue below
+* Has the language request in the target translation been submitted while the stored one has not?
+ * YES - mark the stored language request as submitted and we are done. Note: we should probably also update every target translation on the device that uses the stored language request as well.
+
+When storing the language request in the data path the file should be copied into the data path and named with the temporary language code found inside the request. The temporary language should also be added to the db so the user can use it in other translations as well. In this way the new language requests may propagate to other devices for submission.
