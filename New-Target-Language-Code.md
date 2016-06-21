@@ -195,6 +195,6 @@ If a target translation contains a `new_language.json` file a few checks need to
  * YES - mark the language request in the target translation as submitted and we are done.
  * NO - continue below
 * Has the language request in the target translation been submitted while the stored one has not?
- * YES - mark the stored language request as submitted. Also update every target translation on the device that uses the stored language request. We are done.
+ * YES - mark the stored language request as submitted and we are done.
 
 When storing the language request in the data path the file should be copied into the data path and named with the temporary language code found inside the request. The temporary language should also be added to the db so the user can use it in other translations as well. In this way the new language requests may propagate to other devices for submission.
