@@ -186,7 +186,7 @@ It is required that target translations undergo proper migration before an impor
 If a target translation contains a `new_language.json` file a few checks need to be made:
 
 * has the language request already been approved?
- * YES - Migrate the target translation to the approved language code and we are done.
+ * YES - Migrate the target translation to the approved language code and we are done. If however, changing the language of the target translation would result in a conflict with another target translation, we do nothing and stop processing this language request.
  * NO - continue below
 * does the app already contain that language request in the data path?
  * NO - store the language request in the data path and we are done.
