@@ -175,7 +175,7 @@ A new catalog `http://td.unfoldingword.org/api/templanguages/assignment/changed/
 
 * Users will be presented with three questions at a time. The only exception is that questions which depend on another question will be displayed on the same page seperate from other questions.
 * Questions that depend on another question will be disabled until the dependency has been answered
-* Each time a page of questions have been answered the app will attempt to identify and suggest which language the user is looking for.
+* Each time a page of questions have been answered the app will check if any of those questions matches one of the data fields. If one does then the app will attempt to identify and suggest which language the user is looking for.
 * If at any time the user accepts a suggested language the questionnaire will abort and the chosen language will be used.
 
 ##Importing Language Requests
