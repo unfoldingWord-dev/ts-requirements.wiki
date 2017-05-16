@@ -1,4 +1,4 @@
-#Version 6
+# Version 6
 
 > **Changes in this version** : 
 > 
@@ -8,7 +8,7 @@
 > 
 > Added a `LICENSE.md` file.
 
-##Updating from one version to the next
+## Updating from one version to the next
 
 The specification for target translations changes from time to time to support additional features. When developing applications please be sure to provide migration support for older versions. In order to correctly migrate everything you should perform the following operations:
 
@@ -26,7 +26,7 @@ The Target Translation must be able to persist changes to the disk. This include
 
 On the ui side, translation changes will be saved immediately and committed every 2 minutes.
 
-##Folder Structure
+## Folder Structure
 A target translation is stored on the disk as a git repository. These repositories have a specific folder structure that satisfies needs of the server as well as local translation management.
 
 Folders and files should only be created as necessary. In other words, if a frame translation ceases to exist the corresponding file should be removed (including the chapter directory if it becomes empty after removing the frame file).
@@ -53,10 +53,10 @@ Within the Target Translation directory is a `.git` directory, a `manifest.json`
 
 Within each chapter directory are files for each chunk of translated text.
 
-##Publishing
+## Publishing
 For details about publishing please see [[Publishing]].
 
-##targetTranslation ID guidelines
+## targetTranslation ID guidelines
 The Target Translation ID's are primarily used to create unique folder names for translations on the disk. This is also the name of the online repository for that translation.
 
 > NOTE: All id's are lowercase.
@@ -80,7 +80,7 @@ Example:
 [language code]_[project slug]_[type]_[resource_slug]
 ```
 
-###Types
+### Types
 * `text` - A book translation.  *Requires the addition of a resource slug*. See notes below regarding resource slugs.
 * `tn` - A translationNote translation.
 * `tw` - A translationWord translation.
@@ -89,22 +89,22 @@ Example:
 
 > NOTE: we may need to change the above types. Technically tn, tw, tq, and ta are slugs. Types should probably refer to how the content is structured rather than what it actually is. This will help in the api v3 spec as well since we have type and slug fields in a resource. 
 
-####Project Slug for `tw` translations
+#### Project Slug for `tw` translations
 Since tW's are translated independent from a traditional project each tW catalog provides a project slug that is used instead.
 
-####Project Slug for `ta` translations
+#### Project Slug for `ta` translations
 Since tA's are translated independent from a traditional project the volume slug from the chosen tA is used instead.
 
-####Resource Slug for `text` translations
+#### Resource Slug for `text` translations
 Unless otherwise stated the resource slug to be used corresponds to the resource slug of the available source translation. If more than one source translation is available (thus more than one resource slug) the user must choose--at the time of creation--which resource slug is represented in this target translation.
 
-#####Exception for projects with more than one resource
+##### Exception for projects with more than one resource
 Projects with more than one available resource (such as Bible projects) have an exception to the rules of selecting a resource slug.
 
 * If the user is translating in "Gateway Language mode" the rules previously described apply without modification.
 * If the user is translating in "Normal mode" the resource slug is always `reg`.
 
-####Examples
+#### Examples
 
 Below are examples of different Target Translation IDs including those created in different translation modes.
 
@@ -118,7 +118,7 @@ Below are examples of different Target Translation IDs including those created i
 * `en_mrk_tq`
 * `en_vol1_ta` - note: the project slug is derived from the volume slug
 
-##Manifest Structure
+## Manifest Structure
 The manifest json should be saved in pretty format e.g. appropriate white spaces (2 spaces/tab) to make it readable.
 
 ```
@@ -184,15 +184,15 @@ The manifest json should be saved in pretty format e.g. appropriate white spaces
 }
 ```
 
-###Field Descriptions
+### Field Descriptions
 
-####format
+#### format
 The format of the target translation is always inherited from the source translation with one exception. Older versions of the source used the formats `usx` and `default`. When encountering these old format types they should be converted to `usfm` and `markdown` respectively. This won't be an issue once all the source in the api has been updated appropriately.
 
-####generator
+#### generator
 This indicates the platform and version of the app last used create/modify this target translation. The information here can be helpful in tracking down erroneous target translations.
 
-####parent_draft
+#### parent_draft
 Used in `text` translation types to provide version information about the draft used to seed this target translation. 
 
 > Note: There may be multiple drafts (in the form of multiple resource ids) available to seed a target translation, however we only keep track of the one most recently merged.
